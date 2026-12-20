@@ -1,0 +1,2463 @@
+{
+ "version": "r1-2026-12-20-18",
+ "generatedAt": "2026-12-20T03:34:42.185Z",
+ "note": "Every route here has status \"proven\" in a verifier report (reports/routes-report.md). Shortest path = proven on cleaned links on the date shown.",
+ "routes": [
+  {
+   "id": "e-telescope",
+   "tier": "easy",
+   "theme": "science",
+   "start": "Telescope",
+   "target": "Leaning Tower of Pisa",
+   "best": 2,
+   "path": [
+    "Telescope",
+    "Galileo Galilei",
+    "Leaning Tower of Pisa"
+   ],
+   "steps": [
+    {
+     "link": "Galileo Galilei",
+     "s": {
+      "s": "The word telescope was coined in 1611 by the Greek mathematician Giovanni Demisiani for one of Galileo Galilei's instruments presented at a banquet at the Accademia dei Lincei.",
+      "a": 95,
+      "b": 110
+     }
+    },
+    {
+     "link": "Leaning Tower of Pisa",
+     "s": {
+      "s": "A biography by Galileo's pupil Vincenzo Viviani stated that Galileo had dropped balls of the same material, but different masses, from the Leaning Tower of Pisa to demonstrate that their time of descent was independent of their mass.",
+      "a": 139,
+      "b": 160
+     }
+    }
+   ],
+   "startBlurb": "A telescope is a device used to observe distant objects by their emission, absorption, or reflection of electromagnetic radiation.",
+   "targetBlurb": "The Leaning Tower of Pisa (Italian: torre pendente di Pisa [ˈtorre penˈdɛnte di ˈpiːza, - ˈpiːsa]), or simply the Tower of Pisa (torre di Pisa), is the campanile, or freestanding bell tower, of Pisa Cathedral.",
+   "targetRedirects": [
+    "Leaning tower of Pisa",
+    "Tower of Pisa",
+    "Leaning tower of pisa",
+    "Leaning Tower of Piza",
+    "The Leaning Tower of Pisa",
+    "Torre pendente di Pisa",
+    "Pisa tower",
+    "Tower of pisa",
+    "La Torre di Pisa",
+    "Leaning tower of piza",
+    "Pisa Tower",
+    "The leaning tower of pisa",
+    "Torre Pendente",
+    "Torre di Pisa",
+    "The Leaning Tower",
+    "The Tower of Pisa"
+   ],
+   "decoys": [
+    [
+     {
+      "t": "Absorption (electromagnetic radiation)",
+      "link": "Absorption (electromagnetic radiation)",
+      "band": 3,
+      "s": {
+       "s": "A telescope is a device used to observe distant objects by their emission, absorption, or reflection of electromagnetic radiation.",
+       "a": 75,
+       "b": 85
+      }
+     },
+     {
+      "t": "Reflection (physics)",
+      "link": "Reflection (physics)",
+      "band": 3,
+      "s": {
+       "s": "A telescope is a device used to observe distant objects by their emission, absorption, or reflection of electromagnetic radiation.",
+       "a": 90,
+       "b": 100
+      }
+     }
+    ],
+    [
+     {
+      "t": "Mononym",
+      "link": "Mononym",
+      "band": 3,
+      "s": {
+       "s": "Galileo di Vincenzo Bonaiuti de' Galilei (15 February 1564 – 8 January 1642), commonly referred to as Galileo Galilei or mononymously as Galileo, was an Italian astronomer, physicist, engineer and polymath.",
+       "a": 121,
+       "b": 133
+      }
+     },
+     {
+      "t": "Astronomer",
+      "link": "Astronomer",
+      "band": 3,
+      "s": {
+       "s": "Galileo di Vincenzo Bonaiuti de' Galilei (15 February 1564 – 8 January 1642), commonly referred to as Galileo Galilei or mononymously as Galileo, was an Italian astronomer, physicist, engineer and polymath.",
+       "a": 161,
+       "b": 171
+      }
+     }
+    ]
+   ],
+   "provenAt": "2026-12-20",
+   "proof": {
+    "method": "path of 2 on cleaned links; target not among start cleaned links (all resolved)",
+    "rawTwoHopCandidates": null,
+    "incomingRaw": 299
+   }
+  },
+  {
+   "id": "e-basketball",
+   "tier": "easy",
+   "theme": "sports",
+   "start": "Basketball",
+   "target": "Space Jam",
+   "best": 2,
+   "path": [
+    "Basketball",
+    "Charles Barkley",
+    "Space Jam"
+   ],
+   "steps": [
+    {
+     "link": "Charles Barkley",
+     "s": {
+      "s": "…Jerry West, Kareem Abdul-Jabbar, Shaquille O'Neal, Hakeem Olajuwon, Karl Malone, John Stockton, Isiah Thomas, Steve Nash, Julius Erving, Charles Barkley, Dirk Nowitzki, Pau Gasol, Nikola Jokić, Tony Parker, Manu Ginobili, Allen Iverson, Kobe Bryant, Tim Duncan, LeBron James, Stephen Curry,…",
+      "a": 138,
+      "b": 153
+     }
+    },
+    {
+     "link": "Space Jam",
+     "s": {
+      "s": "He played himself in the 1996 film Space Jam.",
+      "a": 35,
+      "b": 44
+     }
+    }
+   ],
+   "startBlurb": "Basketball is a team sport in which two teams of five players each (excluding substitutes) oppose one another on a rectangular court.",
+   "targetBlurb": "Space Jam is a 1996 American sports comedy film directed by Joe Pytka and written by Leo Benvenuti, Steve Rudnick, Timothy Harris, and Herschel Weingrod.",
+   "targetRedirects": [
+    "Monstars",
+    "TuneSquad",
+    "Moron Mountain",
+    "Space jam 1",
+    "Space Jam 1",
+    "Spacejam.com",
+    "Space Jam website",
+    "Space Jam (film)",
+    "Space Jam (1996 film)",
+    "Space jam1",
+    "Stan Podolak"
+   ],
+   "decoys": [
+    [
+     {
+      "t": "Team sport",
+      "link": "Team sport",
+      "band": 2,
+      "s": {
+       "s": "Basketball is a team sport in which two teams of five players each (excluding substitutes) oppose one another on a rectangular court.",
+       "a": 16,
+       "b": 26
+      }
+     },
+     {
+      "t": "Basketball court",
+      "link": "Basketball court",
+      "band": 3,
+      "s": {
+       "s": "Basketball is a team sport in which two teams of five players each (excluding substitutes) oppose one another on a rectangular court.",
+       "a": 127,
+       "b": 132
+      }
+     }
+    ],
+    [
+     {
+      "t": "TNT Sports (United States)",
+      "link": "TNT Sports (United States)",
+      "band": 2,
+      "s": {
+       "s": "Charles Wade Barkley (born February 20, 1963) is an American former professional basketball player who is a television analyst on TNT Sports and CBS Sports.",
+       "a": 130,
+       "b": 140
+      }
+     },
+     {
+      "t": "CBS Sports",
+      "link": "CBS Sports",
+      "band": 2,
+      "s": {
+       "s": "Charles Wade Barkley (born February 20, 1963) is an American former professional basketball player who is a television analyst on TNT Sports and CBS Sports.",
+       "a": 145,
+       "b": 155
+      }
+     }
+    ]
+   ],
+   "provenAt": "2026-12-20",
+   "proof": {
+    "method": "path of 2 on cleaned links; target not among start cleaned links (all resolved)",
+    "rawTwoHopCandidates": null,
+    "incomingRaw": 1759
+   }
+  },
+  {
+   "id": "e-titanic",
+   "tier": "easy",
+   "theme": "history",
+   "start": "Titanic",
+   "target": "Giant's Causeway",
+   "best": 2,
+   "path": [
+    "Titanic",
+    "United Kingdom",
+    "Giant's Causeway"
+   ],
+   "steps": [
+    {
+     "link": "United Kingdom",
+     "s": {
+      "s": "Port of registry: Liverpool, United Kingdom",
+      "a": 29,
+      "b": 43
+     }
+    },
+    {
+     "link": "Giant's Causeway",
+     "s": {
+      "s": "It includes Lough Neagh which, at 150 square miles (388 km2), is the largest lake in the British Isles by area, Lough Erne, which has over 150 islands, and the Giant's Causeway, which is listed by UNESCO as a World Heritage Site.",
+      "a": 160,
+      "b": 176
+     }
+    }
+   ],
+   "startBlurb": "RMS Titanic was a British ocean liner that sank in the early hours of 15 April 1912 after striking an iceberg on her maiden voyage from Southampton, England, to New York City.",
+   "targetBlurb": "The Giant's Causeway (Irish: Clochán an Aifir or Clochán na bhFomhórach) is an area of approximately 40,000 interlocking basalt columns, the result of an ancient volcanic fissure eruption, part of the North Atlantic Igneous Province active in the region during the Paleogene period.",
+   "targetRedirects": [
+    "Giants causeway",
+    "Giant's causeway",
+    "Giants Causeway",
+    "Giant's Causeway Legend",
+    "The Giants Causeway",
+    "Giant's Causeway and Causeway Coast",
+    "Giant's Causeway NNR",
+    "Shepherd's Steps",
+    "Giant`s causeway",
+    "Causeway Coast",
+    "Clochán na bhFómharach",
+    "Clochán an Aifir",
+    "The Giant's Causeway",
+    "Giant’s Causeway",
+    "Giant causeway",
+    "Giant Causeway",
+    "Giants' causeway",
+    "Giants' Causeway"
+   ],
+   "decoys": [
+    [
+     {
+      "t": "Ocean liner",
+      "link": "Ocean liner",
+      "band": 2,
+      "s": {
+       "s": "RMS Titanic was a British ocean liner that sank in the early hours of 15 April 1912 after striking an iceberg on her maiden voyage from Southampton, England, to New York City.",
+       "a": 26,
+       "b": 37
+      }
+     },
+     {
+      "t": "Sinking of the Titanic",
+      "link": "Sinking of the Titanic",
+      "band": 3,
+      "s": {
+       "s": "RMS Titanic was a British ocean liner that sank in the early hours of 15 April 1912 after striking an iceberg on her maiden voyage from Southampton, England, to New York City.",
+       "a": 43,
+       "b": 83
+      }
+     }
+    ],
+    [
+     {
+      "t": "Northwestern Europe",
+      "link": "Northwestern Europe",
+      "band": 2,
+      "s": {
+       "s": "The United Kingdom of Great Britain and Northern Ireland, commonly known as the United Kingdom (UK) or Britain, is an island country in Northwestern Europe, off the coast of the continental mainland.",
+       "a": 136,
+       "b": 155
+      }
+     },
+     {
+      "t": "England",
+      "link": "England",
+      "band": 2,
+      "s": {
+       "s": "It comprises England, Scotland, Wales and Northern Ireland, with a population of over 69 million in 2025.",
+       "a": 13,
+       "b": 20
+      }
+     }
+    ]
+   ],
+   "provenAt": "2026-12-20",
+   "proof": {
+    "method": "path of 2 on cleaned links; target not among start cleaned links (all resolved)",
+    "rawTwoHopCandidates": null,
+    "incomingRaw": 708
+   }
+  },
+  {
+   "id": "e-kangaroo",
+   "tier": "easy",
+   "theme": "animals",
+   "start": "Kangaroo",
+   "target": "Sydney Opera House",
+   "best": 2,
+   "path": [
+    "Kangaroo",
+    "Culture of Australia",
+    "Sydney Opera House"
+   ],
+   "steps": [
+    {
+     "link": "Culture of Australia",
+     "s": {
+      "s": "The kangaroo is important to both Australian culture and the national image, and consequently there are numerous popular culture references.",
+      "a": 34,
+      "b": 52
+     }
+    },
+    {
+     "link": "Sydney Opera House",
+     "s": {
+      "s": "The Sydney Opera House, inaugurated in 1973, is the home of Opera Australia and the Sydney Theatre Company.",
+      "a": 4,
+      "b": 22
+     }
+    }
+   ],
+   "startBlurb": "Kangaroos are marsupials from the subfamily Macropodinae (macropods, meaning \"large foot\").",
+   "targetBlurb": "The Sydney Opera House is a multi-venue performing arts centre in Sydney, New South Wales, Australia.",
+   "targetRedirects": [
+    "Sydney Opera House in Pop Culture",
+    "Australina construction partnership",
+    "Sydney opera house",
+    "Sidney Opera House",
+    "Sydney Opera",
+    "Sydney Opera House, Australia",
+    "Sidney opera",
+    "Joan Sutherland Theatre",
+    "Sydney Opera House Concert Hall",
+    "The Sydney Opera House"
+   ],
+   "decoys": [
+    [
+     {
+      "t": "Marsupial",
+      "link": "Marsupial",
+      "band": 3,
+      "s": {
+       "s": "Kangaroos are marsupials from the subfamily Macropodinae (macropods, meaning \"large foot\").",
+       "a": 14,
+       "b": 24
+      }
+     },
+     {
+      "t": "Macropodinae",
+      "link": "Macropodinae",
+      "band": 3,
+      "s": {
+       "s": "Kangaroos are marsupials from the subfamily Macropodinae (macropods, meaning \"large foot\").",
+       "a": 44,
+       "b": 56
+      }
+     }
+    ],
+    [
+     {
+      "t": "Culture of the United Kingdom",
+      "link": "Culture of the United Kingdom",
+      "band": 2,
+      "s": {
+       "s": "Australian culture is of primarily Western origins, and is derived from its British, Indigenous and migrant components.",
+       "a": 76,
+       "b": 83
+      }
+     },
+     {
+      "t": "Indigenous Australians",
+      "link": "Indigenous Australians",
+      "band": 2,
+      "s": {
+       "s": "Australian culture is of primarily Western origins, and is derived from its British, Indigenous and migrant components.",
+       "a": 85,
+       "b": 95
+      }
+     }
+    ]
+   ],
+   "provenAt": "2026-12-20",
+   "proof": {
+    "method": "path of 2 on cleaned links; target not among start cleaned links (all resolved)",
+    "rawTwoHopCandidates": null,
+    "incomingRaw": 2915
+   }
+  },
+  {
+   "id": "e-honey",
+   "tier": "easy",
+   "theme": "food",
+   "start": "Honey",
+   "target": "Great Pyramid of Giza",
+   "best": 2,
+   "path": [
+    "Honey",
+    "Archaeology",
+    "Great Pyramid of Giza"
+   ],
+   "steps": [
+    {
+     "link": "Archaeology",
+     "s": {
+      "s": "Samples of honey discovered in archaeological contexts have proven edible even after millennia.",
+      "a": 31,
+      "b": 45
+     }
+    },
+    {
+     "link": "Great Pyramid of Giza",
+     "s": {
+      "s": "Petrie was the first to scientifically investigate the Great Pyramid in Egypt during the 1880s.",
+      "a": 55,
+      "b": 68
+     }
+    }
+   ],
+   "startBlurb": "Honey is a sweet and viscous foodstuff made by several species of bees, the best-known of which are honey bees.",
+   "targetBlurb": "The Great Pyramid of Giza is the largest of the Egyptian pyramids and the most famous landmark of the Giza pyramid complex in Giza, Egypt.",
+   "targetRedirects": [
+    "Great Pyramid",
+    "The Great Pyramid of Giza",
+    "Great pyramid of Giza",
+    "Pyramid of Cheops",
+    "Pyramid of Khufu",
+    "Gantenbrink's Door",
+    "Great Pyramid of Cheops",
+    "Great Pyramid of Khufu",
+    "Great Pyramid of Gizeh",
+    "Khufu's Pyramid",
+    "Great pyramid at Giza",
+    "Great Pyramid Of Giza",
+    "Pyramid of giza",
+    "Upuaut-2",
+    "The Great Pyramid",
+    "Great Pyramid at Giza",
+    "Great Pyramid of Kafu",
+    "The Great Pyramid at Giza",
+    "Pyramid of cheops",
+    "Great pyramid of giza",
+    "Great pyramid",
+    "Lady Arbuthnot's Chamber",
+    "Cheop's pyramid",
+    "Great Pyramid @ Giza",
+    "Pyramid of Giza",
+    "Giza Pyramid",
+    "Pyramid G1",
+    "The Great Pyramid Of Giza",
+    "King's Chamber",
+    "Queen's Chamber",
+    "The Big Void",
+    "Khufu's Horizon",
+    "Cheops's Horizon",
+    "Cheops' Horizon",
+    "Cheops Horizon",
+    "Khufus Horizon",
+    "Akhet Khufu",
+    "Akhet-Khufu"
+   ],
+   "decoys": [
+    [
+     {
+      "t": "Viscosity",
+      "link": "Viscosity",
+      "band": 2,
+      "s": {
+       "s": "Honey is a sweet and viscous foodstuff made by several species of bees, the best-known of which are honey bees.",
+       "a": 21,
+       "b": 28
+      }
+     },
+     {
+      "t": "Bee",
+      "link": "Bee",
+      "band": 2,
+      "s": {
+       "s": "Honey is a sweet and viscous foodstuff made by several species of bees, the best-known of which are honey bees.",
+       "a": 66,
+       "b": 70
+      }
+     }
+    ],
+    [
+     {
+      "t": "Analysis",
+      "link": "Analysis",
+      "band": 2,
+      "s": {
+       "s": "Archaeology or archeology is the study of human activity through the recovery and analysis of material culture.",
+       "a": 82,
+       "b": 90
+      }
+     },
+     {
+      "t": "Material culture",
+      "link": "Material culture",
+      "band": 2,
+      "s": {
+       "s": "Archaeology or archeology is the study of human activity through the recovery and analysis of material culture.",
+       "a": 94,
+       "b": 110
+      }
+     }
+    ]
+   ],
+   "provenAt": "2026-12-20",
+   "proof": {
+    "method": "path of 2 on cleaned links; target not among start cleaned links (all resolved)",
+    "rawTwoHopCandidates": null,
+    "incomingRaw": 813
+   }
+  },
+  {
+   "id": "e-chocolate",
+   "tier": "easy",
+   "theme": "food",
+   "start": "Chocolate",
+   "target": "Tenochtitlan",
+   "best": 2,
+   "path": [
+    "Chocolate",
+    "Mesoamerica",
+    "Tenochtitlan"
+   ],
+   "steps": [
+    {
+     "link": "Mesoamerica",
+     "s": {
+      "s": "Mesoamerican civilizations widely consumed cacao beverages, and in the 16th century, one of these beverages, chocolate, was introduced to Europe.",
+      "a": 0,
+      "b": 12
+     }
+    },
+    {
+     "link": "Tenochtitlan",
+     "s": {
+      "s": "Lake Chapala is Mexico's largest freshwater lake, but Lake Texcoco is perhaps most well known as the location upon which Tenochtitlan, capital of the Aztec Empire, was founded.",
+      "a": 121,
+      "b": 133
+     }
+    }
+   ],
+   "startBlurb": "Chocolate is a food made from roasted and ground cocoa beans.",
+   "targetBlurb": "Tenochtitlan, also known as Mexico-Tenochtitlan, was a Mexican altepetl in what is now the historic center of Mexico City.",
+   "targetRedirects": [
+    "Tenochtitlán",
+    "Tenochtitlän",
+    "Tenochitlan",
+    "San Juan Tenochtitlan",
+    "Mexico-Tenochtitlan",
+    "Tenochtítlan",
+    "Mexico Tenochtitlan",
+    "Tenochititlan",
+    "Tenochticlan",
+    "Tenochtitlaen",
+    "Tenochta",
+    "Tenocha",
+    "Tenōchtitlan",
+    "México-Tenochtitlan",
+    "Technotitlan"
+   ],
+   "decoys": [
+    [
+     {
+      "t": "Human food",
+      "link": "Human food",
+      "band": 2,
+      "s": {
+       "s": "Chocolate is a food made from roasted and ground cocoa beans.",
+       "a": 15,
+       "b": 19
+      }
+     },
+     {
+      "t": "Cocoa bean",
+      "link": "Cocoa bean",
+      "band": 2,
+      "s": {
+       "s": "Chocolate is a food made from roasted and ground cocoa beans.",
+       "a": 49,
+       "b": 60
+      }
+     }
+    ],
+    [
+     {
+      "t": "Historical region",
+      "link": "Historical region",
+      "band": 3,
+      "s": {
+       "s": "Mesoamerica is a historical region and cultural area comprising the modern-day lands of central and southern Mexico, all of Belize, Guatemala, El Salvador, western Honduras, and the Greater Nicoya region of Nicaragua and Costa Rica.",
+       "a": 17,
+       "b": 34
+      }
+     },
+     {
+      "t": "Cultural area",
+      "link": "Cultural area",
+      "band": 2,
+      "s": {
+       "s": "Mesoamerica is a historical region and cultural area comprising the modern-day lands of central and southern Mexico, all of Belize, Guatemala, El Salvador, western Honduras, and the Greater Nicoya region of Nicaragua and Costa Rica.",
+       "a": 39,
+       "b": 52
+      }
+     }
+    ]
+   ],
+   "provenAt": "2026-12-20",
+   "proof": {
+    "method": "path of 2 on cleaned links; target not among start cleaned links (all resolved)",
+    "rawTwoHopCandidates": null,
+    "incomingRaw": 990
+   }
+  },
+  {
+   "id": "m-sax-fuji",
+   "tier": "medium",
+   "theme": "music",
+   "start": "Saxophone",
+   "target": "Mount Fuji",
+   "best": 3,
+   "path": [
+    "Saxophone",
+    "Brussels",
+    "Tokyo",
+    "Mount Fuji"
+   ],
+   "steps": [
+    {
+     "link": "Brussels",
+     "s": {
+      "s": "Born in Dinant and originally based in Brussels, he moved to Paris in 1842 to establish his musical instrument business.",
+      "a": 39,
+      "b": 47
+     }
+    },
+    {
+     "link": "Tokyo",
+     "s": {
+      "s": "Tokyo",
+      "a": 0,
+      "b": 5
+     }
+    },
+    {
+     "link": "Mount Fuji",
+     "s": {
+      "s": "Mount Fuji is about 100 km (62 mi) southwest of Tokyo.",
+      "a": 0,
+      "b": 10
+     }
+    }
+   ],
+   "startBlurb": "The saxophone (often referred to colloquially as the sax) is a type of single-reed woodwind instrument with a conical body, usually made of brass.",
+   "targetBlurb": "Mount Fuji (富士山・富士の山, Fujisan, Fuji no Yama) is an active stratovolcano located on the Japanese island of Honshu, with a summit elevation of 3,776.24 m (12,389 ft 3 in).",
+   "targetRedirects": [
+    "Fujiyama",
+    "Mt. Fuji",
+    "Fuji-san",
+    "Mt. Huzi",
+    "Mount Huzi",
+    "Huzi-san",
+    "Fuzi Yama",
+    "Fuji, Mount",
+    "Mt Fujiyama",
+    "Mount Fujiyama",
+    "Mt. Fujiyama",
+    "Fuji Yama",
+    "Mt fuji",
+    "Fuji-yama",
+    "Huzisan",
+    "Mt.Fuji",
+    "Mt Fuji",
+    "Mount fuji",
+    "Fujisan",
+    "Fuji san",
+    "富士山",
+    "Fuji-no-Yama",
+    "Fuji no Yama",
+    "ふじの山",
+    "Fuji-no-Takane",
+    "Fuji no Takane",
+    "ふじの高嶺",
+    "Fuyō-hō",
+    "Fuyoho",
+    "芙蓉峰",
+    "Fuji (mountain)",
+    "🗻",
+    "Highest mountain in Japan",
+    "Fuji-No-Yama",
+    "Fuyo-ho",
+    "Fudsi Yama",
+    "Mount Fuji, Japan",
+    "Mt. Fugi",
+    "Mount Fugi",
+    "History of Mount Fuji",
+    "Geology of Mount Fuji",
+    "Komitake volcano",
+    "Yoshida Trail",
+    "Fujisan, sacred place and source of artistic inspiration"
+   ],
+   "decoys": [
+    [
+     {
+      "t": "Single-reed instrument",
+      "link": "Single-reed instrument",
+      "band": 3,
+      "s": {
+       "s": "The saxophone (often referred to colloquially as the sax) is a type of single-reed woodwind instrument with a conical body, usually made of brass.",
+       "a": 71,
+       "b": 82
+      }
+     },
+     {
+      "t": "Woodwind instrument",
+      "link": "Woodwind instrument",
+      "band": 3,
+      "s": {
+       "s": "The saxophone (often referred to colloquially as the sax) is a type of single-reed woodwind instrument with a conical body, usually made of brass.",
+       "a": 83,
+       "b": 102
+      }
+     }
+    ],
+    [
+     {
+      "t": "Belgium",
+      "link": "Belgium",
+      "band": 3,
+      "s": {
+       "s": "Brussels, officially the Brussels-Capital Region, is a region of Belgium comprising 19 municipalities, including the City of Brussels, which is the capital of Belgium.",
+       "a": 65,
+       "b": 72
+      }
+     },
+     {
+      "t": "City of Brussels",
+      "link": "City of Brussels",
+      "band": 3,
+      "s": {
+       "s": "Brussels, officially the Brussels-Capital Region, is a region of Belgium comprising 19 municipalities, including the City of Brussels, which is the capital of Belgium.",
+       "a": 117,
+       "b": 133
+      }
+     }
+    ],
+    [
+     {
+      "t": "List of cities in Japan",
+      "link": "List of cities in Japan",
+      "band": 2,
+      "s": {
+       "s": "Tokyo, officially the Tokyo Metropolis, is the capital and most populous city of Japan.",
+       "a": 59,
+       "b": 77
+      }
+     },
+     {
+      "t": "City proper",
+      "link": "City proper",
+      "band": 3,
+      "s": {
+       "s": "The population of the city proper was over 14 million as of 2023.",
+       "a": 22,
+       "b": 33
+      }
+     }
+    ]
+   ],
+   "provenAt": "2026-12-20",
+   "proof": {
+    "method": "path of 3 on cleaned links; target not among start cleaned links; raw incoming links of target intersected with start cleaned links, every hit re-checked on cleaned links",
+    "rawTwoHopCandidates": 0,
+    "incomingRaw": 1311
+   }
+  },
+  {
+   "id": "m-chess-reef",
+   "tier": "medium",
+   "theme": "games",
+   "start": "Chess",
+   "target": "Great Barrier Reef",
+   "best": 3,
+   "path": [
+    "Chess",
+    "History of India",
+    "World Heritage Site",
+    "Great Barrier Reef"
+   ],
+   "steps": [
+    {
+     "link": "History of India",
+     "s": {
+      "s": "The recorded history of chess dates back to the emergence of chaturanga in 7th-century India.",
+      "a": 87,
+      "b": 92
+     }
+    },
+    {
+     "link": "World Heritage Site",
+     "s": {
+      "s": "The empire is named after its capital city of Vijayanagara, whose ruins surround present day Hampi, now a World Heritage Site in Karnataka, India.",
+      "a": 106,
+      "b": 125
+     }
+    },
+    {
+     "link": "Great Barrier Reef",
+     "s": {
+      "s": "In 2016, the Australian government was reported to have successfully lobbied for the World Heritage Site Great Barrier Reef conservation efforts to be removed from a UNESCO report titled \"World Heritage and Tourism in a Changing Climate\".",
+      "a": 105,
+      "b": 123
+     }
+    }
+   ],
+   "startBlurb": "Chess is a board game for two players, played on a square board consisting of 64 squares arranged in an 8×8 grid.",
+   "targetBlurb": "The Great Barrier Reef is the world's largest coral reef system, composed of over 2,900 individual reefs and 900 islands stretching for over 2,300 kilometres (1,400 mi) over an area of approximately 344,400 square kilometres (133,000 mi2).",
+   "targetRedirects": [
+    "The Great Barrier Reef",
+    "Great barrier reef history",
+    "Great Barrier Reef World Heritage Area",
+    "Great barrier reef",
+    "Douglas Shoal",
+    "Great Detached Reef",
+    "Effects of pollution on the Great Barrier Reef",
+    "Reef Restoration and Adaptation Program"
+   ],
+   "decoys": [
+    [
+     {
+      "t": "Board game",
+      "link": "Board game",
+      "band": 2,
+      "s": {
+       "s": "Chess is a board game for two players, played on a square board consisting of 64 squares arranged in an 8×8 grid.",
+       "a": 11,
+       "b": 21
+      }
+     },
+     {
+      "t": "Chessboard",
+      "link": "Chessboard",
+      "band": 3,
+      "s": {
+       "s": "Chess is a board game for two players, played on a square board consisting of 64 squares arranged in an 8×8 grid.",
+       "a": 58,
+       "b": 63
+      }
+     }
+    ],
+    [
+     {
+      "t": "South Asia",
+      "link": "South Asia",
+      "band": 2,
+      "s": {
+       "s": "The earliest known human remains in South Asia date to 30,000 years ago.",
+       "a": 36,
+       "b": 46
+      }
+     },
+     {
+      "t": "Sedentism",
+      "link": "Sedentism",
+      "band": 2,
+      "s": {
+       "s": "Sedentariness began in South Asia around 7000 BCE; by 4500 BCE, settled life had spread, and gradually evolved into the Indus Valley Civilisation, one of three early cradles of civilisation in the Old World, which flourished between 2500 BCE and 1900 BCE in present-day Pakistan and northwestern…",
+       "a": 0,
+       "b": 13
+      }
+     }
+    ],
+    [
+     {
+      "t": "Landmark",
+      "link": "Landmark",
+      "band": 2,
+      "s": {
+       "s": "World Heritage Sites are landmarks and areas with legal protection under an international treaty administered by UNESCO for having cultural, historical, or scientific significance.",
+       "a": 25,
+       "b": 34
+      }
+     },
+     {
+      "t": "Treaty",
+      "link": "Treaty",
+      "band": 3,
+      "s": {
+       "s": "World Heritage Sites are landmarks and areas with legal protection under an international treaty administered by UNESCO for having cultural, historical, or scientific significance.",
+       "a": 76,
+       "b": 96
+      }
+     }
+    ]
+   ],
+   "provenAt": "2026-12-20",
+   "proof": {
+    "method": "path of 3 on cleaned links; target not among start cleaned links; raw incoming links of target intersected with start cleaned links, every hit re-checked on cleaned links",
+    "rawTwoHopCandidates": 1,
+    "incomingRaw": 2249
+   }
+  },
+  {
+   "id": "m-coffee-stonehenge",
+   "tier": "medium",
+   "theme": "food",
+   "start": "Coffee",
+   "target": "Stonehenge",
+   "best": 3,
+   "path": [
+    "Coffee",
+    "Deforestation",
+    "Bronze Age",
+    "Stonehenge"
+   ],
+   "steps": [
+    {
+     "link": "Deforestation",
+     "s": {
+      "s": "Critics of the coffee industry have pointed to its negative impact on the environment, including clearing of land for coffee growing and water use.",
+      "a": 97,
+      "b": 113
+     }
+    },
+    {
+     "link": "Bronze Age",
+     "s": {
+      "s": "Evidence of deforestation has been found in Minoan Crete; for example the environs of the Palace of Knossos were severely deforested in the Bronze Age.",
+      "a": 140,
+      "b": 150
+     }
+    },
+    {
+     "link": "Stonehenge",
+     "s": {
+      "s": "Tooth enamel isotope research on bodies found in early Bronze Age graves around Stonehenge indicates that at least some of the migrants came from the area of present-day Switzerland.",
+      "a": 80,
+      "b": 90
+     }
+    }
+   ],
+   "startBlurb": "Coffee is a beverage brewed from roasted, ground coffee beans.",
+   "targetBlurb": "Stonehenge is a prehistoric megalithic structure on Salisbury Plain in Wiltshire, England, two miles (3 km) west of Amesbury.",
+   "targetRedirects": [
+    "Stone Henge",
+    "Roundtable Access",
+    "Stonehedge",
+    "History of Stonehenge",
+    "Stonehendge",
+    "Stone hedge",
+    "Stonehenge and Associated Monuments - Stonehenge, Avebury and Associated Sites",
+    "Stone henge",
+    "Stonehenge, UK",
+    "Giants' Ring",
+    "Stonidge",
+    "Vandalism of Stonehenge"
+   ],
+   "decoys": [
+    [
+     {
+      "t": "Coffee bean",
+      "link": "Coffee bean",
+      "band": 3,
+      "s": {
+       "s": "Coffee is a beverage brewed from roasted, ground coffee beans.",
+       "a": 49,
+       "b": 61
+      }
+     },
+     {
+      "t": "Bitterness",
+      "link": "Bitterness",
+      "band": 3,
+      "s": {
+       "s": "Dark-colored and bitter, coffee has a stimulating effect on humans due to its caffeine content; however decaffeinated coffee is also commercially available.",
+       "a": 17,
+       "b": 23
+      }
+     }
+    ],
+    [
+     {
+      "t": "Forest",
+      "link": "Forest",
+      "band": 2,
+      "s": {
+       "s": "Deforestation or forest clearance is the removal and destruction of a forest or stand of trees from land that is then converted to non-forest use.",
+       "a": 70,
+       "b": 76
+      }
+     },
+     {
+      "t": "Land development",
+      "link": "Land development",
+      "band": 2,
+      "s": {
+       "s": "Deforestation or forest clearance is the removal and destruction of a forest or stand of trees from land that is then converted to non-forest use.",
+       "a": 118,
+       "b": 127
+      }
+     }
+    ],
+    [
+     {
+      "t": "Material culture",
+      "link": "Material culture",
+      "band": 2,
+      "s": {
+       "s": "The Bronze Age is an archaeological and anthropological term defining a phase in the development of material culture among ancient societies in Asia, the Near East and Europe.",
+       "a": 100,
+       "b": 116
+      }
+     },
+     {
+      "t": "Ancient Near East",
+      "link": "Ancient Near East",
+      "band": 2,
+      "s": {
+       "s": "The Bronze Age is an archaeological and anthropological term defining a phase in the development of material culture among ancient societies in Asia, the Near East and Europe.",
+       "a": 154,
+       "b": 163
+      }
+     }
+    ]
+   ],
+   "provenAt": "2026-12-20",
+   "proof": {
+    "method": "path of 3 on cleaned links; target not among start cleaned links; raw incoming links of target intersected with start cleaned links, every hit re-checked on cleaned links",
+    "rawTwoHopCandidates": 0,
+    "incomingRaw": 2170
+   }
+  },
+  {
+   "id": "m-banana-bigben",
+   "tier": "medium",
+   "theme": "food",
+   "start": "Banana",
+   "target": "Big Ben",
+   "best": 3,
+   "path": [
+    "Banana",
+    "Pakistan",
+    "BBC World Service",
+    "Big Ben"
+   ],
+   "steps": [
+    {
+     "link": "Pakistan",
+     "s": {
+      "s": "Similarly, phytoliths recovered from the Kot Diji archaeological site in Pakistan were interpreted as evidence that bananas were known to the Indus Valley civilisation.",
+      "a": 73,
+      "b": 81
+     }
+    },
+    {
+     "link": "BBC World Service",
+     "s": {
+      "s": "According to BBC, thousands of Uyghur Muslims live in Gilgit-Baltistan, some left Xinjiang, China and the thriving trading town of Kashgar in 1949, while others are later arrivals, claiming to escape political oppression.",
+      "a": 13,
+      "b": 16
+     }
+    },
+    {
+     "link": "Big Ben",
+     "s": {
+      "s": "The BBC World Service traditionally broadcasts the chimes of Big Ben in London at the start of a new year.",
+      "a": 61,
+      "b": 68
+     }
+    }
+   ],
+   "startBlurb": "A banana is an elongated, edible fruit that is botanically a berry produced by several kinds of large treelike herbaceous flowering plants in the genus Musa.",
+   "targetBlurb": "Big Ben is the nickname for the Great Bell of the Great Clock of Westminster, and, by extension, for the clock tower that stands at the north end of the Palace of Westminster in London, England.",
+   "targetRedirects": [
+    "Clock Tower (Westminster)",
+    "Great Bell of Westminster",
+    "Great Clock of Westminster",
+    "Westminster Clock Tower",
+    "The Tower of Big Ben",
+    "Big ben",
+    "Palace of Westminster Clock Tower",
+    "Big Ben, London",
+    "Clock Tower, Palace of Westminster",
+    "Palace of Westminster Clock Tower, Great Clock of Westminster",
+    "Big-ben",
+    "Westminster Clock",
+    "Elizabeth Tower",
+    "The Elizabeth Tower",
+    "Elizabeth Tower, Palace of Westminster",
+    "Big Ben (bell)",
+    "Big Ben bell",
+    "All through this hour",
+    "Elizabeth Tower (Big Ben)",
+    "Ayrton Light",
+    "Clock Tower, London",
+    "Big Ben Tower",
+    "London Clock Tower",
+    "The Big Ben"
+   ],
+   "decoys": [
+    [
+     {
+      "t": "Fruit",
+      "link": "Fruit",
+      "band": 3,
+      "s": {
+       "s": "A banana is an elongated, edible fruit that is botanically a berry produced by several kinds of large treelike herbaceous flowering plants in the genus Musa.",
+       "a": 33,
+       "b": 38
+      }
+     },
+     {
+      "t": "Berry (botany)",
+      "link": "Berry (botany)",
+      "band": 3,
+      "s": {
+       "s": "A banana is an elongated, edible fruit that is botanically a berry produced by several kinds of large treelike herbaceous flowering plants in the genus Musa.",
+       "a": 61,
+       "b": 66
+      }
+     }
+    ],
+    [
+     {
+      "t": "South Asia",
+      "link": "South Asia",
+      "band": 3,
+      "s": {
+       "s": "Pakistan, officially the Islamic Republic of Pakistan, is a country in South Asia.",
+       "a": 71,
+       "b": 81
+      }
+     },
+     {
+      "t": "List of countries and dependencies by population",
+      "link": "List of countries and dependencies by population",
+      "band": 3,
+      "s": {
+       "s": "It is the fifth-most populous country, with a population of over 241.5 million, having the second-largest Muslim population in the world as of 2023.",
+       "a": 10,
+       "b": 37
+      }
+     }
+    ],
+    [
+     {
+      "t": "Public broadcasting",
+      "link": "Public broadcasting",
+      "band": 3,
+      "s": {
+       "s": "The BBC World Service is a British public service broadcaster owned and operated by the BBC.",
+       "a": 35,
+       "b": 61
+      }
+     },
+     {
+      "t": "BBC",
+      "link": "BBC",
+      "band": 2,
+      "s": {
+       "s": "The BBC World Service is a British public service broadcaster owned and operated by the BBC.",
+       "a": 88,
+       "b": 91
+      }
+     }
+    ]
+   ],
+   "provenAt": "2026-12-20",
+   "proof": {
+    "method": "path of 3 on cleaned links; target not among start cleaned links; raw incoming links of target intersected with start cleaned links, every hit re-checked on cleaned links",
+    "rawTwoHopCandidates": 0,
+    "incomingRaw": 1037
+   }
+  },
+  {
+   "id": "m-volcano-hamlet",
+   "tier": "medium",
+   "theme": "literature",
+   "start": "Volcano",
+   "target": "Hamlet",
+   "best": 3,
+   "path": [
+    "Volcano",
+    "Pliny the Younger",
+    "Tragedy",
+    "Hamlet"
+   ],
+   "steps": [
+    {
+     "link": "Pliny the Younger",
+     "s": {
+      "s": "They are named after Pliny the Younger, who chronicled the Plinian eruption of Mount Vesuvius in 79 AD.",
+      "a": 21,
+      "b": 38
+     }
+    },
+    {
+     "link": "Tragedy",
+     "s": {
+      "s": "Pliny wrote his first work, a tragedy in Greek, at age 14.",
+      "a": 30,
+      "b": 37
+     }
+    },
+    {
+     "link": "Hamlet",
+     "s": {
+      "s": "Hamlet",
+      "a": 0,
+      "b": 6
+     }
+    }
+   ],
+   "startBlurb": "A volcano is a vent or fissure in the crust of a planetary-mass object that allows hot lava, volcanic ash, and gases to escape from a magma chamber below the surface.",
+   "targetBlurb": "Hamlet (/ˈhæmlɪt/) is a tragedy written by William Shakespeare sometime between 1599 and 1601.",
+   "targetRedirects": [
+    "The Tragedy of Hamlet, Prince of Denmark",
+    "Hamlet, Prince of Denmark",
+    "Hamlet (play)",
+    "The Tragicall Historie of Hamlet, Prince of Denmarke",
+    "Marcellus (Hamlet)",
+    "The Tragicall Historie of Hamlet, Prince of Denmarke.",
+    "The Murder of Gonzago",
+    "The Murder Of Gonzago",
+    "Man delights not me",
+    "Hamlet (Shakespeare)",
+    "Goodnight sweet prince",
+    "The Tragedy Of Hamlet Prince Of Denmark",
+    "The Tragedy of Hamlet",
+    "William Shakespeare's Hamlet",
+    "The Tragedy of Hamlet Prince of Denmark",
+    "The Revenge of Hamlett, Prince of Denmarke",
+    "The Tragical History Of Hamlet Prince of Denmark",
+    "The tragical history of Hamlet",
+    "The Tragical History of Hamlet, Prince of Denmark",
+    "Tragical History of Hamlet, Prince of Denmark",
+    "Tragical History of Hamlet Prince of Denmark",
+    "Bernardo (character)",
+    "Bernardo (Hamlet)",
+    "Hamletian",
+    "Hamlet of Denmark",
+    "What dreams may come...",
+    "The rest is silence (quote)",
+    "Shakespeare's Hamlet",
+    "Psychoanalysis of Hamlet",
+    "Murder most foul",
+    "Get thee to a nunnery",
+    "The rest is silence",
+    "G.I. Hamlet",
+    "Halmet",
+    "Gonzago",
+    "Hamlet (book)"
+   ],
+   "decoys": [
+    [
+     {
+      "t": "Crust (geology)",
+      "link": "Crust (geology)",
+      "band": 3,
+      "s": {
+       "s": "A volcano is a vent or fissure in the crust of a planetary-mass object that allows hot lava, volcanic ash, and gases to escape from a magma chamber below the surface.",
+       "a": 38,
+       "b": 43
+      }
+     },
+     {
+      "t": "Planetary-mass object",
+      "link": "Planetary-mass object",
+      "band": 3,
+      "s": {
+       "s": "A volcano is a vent or fissure in the crust of a planetary-mass object that allows hot lava, volcanic ash, and gases to escape from a magma chamber below the surface.",
+       "a": 49,
+       "b": 70
+      }
+     }
+    ],
+    [
+     {
+      "t": "Ancient Rome",
+      "link": "Ancient Rome",
+      "band": 2,
+      "s": {
+       "s": "Gaius Plinius Caecilius Secundus (born Gaius Caecilius or Gaius Caecilius Cilo; 61 – c. 113), better known in English as Pliny the Younger (/ˈplɪni/ PLIN-ee), was a lawyer, author, and magistrate of Ancient Rome.",
+       "a": 199,
+       "b": 211
+      }
+     },
+     {
+      "t": "Pliny the Elder",
+      "link": "Pliny the Elder",
+      "band": 3,
+      "s": {
+       "s": "Pliny's uncle, Pliny the Elder, helped raise and educate him.",
+       "a": 15,
+       "b": 30
+      }
+     }
+    ],
+    [
+     {
+      "t": "Drama",
+      "link": "Drama",
+      "band": 2,
+      "s": {
+       "s": "A tragedy is a genre of drama based on human suffering, specifically by way of terrible or sorrowful events that befall a main character or cast of characters.",
+       "a": 24,
+       "b": 29
+      }
+     },
+     {
+      "t": "Suffering",
+      "link": "Suffering",
+      "band": 2,
+      "s": {
+       "s": "A tragedy is a genre of drama based on human suffering, specifically by way of terrible or sorrowful events that befall a main character or cast of characters.",
+       "a": 45,
+       "b": 54
+      }
+     }
+    ]
+   ],
+   "provenAt": "2026-12-20",
+   "proof": {
+    "method": "path of 3 on cleaned links; target not among start cleaned links; raw incoming links of target intersected with start cleaned links, every hit re-checked on cleaned links",
+    "rawTwoHopCandidates": 0,
+    "incomingRaw": 4942
+   }
+  },
+  {
+   "id": "m-piano-flytrap",
+   "tier": "medium",
+   "theme": "nature",
+   "start": "Piano",
+   "target": "Venus flytrap",
+   "best": 3,
+   "path": [
+    "Piano",
+    "Scott Joplin",
+    "North Carolina",
+    "Venus flytrap"
+   ],
+   "steps": [
+    {
+     "link": "Scott Joplin",
+     "s": {
+      "s": "Ragtime music, popularized by composers such as Scott Joplin, reached a broader audience by 1900.",
+      "a": 48,
+      "b": 60
+     }
+    },
+    {
+     "link": "North Carolina",
+     "s": {
+      "s": "Joplin was the second of six children born to Giles Joplin, a former slave from North Carolina, and Florence Givens, a freeborn African-American woman from Kentucky.",
+      "a": 80,
+      "b": 94
+     }
+    },
+    {
+     "link": "Venus flytrap",
+     "s": {
+      "s": "…more specifically defined areas known as the Outer Banks, a string of sandy, narrow barrier islands separated from the mainland by sounds or inlets, including Albemarle Sound and Pamlico Sound, the native home of the venus flytrap, and the inner coastal plain, where longleaf pine trees are native.",
+      "a": 218,
+      "b": 231
+     }
+    }
+   ],
+   "startBlurb": "A piano is a keyboard instrument that produces sound when its keys are pressed, activating an action mechanism where hammers strike strings.",
+   "targetBlurb": "The Venus flytrap (Dionaea muscipula) is a carnivorous plant native to the temperate and subtropical wetlands of North Carolina and South Carolina, on the East Coast of the United States.",
+   "targetRedirects": [
+    "Venus fly trap",
+    "Venus's-Flytrap",
+    "Venus Fly-trap",
+    "Tipitiwitchet",
+    "Dionaea muscipula",
+    "Venus' flytrap",
+    "Dionea muscipula",
+    "Venus's-flytrap",
+    "Venus Fly Trap",
+    "Venus flytraps",
+    "Dionaea corymbosa",
+    "Dionaea crinita",
+    "Dionaea dentata",
+    "Dionaea heterodoxa",
+    "Dionaea muscicapa",
+    "Dionaea sensitiva",
+    "Dionaea sessiliflora",
+    "Dionaea uniflora",
+    "Drosera corymbosa",
+    "Drosera sessiliflora",
+    "Venus fly traps",
+    "Venus's flytrap",
+    "Venus Fly-Trap",
+    "Venus Fly trap",
+    "Venus' Flytrap",
+    "Venus Flytrap",
+    "Dionaea (plant)",
+    "Venus fly-trap"
+   ],
+   "decoys": [
+    [
+     {
+      "t": "Keyboard instrument",
+      "link": "Keyboard instrument",
+      "band": 3,
+      "s": {
+       "s": "A piano is a keyboard instrument that produces sound when its keys are pressed, activating an action mechanism where hammers strike strings.",
+       "a": 13,
+       "b": 32
+      }
+     },
+     {
+      "t": "Action (music)",
+      "link": "Action (music)",
+      "band": 3,
+      "s": {
+       "s": "A piano is a keyboard instrument that produces sound when its keys are pressed, activating an action mechanism where hammers strike strings.",
+       "a": 94,
+       "b": 100
+      }
+     }
+    ],
+    [
+     {
+      "t": "Composer",
+      "link": "Composer",
+      "band": 3,
+      "s": {
+       "s": "Scott Joplin (November 24, 1868 – April 1, 1917) was an American composer and pianist.",
+       "a": 65,
+       "b": 73
+      }
+     },
+     {
+      "t": "Pianist",
+      "link": "Pianist",
+      "band": 3,
+      "s": {
+       "s": "Scott Joplin (November 24, 1868 – April 1, 1917) was an American composer and pianist.",
+       "a": 78,
+       "b": 85
+      }
+     }
+    ],
+    [
+     {
+      "t": "U.S. state",
+      "link": "U.S. state",
+      "band": 2,
+      "s": {
+       "s": "North Carolina (/ˌkærəˈlaɪnə/ KAYR-ə-LIE-nə) is a state in the Southeastern and South Atlantic regions of the United States.",
+       "a": 50,
+       "b": 55
+      }
+     },
+     {
+      "t": "Southeastern United States",
+      "link": "Southeastern United States",
+      "band": 2,
+      "s": {
+       "s": "North Carolina (/ˌkærəˈlaɪnə/ KAYR-ə-LIE-nə) is a state in the Southeastern and South Atlantic regions of the United States.",
+       "a": 63,
+       "b": 75
+      }
+     }
+    ]
+   ],
+   "provenAt": "2026-12-20",
+   "proof": {
+    "method": "path of 3 on cleaned links; target not among start cleaned links; raw incoming links of target intersected with start cleaned links, every hit re-checked on cleaned links",
+    "rawTwoHopCandidates": 0,
+    "incomingRaw": 338
+   }
+  },
+  {
+   "id": "m-tea-machu",
+   "tier": "medium",
+   "theme": "history",
+   "start": "Tea",
+   "target": "Machu Picchu",
+   "best": 3,
+   "path": [
+    "Tea",
+    "Herbal medicine",
+    "Andes",
+    "Machu Picchu"
+   ],
+   "steps": [
+    {
+     "link": "Herbal medicine",
+     "s": {
+      "s": "…fashionable in Western Europe as part of the rise of Chinoiserie influence, especially among the British, who had such a high import demand of tea that they later started to cultivate tea on a large scale in colonial India and Ceylon, where tea had previously been used only as a herbal medicine.",
+      "a": 281,
+      "b": 296
+     }
+    },
+    {
+     "link": "Andes",
+     "s": {
+      "s": "In Andean healing practices, the use of entheogens, in particular the San Pedro cactus (Echinopsis pachanoi) is still a vital component, and has been around for millennia.",
+      "a": 3,
+      "b": 9
+     }
+    },
+    {
+     "link": "Machu Picchu",
+     "s": {
+      "s": "One of the few Inca sites the Spanish never found in their conquest was Machu Picchu, which lay hidden on a peak on the eastern edge of the Andes where they descend to the Amazon.",
+      "a": 72,
+      "b": 84
+     }
+    }
+   ],
+   "startBlurb": "Tea is an aromatic beverage prepared by infusion of hot or boiling fresh water with fresh or cured leaves of Camellia sinensis, an evergreen shrub native to East Asia that originated in the borderlands of southwestern China, northeast India and northern Myanmar.",
+   "targetBlurb": "Machu Picchu is a 15th-century Inca citadel located in the Eastern Cordillera of southern Peru on a mountain ridge at 2,430 meters (7,970 ft).",
+   "targetRedirects": [
+    "Machu Pichu",
+    "Macchu Picchu",
+    "Macchu Pichu",
+    "Machu Piccu",
+    "Manchu pichu",
+    "Machu picchu",
+    "Macchu pichu",
+    "Macchu picchu",
+    "Macchu piccu",
+    "Machupicchu",
+    "Machu Pikchu",
+    "2010 Machu Picchu floods",
+    "Machu Pitchu",
+    "Idol of the Incas",
+    "Machu Picchu, Peru",
+    "Hydroelectric Station (train station)",
+    "Maachu Pichu",
+    "Maachu Pichuu"
+   ],
+   "decoys": [
+    [
+     {
+      "t": "Infusion",
+      "link": "Infusion",
+      "band": 3,
+      "s": {
+       "s": "Tea is an aromatic beverage prepared by infusion of hot or boiling fresh water with fresh or cured leaves of Camellia sinensis, an evergreen shrub native to East Asia that originated in the borderlands of southwestern China, northeast India and northern Myanmar.",
+       "a": 40,
+       "b": 48
+      }
+     },
+     {
+      "t": "Boiling",
+      "link": "Boiling",
+      "band": 3,
+      "s": {
+       "s": "Tea is an aromatic beverage prepared by infusion of hot or boiling fresh water with fresh or cured leaves of Camellia sinensis, an evergreen shrub native to East Asia that originated in the borderlands of southwestern China, northeast India and northern Myanmar.",
+       "a": 59,
+       "b": 66
+      }
+     }
+    ],
+    [
+     {
+      "t": "Pharmacognosy",
+      "link": "Pharmacognosy",
+      "band": 3,
+      "s": {
+       "s": "Herbal medicine (also called herbalism, phytomedicine or phytotherapy) is the study of pharmacognosy and the use of medicinal plants, which are a basis of traditional medicine.",
+       "a": 87,
+       "b": 100
+      }
+     },
+     {
+      "t": "Medicinal plants",
+      "link": "Medicinal plants",
+      "band": 3,
+      "s": {
+       "s": "Herbal medicine (also called herbalism, phytomedicine or phytotherapy) is the study of pharmacognosy and the use of medicinal plants, which are a basis of traditional medicine.",
+       "a": 116,
+       "b": 132
+      }
+     }
+    ],
+    [
+     {
+      "t": "Spanish language",
+      "link": "Spanish language",
+      "band": 2,
+      "s": {
+       "s": "The Andes (/ˈændiːz/ AN-deez), Andes Mountains or Andean Mountain Range (Spanish: Cordillera de los Andes; Quechua: Anti) are the longest continental mountain range in the world, forming a continuous highland along the western edge of South America.",
+       "a": 73,
+       "b": 80
+      }
+     },
+     {
+      "t": "List of longest mountain chains on Earth",
+      "link": "List of longest mountain chains on Earth",
+      "band": 2,
+      "s": {
+       "s": "The Andes (/ˈændiːz/ AN-deez), Andes Mountains or Andean Mountain Range (Spanish: Cordillera de los Andes; Quechua: Anti) are the longest continental mountain range in the world, forming a continuous highland along the western edge of South America.",
+       "a": 130,
+       "b": 177
+      }
+     }
+    ]
+   ],
+   "provenAt": "2026-12-20",
+   "proof": {
+    "method": "path of 3 on cleaned links; target not among start cleaned links; raw incoming links of target intersected with start cleaned links, every hit re-checked on cleaned links",
+    "rawTwoHopCandidates": 0,
+    "incomingRaw": 928
+   }
+  },
+  {
+   "id": "m-skate-sistine",
+   "tier": "medium",
+   "theme": "art",
+   "start": "Skateboarding",
+   "target": "Sistine Chapel",
+   "best": 3,
+   "path": [
+    "Skateboarding",
+    "Olympic Games",
+    "Rome",
+    "Sistine Chapel"
+   ],
+   "steps": [
+    {
+     "link": "Olympic Games",
+     "s": {
+      "s": "The sport of skateboarding made its Olympics debut at the 2020 Summer Olympics in Tokyo, with both men's and women's events.",
+      "a": 36,
+      "b": 44
+     }
+    },
+    {
+     "link": "Rome",
+     "s": {
+      "s": "The only Olympic death linked to performance enhancing occurred at the 1960 Summer Olympics in Rome.",
+      "a": 95,
+      "b": 99
+     }
+    },
+    {
+     "link": "Sistine Chapel",
+     "s": {
+      "s": "Majestic works, as the new Saint Peter's Basilica, the Sistine Chapel and Ponte Sisto (the first bridge to be built across the Tiber since antiquity, although on Roman foundations) were created.",
+      "a": 55,
+      "b": 69
+     }
+    }
+   ],
+   "startBlurb": "Skateboarding is an action sport that involves riding and performing tricks using a skateboard, as well as a recreational activity, an art form, an entertainment industry job, and a method of transportation.",
+   "targetBlurb": "The Sistine Chapel (/ˈsɪstiːn/ SIST-een; Latin: Sacellum Sixtinum; Italian: Cappella Sistina [kapˈpɛlla siˈstiːna]) is a chapel in the Apostolic Palace, the pope's official residence in Vatican City.",
+   "targetRedirects": [
+    "Sistine chapel",
+    "Sixtine Chapel",
+    "Capella Sistina",
+    "Sixteen Chapel",
+    "Sistene chapel",
+    "Sistine chaple",
+    "Sistine",
+    "Sistine Capel",
+    "Sixteenth Chapel",
+    "Sixteenth chapel",
+    "16th chapel",
+    "16th Chapel",
+    "Capella Sixtina",
+    "The Sistine Chapel",
+    "Sacellum Sixtinum",
+    "Cappella Magna"
+   ],
+   "decoys": [
+    [
+     {
+      "t": "Extreme sport",
+      "link": "Extreme sport",
+      "band": 3,
+      "s": {
+       "s": "Skateboarding is an action sport that involves riding and performing tricks using a skateboard, as well as a recreational activity, an art form, an entertainment industry job, and a method of transportation.",
+       "a": 20,
+       "b": 32
+      }
+     },
+     {
+      "t": "Skateboarding trick",
+      "link": "Skateboarding trick",
+      "band": 3,
+      "s": {
+       "s": "Skateboarding is an action sport that involves riding and performing tricks using a skateboard, as well as a recreational activity, an art form, an entertainment industry job, and a method of transportation.",
+       "a": 58,
+       "b": 75
+      }
+     }
+    ],
+    [
+     {
+      "t": "French language",
+      "link": "French language",
+      "band": 3,
+      "s": {
+       "s": "The modern Olympic Games (French: Jeux olympiques), also known as the Olympics, are a series of international multi-sport events.",
+       "a": 26,
+       "b": 32
+      }
+     },
+     {
+      "t": "Multi-sport event",
+      "link": "Multi-sport event",
+      "band": 2,
+      "s": {
+       "s": "The modern Olympic Games (French: Jeux olympiques), also known as the Olympics, are a series of international multi-sport events.",
+       "a": 110,
+       "b": 128
+      }
+     }
+    ],
+    [
+     {
+      "t": "Capital city",
+      "link": "Capital city",
+      "band": 2,
+      "s": {
+       "s": "Rome is the capital and largest city of Italy.",
+       "a": 12,
+       "b": 19
+      }
+     },
+     {
+      "t": "Italy",
+      "link": "Italy",
+      "band": 2,
+      "s": {
+       "s": "Rome is the capital and largest city of Italy.",
+       "a": 40,
+       "b": 45
+      }
+     }
+    ]
+   ],
+   "provenAt": "2026-12-20",
+   "proof": {
+    "method": "path of 3 on cleaned links; target not among start cleaned links; raw incoming links of target intersected with start cleaned links, every hit re-checked on cleaned links",
+    "rawTwoHopCandidates": 0,
+    "incomingRaw": 1214
+   }
+  },
+  {
+   "id": "m-owl-rubik",
+   "tier": "medium",
+   "theme": "games",
+   "start": "Owl",
+   "target": "Rubik's Cube",
+   "best": 3,
+   "path": [
+    "Owl",
+    "Eurasian eagle-owl",
+    "Hungary",
+    "Rubik's Cube"
+   ],
+   "steps": [
+    {
+     "link": "Eurasian eagle-owl",
+     "s": {
+      "s": "The largest owls are two similarly sized species; the Eurasian eagle-owl (Bubo bubo) and Blakiston's fish owl (Ketupa blakistoni).",
+      "a": 54,
+      "b": 72
+     }
+    },
+    {
+     "link": "Hungary",
+     "s": {
+      "s": "Across from its south German range, this species range is nearly continuous into the Czech Republic, Slovakia, northern and eastern Hungary and very spottily into Poland.",
+      "a": 132,
+      "b": 139
+     }
+    },
+    {
+     "link": "Rubik's Cube",
+     "s": {
+      "s": "Notable Hungarian inventions include the lead dioxide match (János Irinyi), a type of carburetor (Donát Bánki, János Csonka), the electric (AC) train engine and generator (Kálmán Kandó), holography (Dennis Gabor), the Kalman filter (Rudolf E. Kálmán), and Rubik's Cube (Ernő Rubik).",
+      "a": 256,
+      "b": 268
+     }
+    }
+   ],
+   "startBlurb": "Owls are birds from the telluravian order Strigiformes (/ˈstrɪdʒəfɔːrmiːz/), typified by an upright posture, a large, broad head on a hypermobile neck, binocular vision, binaural hearing, sharp talons, and flight feathers adapted for silent pursuit.",
+   "targetBlurb": "The Rubik's Cube (Hungarian: Rubik-kocka) is a 3D combination puzzle invented in 1974 by Hungarian sculptor and professor of architecture Ernő Rubik.",
+   "targetRedirects": [
+    "Rubrik's cube",
+    "Rubiks cube",
+    "Rubik's cube",
+    "Rubix Cube",
+    "Patrick Bossert",
+    "Rubicks cube",
+    "Rubic's Cube",
+    "Rubik's-Cube",
+    "Rubick's cube",
+    "Rubiks Cubing",
+    "Rubik Cube",
+    "Rubix cube",
+    "Rubik’s cube",
+    "Rubic cube",
+    "Rubic's cube",
+    "Rubrick's cube",
+    "Rube cube",
+    "Rubiks Cube",
+    "Rubics Cube",
+    "Rubix's Cube",
+    "Rubics cube",
+    "Rubicks Cube",
+    "Rubick's Cube",
+    "Rubics' Cube",
+    "Rubicks' Cube",
+    "Rubix' Cube",
+    "Rubiks' Cube",
+    "Rubics' cube",
+    "Rubicks' cube",
+    "Rubix' cube",
+    "Rubiks' cube",
+    "Rubick Cube",
+    "Rubick cube",
+    "Rubik cube",
+    "Rubik-cube",
+    "Rubix-cube",
+    "Rubick-cube",
+    "Rubicks-cube",
+    "Rubiks'-Cube",
+    "Rubiks'-cube",
+    "Rubics'-cube",
+    "Rubicks'-cube",
+    "Rubik's-cube",
+    "Rubic's-cube",
+    "Rubick's-cube",
+    "Rubics'-Cube",
+    "Rubix'-cube",
+    "Rubic's-Cube",
+    "Roobics Cube",
+    "Roobick's Cube",
+    "Roobic's Cube",
+    "Roobiks Cube",
+    "Roobik's Cube",
+    "Roobicks cube",
+    "Roobics cube",
+    "Roobick's cube",
+    "Roobic's cube",
+    "Roobiks cube",
+    "Roobik's cube",
+    "Roobicks-Cube",
+    "Roobics-Cube",
+    "Roobick's-Cube",
+    "Roobiks-Cube",
+    "Roobik's-Cube",
+    "Roobicks-cube",
+    "Roobics-cube",
+    "Roobick's-cube",
+    "Roobiks-cube",
+    "Roobik's-cube",
+    "Roobix'-cube",
+    "Roobicks'-cube",
+    "Roobiks'-cube",
+    "Roobix-cube",
+    "Roobix cube",
+    "Roobix' cube",
+    "Roobicks' cube",
+    "Roobiks' cube",
+    "Roobics' cube",
+    "Roobix's cube",
+    "Roobiks' Cube",
+    "Roobics' Cube",
+    "Rubik's",
+    "Rubik's Cube software",
+    "The rubik's cube",
+    "Rubik's puzzle",
+    "Rubik's Cube in popular culture",
+    "Rubik's Cube in culture",
+    "Rubix cubes",
+    "Rubik's Cubism",
+    "Touchcube",
+    "Rubik's Touchcube",
+    "Rubiks TouchCube",
+    "Ruby Cube",
+    "Rubik's Cube in art",
+    "Rubik's V Cube",
+    "Rubiks V Cubes",
+    "V-cube 3",
+    "Rubik's Cubes",
+    "Singmaster notation",
+    "Cube puzzle notation",
+    "The Rubik's Cube",
+    "Algorithms for solving Rubik's Cubes",
+    "Rubik’s Cube",
+    "Rubik's cubes",
+    "RubixCube",
+    "Rubik's cube notation",
+    "43252003274489856000",
+    "43,252,003,274,489,856,000",
+    "WOWCube",
+    "Rubik's Cube solving"
+   ],
+   "decoys": [
+    [
+     {
+      "t": "Strigidae",
+      "link": "Strigidae",
+      "band": 3,
+      "s": {
+       "s": "Strigidae Tytonidae †Ogygoptyngidae (fossil) †Palaeoglaucidae (fossil) †Protostrigidae (fossil) †Sophiornithidae (fossil)",
+       "a": 0,
+       "b": 9
+      }
+     },
+     {
+      "t": "Tytonidae",
+      "link": "Tytonidae",
+      "band": 3,
+      "s": {
+       "s": "Strigidae Tytonidae †Ogygoptyngidae (fossil) †Palaeoglaucidae (fossil) †Protostrigidae (fossil) †Sophiornithidae (fossil)",
+       "a": 10,
+       "b": 19
+      }
+     }
+    ],
+    [
+     {
+      "t": "Eurasia",
+      "link": "Eurasia",
+      "band": 3,
+      "s": {
+       "s": "The Eurasian eagle-owl (Bubo bubo) is a species of eagle-owl, a type of bird that resides much over Eurasia.",
+       "a": 100,
+       "b": 107
+      }
+     },
+     {
+      "t": "Ear tuft",
+      "link": "Ear tuft",
+      "band": 3,
+      "s": {
+       "s": "This bird has distinctive ear tufts, with upper parts that are mottled with darker blackish colouring and tawny.",
+       "a": 26,
+       "b": 35
+      }
+     }
+    ],
+    [
+     {
+      "t": "Europe",
+      "link": "Europe",
+      "band": 2,
+      "s": {
+       "s": "– in Europe (green & dark grey)– in the European Union (green)",
+       "a": 5,
+       "b": 11
+      }
+     },
+     {
+      "t": "European Union",
+      "link": "European Union",
+      "band": 2,
+      "s": {
+       "s": "– in Europe (green & dark grey)– in the European Union (green)",
+       "a": 40,
+       "b": 54
+      }
+     }
+    ]
+   ],
+   "provenAt": "2026-12-20",
+   "proof": {
+    "method": "path of 3 on cleaned links; target not among start cleaned links; raw incoming links of target intersected with start cleaned links, every hit re-checked on cleaned links",
+    "rawTwoHopCandidates": 0,
+    "incomingRaw": 547
+   }
+  },
+  {
+   "id": "m-origami-niagara",
+   "tier": "medium",
+   "theme": "geography",
+   "start": "Origami",
+   "target": "Niagara Falls",
+   "best": 3,
+   "path": [
+    "Origami",
+    "Flatland",
+    "New York (state)",
+    "Niagara Falls"
+   ],
+   "steps": [
+    {
+     "link": "Flatland",
+     "s": {
+      "s": "In an interview, when asked about the subject, the author tells that he became fascinated with dimensions since reading the novel Flatland.",
+      "a": 130,
+      "b": 138
+     }
+    },
+    {
+     "link": "New York (state)",
+     "s": {
+      "s": "The League of Extraordinary Gentlemen, Volume 2, issue 3, in chapter 3 of the series of writings New Traveller's Almanac, it is mentioned that in an unknown basement of New York, Flatland was discovered by a mathematician.",
+      "a": 169,
+      "b": 177
+     }
+    },
+    {
+     "link": "Niagara Falls",
+     "s": {
+      "s": "Many of its landmarks are well known, including four out of ten of the world's most-visited tourist attractions in 2013: Times Square, Central Park, Niagara Falls, and Grand Central Terminal.",
+      "a": 149,
+      "b": 162
+     }
+    }
+   ],
+   "startBlurb": "Origami (折り紙) is the art and technique of folding paper.",
+   "targetBlurb": "Niagara Falls is a group of three waterfalls at the southern end of Niagara Gorge, spanning the border between the Canadian province of Ontario and the U.S. state of New York.",
+   "targetRedirects": [
+    "Niagra Falls",
+    "Niagara falls",
+    "Niagra falls",
+    "Niagara Falls power generation",
+    "Cataratas del Niágara",
+    "Cataratas del Niagara",
+    "Daredevils of Niagara Falls",
+    "Niagara Falls (N.Y. and Ont.)",
+    "Niagara Falls Power Generation",
+    "Roger Woodward (Niagara Falls)",
+    "Over Niagara Falls",
+    "Over the Falls in a barrel",
+    "NiagaraFalls",
+    "New York falls",
+    "New York Falls",
+    "Niagara River Treaty"
+   ],
+   "decoys": [
+    [
+     {
+      "t": "Kirigami",
+      "link": "Kirigami",
+      "band": 3,
+      "s": {
+       "s": "Origami folders often use the Japanese word kirigami to refer to designs which use cuts.",
+       "a": 44,
+       "b": 52
+      }
+     },
+     {
+      "t": "Edo period",
+      "link": "Edo period",
+      "band": 3,
+      "s": {
+       "s": "Traditional Japanese origami, which has been practiced since the Edo period (1603–1868), has often been less strict about these conventions, sometimes cutting the paper or using nonsquare shapes to start with.",
+       "a": 65,
+       "b": 75
+      }
+     }
+    ],
+    [
+     {
+      "t": "Satire",
+      "link": "Satire",
+      "band": 2,
+      "s": {
+       "s": "Flatland: A Romance of Many Dimensions is a satirical novella by the English theologian, Anglican priest and schoolmaster Edwin Abbott Abbott, first published in 1884 by Seeley & Co. of London.",
+       "a": 44,
+       "b": 53
+      }
+     },
+     {
+      "t": "Theology",
+      "link": "Theology",
+      "band": 3,
+      "s": {
+       "s": "Flatland: A Romance of Many Dimensions is a satirical novella by the English theologian, Anglican priest and schoolmaster Edwin Abbott Abbott, first published in 1884 by Seeley & Co. of London.",
+       "a": 77,
+       "b": 87
+      }
+     }
+    ],
+    [
+     {
+      "t": "U.S. state",
+      "link": "U.S. state",
+      "band": 2,
+      "s": {
+       "s": "New York, also called New York State (NYS), is a state located in the Northeastern United States.",
+       "a": 49,
+       "b": 54
+      }
+     },
+     {
+      "t": "New England",
+      "link": "New England",
+      "band": 2,
+      "s": {
+       "s": "Bordering New England to its east, Pennsylvania and New Jersey to the south, and Canada to its north, New York extends into both the Atlantic Ocean and the Great Lakes.",
+       "a": 10,
+       "b": 21
+      }
+     }
+    ]
+   ],
+   "provenAt": "2026-12-20",
+   "proof": {
+    "method": "path of 3 on cleaned links; target not among start cleaned links; raw incoming links of target intersected with start cleaned links, every hit re-checked on cleaned links",
+    "rawTwoHopCandidates": 0,
+    "incomingRaw": 1643
+   }
+  },
+  {
+   "id": "m-icecream-platypus",
+   "tier": "medium",
+   "theme": "animals",
+   "start": "Ice cream",
+   "target": "Platypus",
+   "best": 3,
+   "path": [
+    "Ice cream",
+    "Milk",
+    "Mammal",
+    "Platypus"
+   ],
+   "steps": [
+    {
+     "link": "Milk",
+     "s": {
+      "s": "Ice cream is a frozen dessert typically made from milk or cream that has been flavoured with a sweetener, either sugar or an alternative, and a spice, such as cocoa or vanilla, or with fruit, such as strawberries or peaches.",
+      "a": 50,
+      "b": 54
+     }
+    },
+    {
+     "link": "Mammal",
+     "s": {
+      "s": "It is the primary source of nutrition for young mammals before they are able to digest solid food.",
+      "a": 48,
+      "b": 55
+     }
+    },
+    {
+     "link": "Platypus",
+     "s": {
+      "s": "In an influential 1988 paper, Timothy Rowe defined Mammalia phylogenetically as the crown group of mammals, the clade consisting of the most recent common ancestor of living monotremes (echidnas and platypuses) and therians (marsupials and placentals) and all descendants of that ancestor.",
+      "a": 199,
+      "b": 209
+     }
+    }
+   ],
+   "startBlurb": "Ice cream is a frozen dessert typically made from milk or cream that has been flavoured with a sweetener, either sugar or an alternative, and a spice, such as cocoa or vanilla, or with fruit, such as strawberries or peaches.",
+   "targetBlurb": "The platypus (Ornithorhynchus anatinus), sometimes referred to as the duck-billed platypus, is a semiaquatic, egg-laying mammal endemic to eastern Australia, including Tasmania.",
+   "targetRedirects": [
+    "Duck-billed platypus",
+    "Ornithorhynchus",
+    "Duck-billed Platypus",
+    "Ornithorhynchus anatinus",
+    "Mallangong",
+    "Duck billed platapus",
+    "Platipous",
+    "Ornithorhyncus anatinus",
+    "Platipus",
+    "Plata-ma-pus",
+    "Platamapus",
+    "Duckbilled platypus",
+    "Platypuses",
+    "Ornithorhyncus",
+    "Platapus",
+    "Duck-mole",
+    "Marsupial duckbill",
+    "Duck billed platypus",
+    "Duck-Mole",
+    "Duck Mole",
+    "Duck mole",
+    "Duckbill platypus",
+    "Duck billed playtupus",
+    "Platypi",
+    "Platypodes",
+    "Duckmole",
+    "Palatipuses",
+    "Duck-Billed Platypus",
+    "Ornithorhynchus Anatinus",
+    "Duck-Fox",
+    "Ornithorhyncus Anatinus",
+    "Monotremes oviparous, ovum meroblastic",
+    "Duck Billed Platypus",
+    "Ornithorhyncus paradoxus",
+    "Beaver duck",
+    "Life cycle of the platypus"
+   ],
+   "decoys": [
+    [
+     {
+      "t": "Frozen dessert",
+      "link": "Frozen dessert",
+      "band": 3,
+      "s": {
+       "s": "Ice cream is a frozen dessert typically made from milk or cream that has been flavoured with a sweetener, either sugar or an alternative, and a spice, such as cocoa or vanilla, or with fruit, such as strawberries or peaches.",
+       "a": 15,
+       "b": 29
+      }
+     },
+     {
+      "t": "Cream",
+      "link": "Cream",
+      "band": 3,
+      "s": {
+       "s": "Ice cream is a frozen dessert typically made from milk or cream that has been flavoured with a sweetener, either sugar or an alternative, and a spice, such as cocoa or vanilla, or with fruit, such as strawberries or peaches.",
+       "a": 58,
+       "b": 63
+      }
+     }
+    ],
+    [
+     {
+      "t": "Food",
+      "link": "Food",
+      "band": 2,
+      "s": {
+       "s": "Milk is usually a white liquid food (but can be shades of yellow, cream, pink, or brown) produced by the mammary glands of lactating mammals.",
+       "a": 31,
+       "b": 35
+      }
+     },
+     {
+      "t": "Mammary gland",
+      "link": "Mammary gland",
+      "band": 2,
+      "s": {
+       "s": "Milk is usually a white liquid food (but can be shades of yellow, cream, pink, or brown) produced by the mammary glands of lactating mammals.",
+       "a": 105,
+       "b": 119
+      }
+     }
+    ],
+    [
+     {
+      "t": "Vertebrate",
+      "link": "Vertebrate",
+      "band": 2,
+      "s": {
+       "s": "A mammal (from Latin mamma 'breast') is a vertebrate animal of the class Mammalia (/məˈmeɪli.ə/).",
+       "a": 42,
+       "b": 52
+      }
+     },
+     {
+      "t": "Mammary gland",
+      "link": "Mammary gland",
+      "band": 2,
+      "s": {
+       "s": "Mammals are characterized by the presence of milk-producing mammary glands for feeding their young, a broad neocortex region of the brain, fur or hair, and three middle ear bones.",
+       "a": 60,
+       "b": 74
+      }
+     }
+    ]
+   ],
+   "provenAt": "2026-12-20",
+   "proof": {
+    "method": "path of 3 on cleaned links; target not among start cleaned links; raw incoming links of target intersected with start cleaned links, every hit re-checked on cleaned links",
+    "rawTwoHopCandidates": 0,
+    "incomingRaw": 749
+   }
+  },
+  {
+   "id": "m-lego-everest",
+   "tier": "medium",
+   "theme": "geography",
+   "start": "Lego",
+   "target": "Mount Everest",
+   "best": 3,
+   "path": [
+    "Lego",
+    "Gear",
+    "China",
+    "Mount Everest"
+   ],
+   "steps": [
+    {
+     "link": "Gear",
+     "s": {
+      "s": "Lego consists of variously coloured interlocking plastic bricks made of acrylonitrile butadiene styrene (ABS) that accompany an array of gears, figurines called minifigures, and various other parts.",
+      "a": 137,
+      "b": 142
+     }
+    },
+    {
+     "link": "China",
+     "s": {
+      "s": "The earliest surviving gears date to 4th century BC China, during the Warring States period, which have been preserved at the Luoyang Museum in Henan Province, China.",
+      "a": 52,
+      "b": 57
+     }
+    },
+    {
+     "link": "Mount Everest",
+     "s": {
+      "s": "The world's highest point, Mount Everest (8,848 metres or 29,029 feet above sea level), lies on the border with Nepal.",
+      "a": 27,
+      "b": 40
+     }
+    }
+   ],
+   "startBlurb": "Lego (/ˈlɛɡoʊ/ , LEG-oh; Danish: [ˈle̝ːko]) is a brand of plastic construction toys manufactured by the Lego Group, a privately held company based in Billund, Denmark.",
+   "targetBlurb": "Mount Everest is the highest mountain on Earth above sea level.",
+   "targetRedirects": [
+    "Everest",
+    "Mount Qomolangma",
+    "Mt. Qomolangma",
+    "Mount Sagarmatha",
+    "Qomolangma",
+    "Chomolangma",
+    "Mt. Everest",
+    "Peak XV",
+    "Mount everest",
+    "Everest, Mount",
+    "Chomolungma",
+    "Mount Evrest",
+    "Qomolangma Feng",
+    "Mt Everest",
+    "Sagarmatha",
+    "Chumulangma",
+    "Zhumulangma",
+    "सगरमाथा",
+    "珠穆朗瑪峰",
+    "Zhūmùlǎngmǎ Fēng",
+    "聖母峰",
+    "Shèngmǔ Fēng",
+    "Mont Everest",
+    "Sargamatha",
+    "Forehead of the Sky",
+    "Devgiri",
+    "Highest mountain in the world",
+    "Highest mountain in Asia",
+    "Mount Everast",
+    "Mt everest",
+    "Mt. Everest expedition",
+    "Qolomongma",
+    "Mount Qolomongma",
+    "Shengmu Feng",
+    "Zhumulangma Feng",
+    "Peak 15",
+    "Mount Hymalaya",
+    "Everest, Mount (China and Nepal)",
+    "Everest (mountain)",
+    "Mount Chomolungma",
+    "Mount Sagarmāthā",
+    "Kazi Sherpa",
+    "Jhomolangma",
+    "Mount Everist",
+    "珠穆朗玛峰",
+    "Yellow Band",
+    "Everest Peak",
+    "Mount Everest expedition",
+    "Traffic in Mount Everest",
+    "ཇོ་མོ་གླང་མ",
+    "珠穆朗玛",
+    "8848",
+    "Sagarmāthā",
+    "Mtn Everest",
+    "Mtn. Everest",
+    "Mountain Everest",
+    "Southeast ridge",
+    "Northeast ridge",
+    "Everest Mountain",
+    "Mount Everset",
+    "Chamolangma",
+    "Jomolangma"
+   ],
+   "decoys": [
+    [
+     {
+      "t": "Construction set",
+      "link": "Construction set",
+      "band": 3,
+      "s": {
+       "s": "Lego (/ˈlɛɡoʊ/ , LEG-oh; Danish: [ˈle̝ːko]) is a brand of plastic construction toys manufactured by the Lego Group, a privately held company based in Billund, Denmark.",
+       "a": 66,
+       "b": 83
+      }
+     },
+     {
+      "t": "The Lego Group",
+      "link": "The Lego Group",
+      "band": 2,
+      "s": {
+       "s": "Lego (/ˈlɛɡoʊ/ , LEG-oh; Danish: [ˈle̝ːko]) is a brand of plastic construction toys manufactured by the Lego Group, a privately held company based in Billund, Denmark.",
+       "a": 100,
+       "b": 114
+      }
+     }
+    ],
+    [
+     {
+      "t": "Machine element",
+      "link": "Machine element",
+      "band": 3,
+      "s": {
+       "s": "A gear or gearwheel, also called a toothed wheel, or cog is a rotating machine part typically used to transmit rotational motion or torque by means of a series of \"teeth\" that engage with compatible teeth of another gear or other part.",
+       "a": 71,
+       "b": 83
+      }
+     },
+     {
+      "t": "Rotation",
+      "link": "Rotation",
+      "band": 2,
+      "s": {
+       "s": "A gear or gearwheel, also called a toothed wheel, or cog is a rotating machine part typically used to transmit rotational motion or torque by means of a series of \"teeth\" that engage with compatible teeth of another gear or other part.",
+       "a": 111,
+       "b": 128
+      }
+     }
+    ],
+    [
+     {
+      "t": "East Asia",
+      "link": "East Asia",
+      "band": 2,
+      "s": {
+       "s": "China, officially the People's Republic of China (PRC), is a country in East Asia.",
+       "a": 72,
+       "b": 81
+      }
+     },
+     {
+      "t": "Special administrative regions of China",
+      "link": "Special administrative regions of China",
+      "band": 2,
+      "s": {
+       "s": "It is divided into 33 province-level divisions, including two special administrative regions.",
+       "a": 62,
+       "b": 92
+      }
+     }
+    ]
+   ],
+   "provenAt": "2026-12-20",
+   "proof": {
+    "method": "path of 3 on cleaned links; target not among start cleaned links; raw incoming links of target intersected with start cleaned links, every hit re-checked on cleaned links",
+    "rawTwoHopCandidates": 0,
+    "incomingRaw": 2801
+   }
+  }
+ ]
+}

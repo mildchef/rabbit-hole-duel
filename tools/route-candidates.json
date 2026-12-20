@@ -1,0 +1,1655 @@
+{
+ "note": "Candidates from tools/find-routes.mjs (raw links). Only verify.html proves routes.",
+ "routes": [
+  {
+   "id": "e-telescope",
+   "tier": "easy",
+   "theme": "science",
+   "start": "Telescope",
+   "target": "Leaning Tower of Pisa",
+   "paths": [
+    [
+     "Galileo Galilei"
+    ]
+   ]
+  },
+  {
+   "id": "e-pizza",
+   "tier": "easy",
+   "theme": "food",
+   "start": "Pizza",
+   "target": "Mount Vesuvius",
+   "paths": [
+    [
+     "Italy"
+    ],
+    [
+     "Campania"
+    ],
+    [
+     "Naples"
+    ],
+    [
+     "History of pizza"
+    ],
+    [
+     "Neapolitan pizza"
+    ],
+    [
+     "List of pizza varieties by country"
+    ],
+    [
+     "Sicily"
+    ],
+    [
+     "Pompeii"
+    ]
+   ]
+  },
+  {
+   "id": "e-basketball",
+   "tier": "easy",
+   "theme": "sports",
+   "start": "Basketball",
+   "target": "Space Jam",
+   "paths": [
+    [
+     "Charles Barkley"
+    ],
+    [
+     "Air Jordan"
+    ],
+    [
+     "Del Harris"
+    ],
+    [
+     "Larry Bird"
+    ],
+    [
+     "Jerry Sloan"
+    ],
+    [
+     "Jerry Reinsdorf"
+    ],
+    [
+     "Jordan Rules"
+    ],
+    [
+     "Michael Jordan"
+    ]
+   ]
+  },
+  {
+   "id": "e-titanic",
+   "tier": "easy",
+   "theme": "history",
+   "start": "Titanic",
+   "target": "Giant's Causeway",
+   "paths": [
+    [
+     "United Kingdom"
+    ],
+    [
+     "Northern Ireland"
+    ],
+    [
+     "Greenwich"
+    ],
+    [
+     "Belfast Lough"
+    ],
+    [
+     "Forth Bridge"
+    ],
+    [
+     "Ulster Museum"
+    ],
+    [
+     "Liverpool"
+    ]
+   ]
+  },
+  {
+   "id": "e-kangaroo",
+   "tier": "easy",
+   "theme": "animals",
+   "start": "Kangaroo",
+   "target": "Sydney Opera House",
+   "paths": [
+    [
+     "Culture of Australia"
+    ],
+    [
+     "National symbols of Australia"
+    ],
+    [
+     "Australia (continent)"
+    ],
+    [
+     "Great Barrier Reef"
+    ],
+    [
+     "New South Wales"
+    ],
+    [
+     "Rolf Harris"
+    ]
+   ]
+  },
+  {
+   "id": "e-honey",
+   "tier": "easy",
+   "theme": "food",
+   "start": "Honey",
+   "target": "Great Pyramid of Giza",
+   "paths": [
+    [
+     "Archaeology"
+    ],
+    [
+     "Ancient Egypt"
+    ]
+   ]
+  },
+  {
+   "id": "e-chocolate",
+   "tier": "easy",
+   "theme": "food",
+   "start": "Chocolate",
+   "target": "Tenochtitlan",
+   "paths": [
+    [
+     "Mesoamerica"
+    ],
+    [
+     "Theobroma cacao"
+    ],
+    [
+     "Hernán Cortés"
+    ],
+    [
+     "Moctezuma II"
+    ],
+    [
+     "Aztec Empire"
+    ],
+    [
+     "Nahuatl"
+    ],
+    [
+     "Olmecs"
+    ],
+    [
+     "Conquistador"
+    ]
+   ]
+  },
+  {
+   "id": "e-shark",
+   "tier": "easy",
+   "theme": "film",
+   "start": "Shark",
+   "target": "Jaws (film)",
+   "paths": [
+    [
+     "Great white shark"
+    ],
+    [
+     "Peter Benchley"
+    ],
+    [
+     "Jaws (novel)"
+    ],
+    [
+     "List of natural horror films"
+    ],
+    [
+     "Jaws (franchise)"
+    ],
+    [
+     "Steven Spielberg"
+    ],
+    [
+     "Finding Nemo"
+    ],
+    [
+     "Deep Blue Sea (1999 film)"
+    ]
+   ]
+  },
+  {
+   "id": "e-volcano",
+   "tier": "easy",
+   "theme": "geography",
+   "start": "Volcano",
+   "target": "Pompeii",
+   "paths": [
+    [
+     "Volcanic ash"
+    ],
+    [
+     "Lava"
+    ],
+    [
+     "Fresco"
+    ],
+    [
+     "Latin"
+    ],
+    [
+     "Santorini"
+    ],
+    [
+     "Aeolian Islands"
+    ],
+    [
+     "Mount Vesuvius"
+    ],
+    [
+     "Pliny the Younger"
+    ]
+   ]
+  },
+  {
+   "id": "e-guitar",
+   "tier": "easy",
+   "theme": "music",
+   "start": "Guitar",
+   "target": "Woodstock",
+   "paths": [
+    [
+     "Heavy metal music"
+    ],
+    [
+     "Rock music"
+    ],
+    [
+     "String instrument"
+    ],
+    [
+     "Jimi Hendrix"
+    ],
+    [
+     "New-age music"
+    ],
+    [
+     "Fender (company)"
+    ],
+    [
+     "Guild Guitar Company"
+    ],
+    [
+     "Bass amplifier"
+    ]
+   ]
+  },
+  {
+   "id": "m-sax-fuji",
+   "tier": "medium",
+   "theme": "music",
+   "start": "Saxophone",
+   "target": "Mount Fuji",
+   "paths": [
+    [
+     "Brussels",
+     "Tokyo"
+    ],
+    [
+     "Czechoslovakia",
+     "Japan"
+    ],
+    [
+     "Sulawesi",
+     "Honshu"
+    ],
+    [
+     "The New York Times",
+     "Japan"
+    ],
+    [
+     "University of Michigan",
+     "Japan"
+    ],
+    [
+     "Vulcanization",
+     "Volcano"
+    ],
+    [
+     "Blood, Sweat & Tears",
+     "Japan"
+    ],
+    [
+     "Yamaha Corporation",
+     "Japan"
+    ],
+    [
+     "Yamaha Corporation",
+     "Shizuoka Prefecture"
+    ],
+    [
+     "Plating",
+     "Japan"
+    ]
+   ]
+  },
+  {
+   "id": "m-penguin-eiffel",
+   "tier": "medium",
+   "theme": "animals",
+   "start": "Penguin",
+   "target": "Eiffel Tower",
+   "paths": [
+    [
+     "Charles Lucien Bonaparte",
+     "Paris"
+    ],
+    [
+     "Alphonse Milne-Edwards",
+     "Paris"
+    ],
+    [
+     "Atlantic Ocean",
+     "European Union"
+    ],
+    [
+     "Latin",
+     "European Union"
+    ],
+    [
+     "Silurian",
+     "Prague"
+    ],
+    [
+     "Smithsonian Institution",
+     "Washington Monument"
+    ],
+    [
+     "ISSN",
+     "Paris"
+    ],
+    [
+     "Digital object identifier",
+     "European Union"
+    ],
+    [
+     "International Ornithologists' Union",
+     "Paris"
+    ],
+    [
+     "Waterfowl hunting",
+     "European Union"
+    ]
+   ]
+  },
+  {
+   "id": "m-chess-reef",
+   "tier": "medium",
+   "theme": "games",
+   "start": "Chess",
+   "target": "Great Barrier Reef",
+   "paths": [
+    [
+     "History of India",
+     "World Heritage Site"
+    ],
+    [
+     "Board game",
+     "Caucasus"
+    ],
+    [
+     "Baku",
+     "World Heritage Site"
+    ],
+    [
+     "Europe",
+     "Climate change"
+    ],
+    [
+     "Edinburgh",
+     "World Heritage Site"
+    ],
+    [
+     "History of India",
+     "Red Sea"
+    ],
+    [
+     "Alexander Alekhine",
+     "Google Maps"
+    ],
+    [
+     "Christchurch",
+     "Climate change"
+    ],
+    [
+     "Chess in the arts",
+     "Europe"
+    ],
+    [
+     "App Store (Apple)",
+     "Google Maps"
+    ]
+   ]
+  },
+  {
+   "id": "m-coffee-stonehenge",
+   "tier": "medium",
+   "theme": "food",
+   "start": "Coffee",
+   "target": "Stonehenge",
+   "paths": [
+    [
+     "Deforestation",
+     "Bronze Age"
+    ],
+    [
+     "Deforestation",
+     "Neolithic"
+    ],
+    [
+     "Mug",
+     "Bronze Age"
+    ],
+    [
+     "Mug",
+     "Neolithic"
+    ],
+    [
+     "Aramaic",
+     "Bronze Age"
+    ],
+    [
+     "Crete",
+     "Bronze Age"
+    ],
+    [
+     "Crete",
+     "Neolithic"
+    ],
+    [
+     "Indonesia",
+     "Megalith"
+    ],
+    [
+     "Ottoman Empire",
+     "Bronze Age"
+    ],
+    [
+     "Americas",
+     "Three-age system"
+    ]
+   ]
+  },
+  {
+   "id": "m-basketball-mona",
+   "tier": "medium",
+   "theme": "sports",
+   "start": "Basketball",
+   "target": "Mona Lisa",
+   "paths": [
+    [
+     "Calcio storico fiorentino",
+     "Italian Renaissance"
+    ],
+    [
+     "Italy",
+     "Italian Renaissance"
+    ],
+    [
+     "Italy",
+     "Leonardo da Vinci"
+    ],
+    [
+     "Edmonton",
+     "Populus"
+    ],
+    [
+     "Dowel",
+     "Populus"
+    ],
+    [
+     "Rimini",
+     "Leonardo da Vinci"
+    ],
+    [
+     "Rimini",
+     "Louvre"
+    ],
+    [
+     "Maple",
+     "Populus"
+    ],
+    [
+     "Wrestling",
+     "Francis I of France"
+    ],
+    [
+     "Circulatory system",
+     "Sonar"
+    ]
+   ]
+  },
+  {
+   "id": "m-banana-bigben",
+   "tier": "medium",
+   "theme": "food",
+   "start": "Banana",
+   "target": "Big Ben",
+   "paths": [
+    [
+     "Pakistan",
+     "BBC World Service"
+    ],
+    [
+     "Panama disease",
+     "London"
+    ],
+    [
+     "BBC News",
+     "BBC Radio 4"
+    ],
+    [
+     "BBC News",
+     "BBC World Service"
+    ],
+    [
+     "Gene bank",
+     "London"
+    ],
+    [
+     "Africa",
+     "BBC World Service"
+    ],
+    [
+     "BBC",
+     "BBC Radio 4"
+    ],
+    [
+     "BBC",
+     "BBC World Service"
+    ],
+    [
+     "Sabah",
+     "Palace of Westminster"
+    ],
+    [
+     "Soil",
+     "BBC World Service"
+    ]
+   ]
+  },
+  {
+   "id": "m-guitar-taj",
+   "tier": "medium",
+   "theme": "music",
+   "start": "Guitar",
+   "target": "Taj Mahal",
+   "paths": [
+    [
+     "Baroque",
+     "Indo-Islamic architecture"
+    ],
+    [
+     "Baroque",
+     "Mughal architecture"
+    ],
+    [
+     "Hittites",
+     "Mughal Empire"
+    ],
+    [
+     "Paris",
+     "World Heritage Site"
+    ],
+    [
+     "Metropolitan Museum of Art",
+     "Mughal Empire"
+    ],
+    [
+     "Brass",
+     "Turquoise"
+    ],
+    [
+     "Hittites",
+     "Indo-Persian culture"
+    ],
+    [
+     "Paris",
+     "Christ the Redeemer (statue)"
+    ],
+    [
+     "Renaissance",
+     "Aurangzeb"
+    ],
+    [
+     "Stainless steel",
+     "Turquoise"
+    ]
+   ]
+  },
+  {
+   "id": "m-honey-ggb",
+   "tier": "medium",
+   "theme": "animals",
+   "start": "Honey",
+   "target": "Golden Gate Bridge",
+   "paths": [
+    [
+     "Western honey bee",
+     "California"
+    ],
+    [
+     "Kalmia latifolia",
+     "California"
+    ],
+    [
+     "Cotton",
+     "California"
+    ],
+    [
+     "Clostridium botulinum",
+     "California"
+    ],
+    [
+     "Cherry",
+     "California"
+    ],
+    [
+     "Chestnut",
+     "California"
+    ],
+    [
+     "Orland, California",
+     "California"
+    ],
+    [
+     "Azalea",
+     "California"
+    ],
+    [
+     "Fir",
+     "California"
+    ],
+    [
+     "List of diseases of the honey bee",
+     "California"
+    ]
+   ]
+  },
+  {
+   "id": "m-volcano-hamlet",
+   "tier": "medium",
+   "theme": "literature",
+   "start": "Volcano",
+   "target": "Hamlet",
+   "paths": [
+    [
+     "Iceland",
+     "Denmark"
+    ],
+    [
+     "Netherlands",
+     "Denmark"
+    ],
+    [
+     "Oxford English Dictionary",
+     "William Shakespeare"
+    ],
+    [
+     "Pliny the Younger",
+     "Tragedy"
+    ],
+    [
+     "Dionysus",
+     "Tragedy"
+    ],
+    [
+     "Dionysus",
+     "William Shakespeare"
+    ],
+    [
+     "Seneca the Younger",
+     "The Spanish Tragedy"
+    ],
+    [
+     "Seneca the Younger",
+     "Tragedy"
+    ],
+    [
+     "Land reclamation",
+     "Denmark"
+    ],
+    [
+     "Public domain",
+     "William Shakespeare"
+    ]
+   ]
+  },
+  {
+   "id": "m-bicycle-trex",
+   "tier": "medium",
+   "theme": "science",
+   "start": "Bicycle",
+   "target": "Tyrannosaurus",
+   "paths": [
+    [
+     "Bamboo",
+     "Cretaceous"
+    ],
+    [
+     "Hand",
+     "Bird"
+    ],
+    [
+     "Hand",
+     "Dinosaur"
+    ],
+    [
+     "Proceedings of the Royal Society",
+     "Paleontology"
+    ],
+    [
+     "Play (activity)",
+     "Bird"
+    ],
+    [
+     "Duke University",
+     "University of Washington"
+    ],
+    [
+     "Barbie",
+     "University of Washington"
+    ],
+    [
+     "Carpool",
+     "University of Washington"
+    ],
+    [
+     "Bicycle locker",
+     "University of Washington"
+    ],
+    [
+     "Oxford",
+     "Triceratops"
+    ]
+   ]
+  },
+  {
+   "id": "m-cheese-hubble",
+   "tier": "medium",
+   "theme": "space",
+   "start": "Cheese",
+   "target": "Hubble Space Telescope",
+   "paths": [
+    [
+     "Carbon dioxide",
+     "NASA"
+    ],
+    [
+     "Milk",
+     "Ultraviolet"
+    ],
+    [
+     "Nitrogen",
+     "NASA"
+    ],
+    [
+     "Mold",
+     "Ultraviolet"
+    ],
+    [
+     "China",
+     "Low Earth orbit"
+    ],
+    [
+     "Charles Dickens",
+     "NASA"
+    ],
+    [
+     "Central Asia",
+     "NASA"
+    ],
+    [
+     "Centers for Disease Control and Prevention",
+     "NASA"
+    ],
+    [
+     "Europe",
+     "European Space Agency"
+    ],
+    [
+     "Germany",
+     "European Space Agency"
+    ]
+   ]
+  },
+  {
+   "id": "m-piano-flytrap",
+   "tier": "medium",
+   "theme": "nature",
+   "start": "Piano",
+   "target": "Venus flytrap",
+   "paths": [
+    [
+     "Scott Joplin",
+     "North Carolina"
+    ],
+    [
+     "Composite material",
+     "Plant"
+    ],
+    [
+     "Beech",
+     "Plant"
+    ],
+    [
+     "Spruce",
+     "Plant"
+    ],
+    [
+     "Hornbeam",
+     "Plant"
+    ],
+    [
+     "Pinus lambertiana",
+     "Plant"
+    ],
+    [
+     "Tilia americana",
+     "Plant"
+    ],
+    [
+     "Maple",
+     "Plant"
+    ],
+    [
+     "New York (state)",
+     "North Carolina"
+    ],
+    [
+     "Boston",
+     "North Carolina"
+    ]
+   ]
+  },
+  {
+   "id": "m-tea-machu",
+   "tier": "medium",
+   "theme": "history",
+   "start": "Tea",
+   "target": "Machu Picchu",
+   "paths": [
+    [
+     "Japan",
+     "Inca Empire"
+    ],
+    [
+     "Japan",
+     "World Heritage Site"
+    ],
+    [
+     "Mongol Empire",
+     "Inca Empire"
+    ],
+    [
+     "Herbal medicine",
+     "Andes"
+    ],
+    [
+     "Northeast India",
+     "World Heritage Site"
+    ],
+    [
+     "British people",
+     "Peru"
+    ],
+    [
+     "British people",
+     "World Heritage Site"
+    ],
+    [
+     "The New York Times",
+     "Andes"
+    ],
+    [
+     "Tang dynasty",
+     "Inca Empire"
+    ],
+    [
+     "Silk Road",
+     "World Heritage Site"
+    ]
+   ]
+  },
+  {
+   "id": "m-skate-sistine",
+   "tier": "medium",
+   "theme": "art",
+   "start": "Skateboarding",
+   "target": "Sistine Chapel",
+   "paths": [
+    [
+     "Olympic Games",
+     "Rome"
+    ],
+    [
+     "Tokyo",
+     "Rome"
+    ],
+    [
+     "Aggressive inline skating",
+     "Rome"
+    ],
+    [
+     "Andy Warhol",
+     "Vatican City"
+    ],
+    [
+     "Boxing",
+     "Rome"
+    ],
+    [
+     "Finland",
+     "Holy See"
+    ],
+    [
+     "Finland",
+     "Vatican City"
+    ],
+    [
+     "Fencing",
+     "Rome"
+    ],
+    [
+     "Judo",
+     "Rome"
+    ],
+    [
+     "Los Angeles",
+     "Rome"
+    ]
+   ]
+  },
+  {
+   "id": "m-owl-rubik",
+   "tier": "medium",
+   "theme": "games",
+   "start": "Owl",
+   "target": "Rubik's Cube",
+   "paths": [
+    [
+     "Eurasian eagle-owl",
+     "Hungary"
+    ],
+    [
+     "Finland",
+     "Hungary"
+    ],
+    [
+     "Short-eared owl",
+     "Hungary"
+    ],
+    [
+     "Bogeyman",
+     "Hungary"
+    ],
+    [
+     "Enantiornithes",
+     "Hungary"
+    ],
+    [
+     "Athene (bird)",
+     "Hungary"
+    ],
+    [
+     "Rodent",
+     "Spatial ability"
+    ],
+    [
+     "Human uses of birds",
+     "Hungary"
+    ],
+    [
+     "Tinamou",
+     "Hungary"
+    ],
+    [
+     "Twilight",
+     "Hungary"
+    ]
+   ]
+  },
+  {
+   "id": "m-choc-liberty",
+   "tier": "medium",
+   "theme": "history",
+   "start": "Chocolate",
+   "target": "Statue of Liberty",
+   "paths": [
+    [
+     "Ice cream",
+     "New York City"
+    ],
+    [
+     "Calcium",
+     "Copper"
+    ],
+    [
+     "Cadmium",
+     "Copper"
+    ],
+    [
+     "Caffeine",
+     "Copper"
+    ],
+    [
+     "Ecuador",
+     "New York City"
+    ],
+    [
+     "Encyclopædia Britannica",
+     "New York City"
+    ],
+    [
+     "Iron",
+     "Copper"
+    ],
+    [
+     "International Labour Organization",
+     "New York City"
+    ],
+    [
+     "Lead",
+     "Copper"
+    ],
+    [
+     "Magnesium",
+     "Copper"
+    ]
+   ]
+  },
+  {
+   "id": "m-octopus-pisa",
+   "tier": "medium",
+   "theme": "animals",
+   "start": "Octopus",
+   "target": "Leaning Tower of Pisa",
+   "paths": [
+    [
+     "Neogene",
+     "Italy"
+    ],
+    [
+     "Paleogene",
+     "Italy"
+    ],
+    [
+     "Cephalopod ink",
+     "Italy"
+    ],
+    [
+     "Triassic",
+     "Italy"
+    ],
+    [
+     "European Union",
+     "Italy"
+    ],
+    [
+     "Octopus",
+     "Pisa"
+    ],
+    [
+     "Pisa",
+     "Italy"
+    ],
+    [
+     "Pisa",
+     "Piazza dei Miracoli"
+    ],
+    [
+     "Pigment",
+     "Italy"
+    ],
+    [
+     "Minoan civilization",
+     "Pisa"
+    ]
+   ]
+  },
+  {
+   "id": "m-tennis-komodo",
+   "tier": "medium",
+   "theme": "animals",
+   "start": "Tennis",
+   "target": "Komodo dragon",
+   "paths": [
+    [
+     "France",
+     "Indonesia"
+    ],
+    [
+     "Belgium",
+     "Indonesia"
+    ],
+    [
+     "Brazil",
+     "Indonesia"
+    ],
+    [
+     "Badminton",
+     "Indonesia"
+    ],
+    [
+     "China",
+     "Indonesia"
+    ],
+    [
+     "List of female tennis players",
+     "Indonesia"
+    ],
+    [
+     "Far East",
+     "Indonesia"
+    ],
+    [
+     "Italy",
+     "Indonesia"
+    ],
+    [
+     "ISBN",
+     "Indonesia"
+    ],
+    [
+     "Kazakhstan",
+     "Indonesia"
+    ]
+   ]
+  },
+  {
+   "id": "m-origami-niagara",
+   "tier": "medium",
+   "theme": "geography",
+   "start": "Origami",
+   "target": "Niagara Falls",
+   "paths": [
+    [
+     "Gargoyle",
+     "Ontario"
+    ],
+    [
+     "Flatland",
+     "New York (state)"
+    ],
+    [
+     "Santiago Calatrava",
+     "Toronto"
+    ],
+    [
+     "Pulp and paper industry in Canada",
+     "Ontario"
+    ],
+    [
+     "Golden Venture",
+     "New York (state)"
+    ],
+    [
+     "Margaret Wertheim",
+     "New York (state)"
+    ],
+    [
+     "List of paper mills",
+     "Ontario"
+    ],
+    [
+     "Glass art",
+     "New York (state)"
+    ],
+    [
+     "Goudreau Museum of Mathematics in Art and Science",
+     "New York (state)"
+    ],
+    [
+     "Dancer in a Café",
+     "Buffalo, New York"
+    ]
+   ]
+  },
+  {
+   "id": "m-icecream-platypus",
+   "tier": "medium",
+   "theme": "animals",
+   "start": "Ice cream",
+   "target": "Platypus",
+   "paths": [
+    [
+     "Milk",
+     "Mammal"
+    ],
+    [
+     "Milk",
+     "Monotreme"
+    ],
+    [
+     "Banana",
+     "Genus"
+    ],
+    [
+     "Lactose intolerance",
+     "Genus"
+    ],
+    [
+     "Lactose intolerance",
+     "Mammal"
+    ],
+    [
+     "Lactose",
+     "Mammal"
+    ],
+    [
+     "Hindu Kush",
+     "Mammal"
+    ],
+    [
+     "Hindu Kush",
+     "Tasmania"
+    ],
+    [
+     "Casein",
+     "Mammal"
+    ],
+    [
+     "Viola (plant)",
+     "Genus"
+    ]
+   ]
+  },
+  {
+   "id": "m-lego-everest",
+   "tier": "medium",
+   "theme": "geography",
+   "start": "Lego",
+   "target": "Mount Everest",
+   "paths": [
+    [
+     "Gear",
+     "China"
+    ],
+    [
+     "Legoland",
+     "China"
+    ],
+    [
+     "The Lego Group",
+     "China"
+    ],
+    [
+     "Euro",
+     "China"
+    ],
+    [
+     "Germany",
+     "China"
+    ],
+    [
+     "ISBN",
+     "China"
+    ],
+    [
+     "International Space Station",
+     "China"
+    ],
+    [
+     "Japan",
+     "China"
+    ],
+    [
+     "London",
+     "China"
+    ],
+    [
+     "MacOS",
+     "China"
+    ]
+   ]
+  },
+  {
+   "id": "m-jazz-galapagos",
+   "tier": "medium",
+   "theme": "nature",
+   "start": "Jazz",
+   "target": "Galápagos Islands",
+   "paths": [
+    [
+     "Blues",
+     "South America"
+    ],
+    [
+     "Folk music",
+     "Ecuador"
+    ],
+    [
+     "Japanese jazz",
+     "Pacific Ocean"
+    ],
+    [
+     "Barcelona",
+     "Ecuador"
+    ],
+    [
+     "Barcelona",
+     "World Heritage Site"
+    ],
+    [
+     "Congo River",
+     "Endemism"
+    ],
+    [
+     "Congo River",
+     "Equator"
+    ],
+    [
+     "African diaspora",
+     "Ecuador"
+    ],
+    [
+     "African diaspora",
+     "South America"
+    ],
+    [
+     "Blackface",
+     "Ecuador"
+    ]
+   ]
+  },
+  {
+   "id": "m-sushi-canyon",
+   "tier": "medium",
+   "theme": "geography",
+   "start": "Sushi",
+   "target": "Grand Canyon",
+   "paths": [
+    [
+     "California",
+     "Arizona"
+    ],
+    [
+     "California",
+     "Colorado River"
+    ],
+    [
+     "Japan",
+     "Hydropower"
+    ],
+    [
+     "Japan",
+     "League of Nations"
+    ],
+    [
+     "Endemism",
+     "Arizona"
+    ],
+    [
+     "Fermented fish",
+     "Arizona"
+    ],
+    [
+     "Fish as food",
+     "Southwestern United States"
+    ],
+    [
+     "New Mexico",
+     "Arizona"
+    ],
+    [
+     "New Mexico",
+     "Colorado Plateau"
+    ],
+    [
+     "Southeast Asia",
+     "Tectonic uplift"
+    ]
+   ]
+  },
+  {
+   "id": "m-surfing-colosseum",
+   "tier": "medium",
+   "theme": "history",
+   "start": "Surfing",
+   "target": "Colosseum",
+   "paths": [
+    [
+     "Olympic Games",
+     "Rome"
+    ],
+    [
+     "Sports governing body",
+     "Roman Empire"
+    ],
+    [
+     "Boxing",
+     "Roman Empire"
+    ],
+    [
+     "Boxing",
+     "Rome"
+    ],
+    [
+     "Boomerang",
+     "Venatio"
+    ],
+    [
+     "Fencing",
+     "Rome"
+    ],
+    [
+     "International Olympic Committee",
+     "2004 Summer Olympics"
+    ],
+    [
+     "International Olympic Committee",
+     "Latin"
+    ],
+    [
+     "Inca Empire",
+     "Roman Empire"
+    ],
+    [
+     "Judo",
+     "Rome"
+    ]
+   ]
+  },
+  {
+   "id": "m-kite-wall",
+   "tier": "medium",
+   "theme": "history",
+   "start": "Kite",
+   "target": "Great Wall of China",
+   "paths": [
+    [
+     "Art",
+     "Ming dynasty"
+    ],
+    [
+     "Art",
+     "Silk Road"
+    ],
+    [
+     "Man-lifting kite",
+     "China"
+    ],
+    [
+     "List of kite festivals",
+     "China"
+    ],
+    [
+     "Afghanistan",
+     "China"
+    ],
+    [
+     "Afghanistan",
+     "Silk Road"
+    ],
+    [
+     "Bali",
+     "China"
+    ],
+    [
+     "Berkeley, California",
+     "China"
+    ],
+    [
+     "Cyprus",
+     "China"
+    ],
+    [
+     "Constantinople",
+     "Silk Road"
+    ]
+   ]
+  },
+  {
+   "id": "m-dolphin-rushmore",
+   "tier": "medium",
+   "theme": "history",
+   "start": "Dolphin",
+   "target": "Mount Rushmore",
+   "paths": [
+    [
+     "Seabird",
+     "Theodore Roosevelt"
+    ],
+    [
+     "California",
+     "National Park Service"
+    ],
+    [
+     "California",
+     "South Dakota"
+    ],
+    [
+     "Folklore",
+     "Folklore of the United States"
+    ],
+    [
+     "Folklore",
+     "Native Americans in the United States"
+    ],
+    [
+     "National Geographic Society",
+     "Thomas Jefferson"
+    ],
+    [
+     "Propeller",
+     "Thomas Jefferson"
+    ],
+    [
+     "Art",
+     "Outline of sculpture"
+    ],
+    [
+     "Art",
+     "Sculpture"
+    ],
+    [
+     "Japan",
+     "Thirteen Colonies"
+    ]
+   ]
+  },
+  {
+   "id": "m-umbrella-easter",
+   "tier": "medium",
+   "theme": "geography",
+   "start": "Umbrella",
+   "target": "Easter Island",
+   "paths": [
+    [
+     "Nagano (city)",
+     "Time zone"
+    ],
+    [
+     "Rain",
+     "Oceania"
+    ],
+    [
+     "American English",
+     "Spanish language"
+    ],
+    [
+     "Bangladesh",
+     "Deforestation"
+    ],
+    [
+     "Hungary",
+     "Chile"
+    ],
+    [
+     "Japan",
+     "Pacific Ocean"
+    ],
+    [
+     "James Cook",
+     "Moai"
+    ],
+    [
+     "James Cook",
+     "Pacific Ocean"
+    ],
+    [
+     "Jesuits",
+     "Spanish language"
+    ],
+    [
+     "Korea",
+     "Pacific Ocean"
+    ]
+   ]
+  },
+  {
+   "id": "m-bee-titanic",
+   "tier": "medium",
+   "theme": "history",
+   "start": "Bee",
+   "target": "Titanic",
+   "paths": [
+    [
+     "Northern Hemisphere",
+     "Belfast"
+    ],
+    [
+     "Insect",
+     "Ultrasound"
+    ],
+    [
+     "The New York Times",
+     "Sinking of the Titanic"
+    ],
+    [
+     "Intergovernmental Panel on Climate Change",
+     "International Maritime Organization"
+    ],
+    [
+     "Carrion",
+     "Burial at sea"
+    ],
+    [
+     "Batesian mimicry",
+     "Ultrasound"
+    ],
+    [
+     "Aposematism",
+     "Ultrasound"
+    ],
+    [
+     "Predation",
+     "Burial at sea"
+    ],
+    [
+     "Mantis",
+     "Ultrasound"
+    ]
+   ]
+  }
+ ]
+}

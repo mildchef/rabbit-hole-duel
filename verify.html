@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Rabbit Hole Duel route verifier</title>
+<style>
+body { font: 14px/1.4 ui-monospace, Menlo, Consolas, monospace; margin: 16px; color: #1a1a1a; background: #fff; }
+h1 { font: 600 18px system-ui, sans-serif; }
+#out div { white-space: pre-wrap; border-bottom: 1px solid #eee; padding: 2px 0; }
+</style>
+</head>
+<body>
+<h1>Route verifier</h1>
+<p>Checks each route on cleaned links (the same cleanup the reader uses), then runs the raw 2-hop check for shorter paths. Add <code>?audit=Title|Title</code> for the cleanup audit.</p>
+<div id="out"></div>
+<script type="module" src="js/verify.js"></script>
+</body>
+</html>

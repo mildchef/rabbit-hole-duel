@@ -1,0 +1,38 @@
+{
+  "source": "PLAN.md section 4, copied by hand. Shared test vectors (plan P1: every section 4 table passes as a shared JSON test vector).",
+  "medium_example_scores": {
+    "tier": "medium", "best": 3, "L": 240,
+    "finished": [
+      { "clicks": 3, "t": 45, "score": 4625 },
+      { "clicks": 4, "t": 70, "score": 4267 },
+      { "clicks": 5, "t": 120, "score": 3700 },
+      { "clicks": 7, "t": 200, "score": 2733 },
+      { "clicks": 8, "t": 210, "score": 2500 }
+    ],
+    "not_finished": [
+      { "band": 1, "score": 1500 },
+      { "band": 2, "score": 800 },
+      { "band": 3, "score": 0 }
+    ],
+    "gave_up": 0
+  },
+  "round_table": [
+    { "round": 1, "tier": "easy", "best": 2, "L": 180, "mult": 1 },
+    { "round": 2, "tier": "medium", "best": 3, "L": 240, "mult": 1.5 },
+    { "round": 3, "tier": "medium", "best": 3, "L": 240, "mult": 2 }
+  ],
+  "matches": [
+    { "name": "Blowout", "scores": [[4667, 3550], [4500, 0]],
+      "hp": [[6000, 4883], [6000, -1867]], "winner": "a", "by": "ko", "koRound": 2 },
+    { "name": "Close", "scores": [[4072, 3961], [3617, 3850], [4017, 3908]],
+      "hp": [[6000, 5889], [5650, 5889], [5650, 5671]], "winner": "b", "by": "hp", "margin": 21 },
+    { "name": "Both fail", "scores": [[4183, 4017], [800, 1500], [4267, 3700]],
+      "hp": [[6000, 5834], [4950, 5834], [4950, 4700]], "winner": "a", "by": "hp", "margin": 250 },
+    { "name": "One fails near the target", "scores": [[4072, 3961], [2733, 4500], [2500, 1500]],
+      "hp": [[6000, 5889], [3349, 5889], [3349, 3889]], "winner": "b", "by": "hp", "margin": 540 },
+    { "name": "One fails near the target, had B been lost", "scores": [[4072, 3961], [2733, 4500], [2500, 0]],
+      "hp": [[6000, 5889], [3349, 5889], [3349, 889]], "winner": "a", "by": "hp", "margin": 2460 },
+    { "name": "Round 3 comeback", "scores": [[4556, 3922], [3867, 1500], [0, 4267]],
+      "hp": [[6000, 5366], [6000, 1815], [-2534, 1815]], "winner": "b", "by": "ko", "koRound": 3, "behindBeforeR3": 4185 }
+  ]
+}
