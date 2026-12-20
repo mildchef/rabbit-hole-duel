@@ -1,0 +1,4 @@
+{
+  "note": "Recorded human runs used by Duel mode before the Bot (plan Day 6 ghost seeding). Empty until Ben plays all 18 routes and exports his stats. Format: routes[routeId] = [{ n: name, run: { ev, end } }]. Used only when all 3 routes of a match have a run.",
+  "routes": {}
+}

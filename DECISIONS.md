@@ -1,0 +1,17 @@
+# Decisions made during the P1 build
+
+The game rules are PLAN.md section 4 (D1 to D14). These are interpretations and build choices the plan left open. Ben can veto any of them.
+
+| ID | Decision | Why | Revisit if |
+|---|---|---|---|
+| B1 | Giving up does not start the opponent's closing clock. Only a finish does. | Plan says "once the opponent finishes"; a give-up already scores 0, so the other player keeps their full time to score as much as they can. | Testers feel stuck waiting |
+| B2 | A run is scored by its band at the deadline: the page it was on at that moment. Bands are stored with each move in the recording, so a cut recording is scored the same on every phone. | Plan: "scored by the distance band the run had at that moment". | Never |
+| B3 | Distance 2 uses the target's raw incoming links, stored per route in data/in/, minus pages the verifier re-checked and found not to link to the target on cleaned links. Links through redirects are resolved with one API lookup per page. | Plan: "Distance 2 is approximate in the prototype". Storing the set makes both phones compute the same band. | P3 exact sets |
+| B4 | Same room: each phone plays its own clock; the start is synced to the next 10-second wall-clock mark at least 4 seconds away. Each player types the other's round score. "They finished" in the HUD starts the 60-second closing clock. | No backend in P1 (D11). Phone clocks are network synced, typically well under a second apart (Unverified). | Gate A feedback |
+| B5 | Same room: more than 20 seconds in the background gives up the round (plan section 4). Async and Bot rounds do not have this rule; their clock keeps running in the background. | Plan limits the rule to live and same-room. | Gate A |
+| B6 | If Safari reloads the page mid-round, the round resumes with the clock having kept running (wall time). | iPhone Safari reloads background tabs; restarting the round would let a player replay a route they had seen. | Testers report lost rounds |
+| B7 | Rematch alternation: the player who played second gets "Rematch: you play first". The player who played first gets "Ask for a rematch (they play first)", which sends an invite link with new routes and no runs. | Plan: "Rematches alternate who plays first". | Never |
+| B8 | The Bot is one "average" level: lognormal solve time (Easy median 90s, Medium median 165s), Medium finishes about 73%. Detours are a real off-path link plus Back. | Plan simulation assumes average players finish about 70% of Medium rounds. | Bot levels fitted to real runs (parked) |
+| B9 | Daily routes use the phone's local date and cycle through all 18 routes, one shuffled order per cycle. Daily #1 is 2026-12-19, the build day, so Ben can play it tonight. | Spoiler-free share works best when friends get the same route the same day. | P2 adds 14 dedicated dailies |
+| B10 | Challenge links blank the titles of middle moves only if the link would exceed 4 KB (needs roughly 40+ clicks per round). Times and bands are kept, so scores never change. | Plan caps links at 4 KB; compression is parked. | Links pass 4 KB in practice |
+| B11 | Removed from the reader entirely (not shown as plain text): navboxes, sidebars, hatnotes, references, maintenance boxes, coordinates, authority control, images and media, and reference-type sections. External, red, interwiki and other-namespace links are shown as plain text. | Removing them is the strongest form of "not tappable" and keeps phone pages short. | Testers miss context |
