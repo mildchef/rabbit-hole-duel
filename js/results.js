@@ -16,7 +16,9 @@ export function describe(o, best, dist2 = true) {const near = (b) => (b === 1 ? 
 	return `${how}, ${near(o.band)}.` + (o.band === 1 ? ' Near miss: 1,500.' : o.band === 2 && dist2 ? ' Near miss: 800.' : ' Scores 0.');}
 function strip(label, run, outcome) {const evs = playedEvents(run, outcome);
 	const say = evs.map((e, i) => `${i === 0 ? 'start' : e[1] === 'b' ? 'Back' : 'click ' + i}, ${BAND_LABEL[e[2]]}`).join('; ');
-	return h('span', { class: 'strip', role: 'img', 'aria-label': `${pathName(label)}: ${say}` }, evs.map((e) => h('i', { class: 'b' + e[2] + (e[1] === 'b' ? ' bk' : '') })));}
+	const n = evs.length, per = Math.ceil(n / Math.ceil(n / 8)), rows = [];
+	for (let i = 0; i < n; i += per) rows.push(h('span', null, evs.slice(i, i + per).map((e) => h('i', { class: 'b' + e[2] + (e[1] === 'b' ? ' bk' : '') }))));
+	return h('span', { class: 'strip', role: 'img', 'aria-label': `${pathName(label)}: ${say}` }, rows);}
 function quote(st) {if (!st || !st.s) return null;
 	const a = Math.max(0, Math.min(st.a, st.s.length));
 	const b = Math.max(a, Math.min(st.b, st.s.length));
@@ -43,7 +45,7 @@ export function pathsBlock(route, players, flags) {const block = (cls, title, me
 export function scoreRows(players, best, dist2) {return h('div', { class: 'bd' }, players.map((p) => h('div', { class: 'row ' + (p.cls || 'opp') }, h('span', 'who', p.name), p.run ? strip(p.name, p.run, p.outcome) : null, h('span', 'how', p.note || describe(p.outcome, best, dist2)))));}
 export function bigBug(left, right, mid) {const side = (p, cls) => h('div', { class: 'side ' + cls + (p.won ? ' won' : '') }, p.won && ico('crown'), p.art && avatar(p.art), h('span', 'nm', p.name), h('span', 'ck', p.score));
 	return h('div', { class: 'bug big-bug' + (right.none ? ' solo' : '') }, side(left, 'you'), h('div', 'mid', mid), side(right, 'opp' + (right.none ? ' none' : '')));}
-export function hpBars(a, b, max = 6000) {const pct = (x) => Math.max(0, Math.min(100, (x / max) * 100));
+export function hpBars(a, b, max = 6000) {const pct = (x) => (x > 0 ? Math.max(3, Math.min(100, (x / max) * 100)) : 0);
 	const side = (p, cls) => {const now = pct(p.hp);
 		const was = p.prev != null ? pct(p.prev) : now;
 		const fill = h('i', { class: 'fill', style: `width:${was}%` });
@@ -53,7 +55,7 @@ export function hpBars(a, b, max = 6000) {const pct = (x) => Math.max(0, Math.mi
 		if (hurt) {setTimeout(() => {fill.style.width = now + '%';
 				trail.style.width = now + '%';
 				if (hit) hit.classList.add('on');}, 450);}
-		return h('div', { class: 'hp-side ' + cls }, h('div', 'hp-top', h('b', 'nm', p.name), h('span', 'val', n0(Math.max(0, p.hp)), h('small', null, ' HP'))), h('div', 'bar', trail, fill, hit));};
+		return h('div', { class: 'hp-side ' + cls + (now && now <= 25 ? ' low' : '') }, h('div', 'hp-top', h('b', 'nm', p.name), h('span', 'val', n0(Math.max(0, p.hp)), h('small', null, ' HP')), now && now <= 25 ? h('em', null, 'Low') : null), h('div', 'bar', trail, fill, hit));};
 	return h('div', { class: 'hp', role: 'group', 'aria-label': `HP: ${a.name} ${Math.max(0, a.hp)}, ${b.name} ${Math.max(0, b.hp)}` }, side(a, 'you'), side(b, 'opp'));}
 export function shareRoundText({ roundNo, tier, mult, rows, dmgText }) {const head = roundNo ? `Rabbit Hole Duel, round ${roundNo} (${tier === 'easy' ? 'Easy' : 'Medium'}, x${mult})` : 'Rabbit Hole Duel practice';
 	const lines = rows.map((r) => {const o = r.outcome;

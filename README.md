@@ -87,6 +87,7 @@ node tools/run-verifier.mjs --audit "Pizza|Eiffel Tower|The Beatles|Albert Einst
 node tools/shots.mjs                            # 390x844 screenshots and layout checks
 node tools/shots.mjs --width 428 --height 926 --prefix reports/shot-428x926
 node tools/e2e-flows.mjs                        # Bot match to KO, resume after reload, give up, daily, same room, challenge, reply, ghost alert
+node tools/viewport.mjs                         # iPhone Safari viewport: race bars pinned while the viewport grows and shrinks, results, long path chains (390x844, 428x926, 390x664, 390x560)
 node tools/perf.mjs                             # headless article-ready sample
 ```
 

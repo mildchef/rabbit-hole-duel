@@ -35,13 +35,15 @@ const audit = () =>
       if (getComputedStyle(el).visibility === 'hidden') continue;
       if (b.height < 44 || b.width < 44) small.push((el.textContent || el.getAttribute('aria-label') || el.tagName).trim().slice(0, 24) + ' ' + Math.round(b.width) + 'x' + Math.round(b.height));
     }
-    return { scrollW: document.documentElement.scrollWidth, innerW: innerWidth, scrollH: document.documentElement.scrollHeight, small };
+    // The document never scrolls; #app (or the race article) is the scroller.
+    const app = document.getElementById('app');
+    return { scrollW: Math.max(document.documentElement.scrollWidth, app.scrollWidth), innerW: innerWidth, scrollH: app.scrollHeight, docScrollH: document.documentElement.scrollHeight, small };
   })()`);
 const shot = async (name, { full = false } = {}) => {
   await page.screenshot(`${OUT}/${name}.png`);
   const a = await audit();
   log.push({ name, ...a });
-  console.log(`${name}: scrollW ${a.scrollW}/${a.innerW} h ${a.scrollH}${a.small.length ? ' SMALL ' + a.small.join(' | ') : ''}`);
+  console.log(`${name}: scrollW ${a.scrollW}/${a.innerW} h ${a.scrollH} doc ${a.docScrollH}/${H}${a.docScrollH > H ? ' DOC SCROLLS' : ''}${a.small.length ? ' SMALL ' + a.small.join(' | ') : ''}`);
   if (full) {
     const hgt = Math.min(a.scrollH, 5000);
     await page.send('Emulation.setDeviceMetricsOverride', { width: W, height: hgt, deviceScaleFactor: 1, mobile: true });
@@ -114,10 +116,10 @@ try {
     await h1Is(route.path[1]);
     await sleep(500);
     await shot('06-race');
-    await page.eval('window.scrollTo(0, 1400); 1');
+    await page.eval("document.querySelector('.reader-wrap').scrollTop = 1400; 1");
     await sleep(300);
     await shot('06b-race-scrolled');
-    await page.eval('window.scrollTo(0, 0); 1');
+    await page.eval("document.querySelector('.reader-wrap').scrollTop = 0; 1");
     await page.tap('.hud-bot .tchip');
     await sleep(400);
     await shot('07-race-target-sheet');

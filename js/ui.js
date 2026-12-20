@@ -27,7 +27,8 @@ export function confetti() {if (matchMedia('(prefers-reduced-motion: reduce)').m
 	setTimeout(() => box.remove(), 2200);}
 export function mount(...nodes) {const app = document.getElementById('app');
 	app.replaceChildren(...nodes);
-	window.scrollTo(0, 0);
+	app.scrollTop = 0;
+	scrollTo(0, 0);
 	const f = app.querySelector('[data-focus]') || app.querySelector('h1, h2');
 	if (f) {if (!f.hasAttribute('tabindex')) f.setAttribute('tabindex', '-1');
 		f.focus({ preventScroll: true });}}

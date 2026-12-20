@@ -86,6 +86,8 @@ Sentence case in copy (the logo and VS are display type). No em dashes, no emoji
 
 Game JS and CSS (the files index.html loads; verify.js is only for verify.html) under 150,000 bytes. Before this pass: 149,475 bytes. After: 149,763 bytes (JS 115,974, CSS 33,789). See the as-built notes for how it fits.
 
+Viewport pass (below): 149,676 bytes (JS 115,273, CSS 34,403). The shell, HP and path-chain rules cost about 600 bytes of CSS; it fits because the race no longer needs its fixed-bar padding math and round.js and app.js dropped their leading indentation (whitespace only: Node's own parser gives identical token streams before and after).
+
 ## As built (2026-12-19)
 
 Built as planned, with these changes found in two screenshot critique loops (390x844 every screen, then 390x664 and 428x926 key screens, plus a one-off script for KO win, KO loss, practice and challenge-first intros):
@@ -105,3 +107,28 @@ Scanner note: the unslop scanner's "neon glow" rule matches any `text-shadow` wi
 Budget note: the 150,000-byte budget was 500 bytes from full before this pass, and the new art, avatars, VS and scenes cost about 12 KB. It fits by (1) a denser stylesheet with shared gradient and easing variables, (2) removing the home demo thread, and (3) whitespace-only compaction of the JS: continuation lines joined only where a newline cannot change meaning, tabs for indentation. In the UI files (app, round, results, ui, reader) line comments were also dropped (each file keeps its header); in engine, wiki, stats, flags, cleanup and codec every comment was kept. Every compacted file was checked token-for-token against its previous version (identical outside whitespace and comments), and the 41 tests, 39 flow checks and 23 shot checks pass. story.js and verify.js are byte-identical.
 
 Unverified until played on a real iPhone: SF Pro Rounded rendering (headless screenshots use the DejaVu fallback), safe-area insets around the race bars and sticky buttons, `:has()` switching the backdrop off during the race (Safari 15.4+), press-down feel and animation smoothness, and the theme-color tint.
+
+## Viewport on iPhone Safari (2026-12-19, after Ben's phone test)
+
+**What broke.** On Ben's phone (428x926, Safari) the race scorebug sat under the address bar with only the lower edge of the breadcrumb showing, and the bottom bar ended about 71 px above the bottom of the screen with article text visible below it. That is where the top edge of Safari's expanded bottom toolbar sits in his results screenshot (69 px up, within 2 px), so the bars were placed against the viewport Safari had before its toolbars collapsed. Root cause: the race scrolled the whole document under `position: fixed` bars. Scrolling the document is what makes Safari collapse and expand its toolbars, and during and after that change fixed elements are placed against a layout viewport that no longer matches the screen (WebKit has several bugs of this shape in Safari 26, some fixed in 26.1, some still reported). The same CSS hid a second bug: the race bars' side gutters referenced themselves (`--hl:var(--hl)`), which is invalid, so the bars had no padding at all, including no safe-area padding.
+
+**The fix: the document never scrolls.** `html` and `body` are `height:100%; overflow:hidden`, and `#app` is `position:fixed; inset:0` with its own vertical scrolling (`overscroll-behavior:contain`). Every screen scrolls inside `#app`. Nothing in normal flow is taller than the viewport, so the document has nothing to scroll and Safari has no page scroll to react to: its toolbars stay as they were when the page loaded, and the fixed `#app` box is the visible area. Sticky action bars (`bottom:0`) stick to the bottom of `#app`, which is the visible bottom, and each screen opens at the top of `#app`, so headers start below the address bar.
+
+The race is a column inside `#app`: the top HUD (scorebug and breadcrumb), the article as the only scroller (`flex:1; overflow-y:auto`), and the bottom bar with `max(8px, safe-area-inset-bottom)` under it. The article cannot draw under either bar because its box ends where they begin, so the old padding math with measured bar heights is gone. Each article's scroll position is saved and restored on the article scroller instead of the window.
+
+Why not the alternatives:
+- `100dvh` or `100svh` on a page that still scrolls: the units follow the toolbars, but the fixed-position bugs come from the toolbar transition itself, and `svh` leaves a gap whenever the toolbars are collapsed.
+- A `visualViewport` listener resizing the shell: script on every toolbar frame that trails the animation, and Safari 26 has reports of `visualViewport.offsetTop` not resetting after the keyboard closes, which would misplace the shell.
+- Keeping page scroll so Safari can hide its toolbars while reading: more reading room, but it is the mechanism that broke.
+
+Cost: Safari's toolbars no longer minimize during a race, so the article gets about 90 px less height on Ben's phone. Tapping the status bar does not scroll an inner scroller to the top.
+
+Keyboard: the name and score inputs still raise the iOS keyboard, which can pan the page. When focus leaves an input and no other input has it, the page is scrolled back to 0,0 after 300 ms in case Safari left it offset.
+
+**Results fixes from the same screenshots.**
+- Path chain: at most 8 nodes per row, balanced (13 nodes make rows of 7 and 6, 16 make 8 and 8), laid out as a snake: the second row runs right to left from under the end of the first, joined by a short vertical link, so no row starts with a dangling connector. The line is drawn behind each row, so it works in both directions. The chain sits beside the name when it fits and drops under it when it does not.
+- HP bars: the fill is anchored at the outer end, next to the name, as on the VS intro, so low HP is a short piece beside "Ben 935 HP" instead of a pill floating at the inner end. The track has quarter ticks so its empty part reads as lost HP, the fill's leading edge is flat, any HP above 0 shows at least 3% of the bar, and at 25% or below the fill is striped and pulses with a "Low" tag beside the number. The damage burst is clamped so it stays on screen at either end.
+
+**How it was checked.** `tools/viewport.mjs` plays a Bot round at 390x844, 428x926, 390x664 and 390x560. It scrolls the article, then resizes the viewport mid-race 90 px taller (toolbars collapsing) and 180 px shorter, and asserts that the top bar starts at 0, the bottom bar ends at the viewport bottom, the article scroller fills exactly the space between them, the article keeps its scroll position, and `window.scrollTo` cannot move the document. On results it asserts that the header and score card start on screen and Next sits at the viewport bottom, before and after scrolling. A seeded match with 5, 12 and 15 click rounds checks that every chain fits its card in balanced rows. `tools/screens.mjs` now also reports the document height of every screen; at 390x664 all 30 are exactly viewport height.
+
+**Unverified until Ben retests on his phone:** that Safari 26 keeps its toolbars still when only an inner element scrolls (true in iOS 15 to 18, expected but untested on a device); that the race bars sit flush under the address bar and above the bottom toolbar; momentum scrolling and rubber-banding in the article; the keyboard reset after typing a name or score; landscape and Home Screen safe areas; how Safari tints its toolbars against the dark bars.

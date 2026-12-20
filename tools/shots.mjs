@@ -77,11 +77,11 @@ try {
     const top = document.querySelector('.hud-top').getBoundingClientRect();
     const bot = document.querySelector('.hud-bot').getBoundingClientRect();
     const h1 = document.querySelector('#reader h1').getBoundingClientRect();
-    const wrap = getComputedStyle(document.querySelector('.reader-wrap'));
-    return { topBottom: top.bottom, h1Top: h1.top, botTop: bot.top, botH: bot.height, padBottom: parseFloat(wrap.paddingBottom), backVisible: !!document.querySelector('.hud-bot .back') };
+    const wrap = document.querySelector('.reader-wrap').getBoundingClientRect();
+    return { vh: innerHeight, topTop: top.top, topBottom: top.bottom, h1Top: h1.top, wrapTop: wrap.top, wrapBottom: wrap.bottom, botTop: bot.top, botBottom: bot.bottom, docScrollH: document.scrollingElement.scrollHeight, backVisible: !!document.querySelector('.hud-bot .back') };
   })()`);
   check('race: top HUD does not cover the article title', hud.h1Top >= hud.topBottom, hud);
-  check('race: bottom padding lets the last text scroll above the bottom HUD', hud.padBottom >= hud.botH, hud);
+  check('race: article scroller sits exactly between the HUD bars, bars at the viewport edges, document does not scroll', hud.topTop === 0 && hud.wrapTop === hud.topBottom && hud.wrapBottom === hud.botTop && hud.botBottom === hud.vh && hud.docScrollH <= hud.vh, hud);
   check('race: Back button always visible in HUD', hud.backVisible);
   const nolinks = await page.eval(`document.querySelectorAll('#reader .navbox a, #reader .hatnote a, #reader .reference a, #reader img, #reader figure').length`);
   check('race: no navbox, hatnote, reference links or images in reader', nolinks === 0, nolinks);
@@ -133,7 +133,7 @@ try {
   check('results: path stories shown', res.stories >= steps.length, res);
   check('results: distance strip for both players', res.strips === 2, res.strips);
   check('results: run recorded with 4 clicks (2 path + Back + re-tap)', res.clicks === steps.length + 2, res.clicks);
-  const full = await page.eval(`document.documentElement.scrollHeight`);
+  const full = await page.eval(`document.getElementById('app').scrollHeight`);
   await page.send('Emulation.setDeviceMetricsOverride', { width: W, height: Math.min(full, 4000), deviceScaleFactor: 1, mobile: true });
   await sleep(300);
   await page.screenshot(`/tmp/rhd/${prefix.replace(/\//g, "_")}-results-full.png`);
