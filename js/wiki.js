@@ -1,16 +1,12 @@
 // MediaWiki API client. Used by the game (at most 3 requests at once) and by the
 // route tools (1 at a time, spaced so they stay under 150 requests a minute).
-
 export const API_URL = 'https://en.wikipedia.org/w/api.php';
 export const API_USER_AGENT = 'RabbitHoleDuel/0.1 (muse@cpudepot.org)';
-
 export function normTitle(t) {if (!t) return '';
 	const s = String(t).replace(/_/g, ' ').replace(/\s+/g, ' ').trim();
 	return s ? s[0].toUpperCase() + s.slice(1) : '';}
-
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const now = () => (typeof performance !== 'undefined' ? performance.now() : Date.now());
-
 export function createWiki(opts = {}) {const concurrency = opts.concurrency ?? 3;
 	const minGap = opts.minIntervalMs ?? 0;
 	const headers = opts.headers ?? { 'Api-User-Agent': API_USER_AGENT };
@@ -19,7 +15,6 @@ export function createWiki(opts = {}) {const concurrency = opts.concurrency ?? 3
 	const queue = [];
 	let active = 0;
 	let lastStart = 0;
-
 	function pump() {while (active < concurrency && queue.length) {const wait = minGap ? lastStart + minGap - now() : 0;
 			if (wait > 0) {setTimeout(pump, wait);
 				return;}
@@ -30,7 +25,6 @@ export function createWiki(opts = {}) {const concurrency = opts.concurrency ?? 3
 				pump();});}}
 	function schedule(fn) {return new Promise((resolve, reject) => {queue.push({ fn, resolve, reject });
 			pump();});}
-
 	async function api(params, { signal } = {}) {const qs = new URLSearchParams({ format: 'json', formatversion: '2', origin: '*', ...params });
 		const url = `${API_URL}?${qs}`;
 		return schedule(async () => {for (let attempt = 0; ; attempt++) {stats.requests++;
@@ -59,7 +53,6 @@ export function createWiki(opts = {}) {const concurrency = opts.concurrency ?? 3
 					err.code = j.error.code;
 					throw err;}
 				return j;}});}
-
 	// Article HTML, cached in memory. Redirects are followed; `title` is the final title.
 	const parseCache = new Map();
 	function parse(title, { signal } = {}) {const key = normTitle(title);
@@ -71,7 +64,6 @@ export function createWiki(opts = {}) {const concurrency = opts.concurrency ?? 3
 		parseCache.set(key, p);
 		p.catch(() => parseCache.delete(key));
 		return p;}
-
 	// Map titles to canonical article titles (following redirects). Batches of 50.
 	const resolveCache = new Map();
 	async function resolve(titles) {const out = new Map();
@@ -91,7 +83,6 @@ export function createWiki(opts = {}) {const concurrency = opts.concurrency ?? 3
 					resolveCache.set(t, v);
 					out.set(t, v);}}));
 		return out;}
-
 	// Raw incoming article links to a title, including links that go through a
 	// redirect. Raw links include navbox links, so this is a superset of playable links.
 	async function backlinks(title, { cap = 40000 } = {}) {const set = new Set();
@@ -104,7 +95,6 @@ export function createWiki(opts = {}) {const concurrency = opts.concurrency ?? 3
 			if (set.size > cap) break;
 			cont = j.continue;}
 		return { titles: set, complete };}
-
 	async function redirectsTo(title) {const out = [];
 		let cont = {};
 		for (let guard = 0; guard < 20; guard++) {const j = await api({ action: 'query', titles: title, prop: 'redirects', rdnamespace: '0', rdlimit: 'max', ...cont });
@@ -113,7 +103,6 @@ export function createWiki(opts = {}) {const concurrency = opts.concurrency ?? 3
 			if (!j.continue) break;
 			cont = j.continue;}
 		return out;}
-
 	async function pageInfo(titles) {const j = await api({ action: 'query', titles: titles.join('|'), prop: 'info|pageprops', ppprop: 'disambiguation', redirects: '1' });
 		const q = j.query || {};
 		const red = new Map((q.redirects || []).map((n) => [n.from, n.to]));
@@ -123,7 +112,6 @@ export function createWiki(opts = {}) {const concurrency = opts.concurrency ?? 3
 			const c = red.get(n) || n;
 			const p = pages.get(c) || {};
 			return { asked: t, title: c, redirected: c !== n, missing: !!p.missing, length: p.length || 0, disambiguation: !!(p.pageprops && 'disambiguation' in p.pageprops) };});}
-
 	// Outgoing raw article links, resolved through redirects (route tools only).
 	async function outLinks(title) {const set = new Set();
 		let cont = {};
@@ -132,5 +120,4 @@ export function createWiki(opts = {}) {const concurrency = opts.concurrency ?? 3
 			if (!j.continue) break;
 			cont = j.continue;}
 		return set;}
-
 	return { api, parse, resolve, backlinks, redirectsTo, pageInfo, outLinks, stats };}

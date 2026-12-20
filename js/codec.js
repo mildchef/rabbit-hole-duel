@@ -1,9 +1,7 @@
 // Challenge, reply, invite and room links: base64url JSON in the URL fragment.
 // The encoded payload is kept at or under LINK_MAX characters.
-
 export const LINK_MAX = 4096;
 export const LINK_VERSION = 1;
-
 export function b64urlEncode(str) {const bytes = new TextEncoder().encode(str);
 	let bin = '';
 	for (let i = 0; i < bytes.length; i += 0x8000) {bin += String.fromCharCode.apply(null, bytes.subarray(i, i + 0x8000));}
@@ -14,7 +12,6 @@ export function b64urlDecode(s) {const b64 = s.replace(/-/g, '+').replace(/_/g, 
 	const bytes = new Uint8Array(bin.length);
 	for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
 	return new TextDecoder().decode(bytes);}
-
 // A run packs into one string: events joined by "|". Each event is
 // <time in base 36><kind S|M|B><band digit><title>[#<link title if a redirect>].
 // MediaWiki titles can never contain "|" or "#", so no escaping is needed.
@@ -45,7 +42,6 @@ function unpackRun(str) {const stack = [];
 		stack.push(title);
 		ev.push(link ? [t, k, band, title, link] : [t, k, band, title]);}
 	return { ev, end };}
-
 // payload: { k: 'c'|'r'|'i'|'room', id, rv, rt: [routeIds], p1: {n, runs}, p2?: {n, runs}, ... }
 export function packPayload(p) {const out = { v: LINK_VERSION, ...p };
 	for (const who of ['p1', 'p2']) {if (p[who]) out[who] = { n: p[who].n, runs: (p[who].runs || []).map((r) => (r ? packRun(r) : null)) };}
@@ -54,7 +50,6 @@ export function unpackPayload(o) {if (!o || typeof o !== 'object' || o.v !== LIN
 	const out = { ...o };
 	for (const who of ['p1', 'p2']) {if (o[who]) out[who] = { n: String(o[who].n || 'Player').slice(0, 24), runs: (o[who].runs || []).map((r) => (r ? unpackRun(r) : null)) };}
 	return out;}
-
 export function encodePayload(p) {const packed = packPayload(p);
 	let s = b64urlEncode(JSON.stringify(packed));
 	// Over budget: blank the titles of middle moves, longest runs first, until it
@@ -77,7 +72,6 @@ export function encodePayload(p) {const packed = packPayload(p);
 	return s;}
 export function decodePayload(s) {if (!s || s.length > LINK_MAX + 16) throw new Error('Link too long or empty');
 	return unpackPayload(JSON.parse(b64urlDecode(s)));}
-
 // Fragment forms: #c=<payload> challenge, #r= reply, #i= invite, #room= same room.
 export function linkFor(baseUrl, payload) {const kind = payload.k;
 	return `${baseUrl.split('#')[0]}#${kind}=${encodePayload(payload)}`;}
@@ -86,7 +80,6 @@ export function parseFragment(hash) {const m = /^#(c|r|i|room)=([A-Za-z0-9_-]+)$
 	const p = decodePayload(m[2]);
 	if (p.k !== m[1]) throw new Error('Link kind mismatch');
 	return p;}
-
 export function newId(rng = Math.random) {const abc = 'abcdefghijkmnpqrstuvwxyz23456789';
 	let s = '';
 	for (let i = 0; i < 8; i++) s += abc[Math.floor(rng() * abc.length)];

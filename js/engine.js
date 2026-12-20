@@ -1,6 +1,5 @@
 // Duel engine. Pure functions only, shared by the browser and the Node tests.
 // Rules are PLAN.md section 4. Times inside runs are integer deciseconds (ds).
-
 export const HP_START = 6000;
 export const CLOSING_S = 60;
 export const LOAD_PAUSE_CAP_S = 5;
@@ -11,27 +10,22 @@ export const NEAR_MISS = { 1: 1500, 2: 800 };
 // Distance bands: 0 = on the target, 1 = exact one link away,
 // 2 = about two links away (approximate, see README), 3 = farther or unknown.
 export const BAND_LABEL = { 0: 'target', 1: '1 link away', 2: 'about 2 links away', 3: 'farther' };
-
 const clamp = (x, lo, hi) => Math.min(hi, Math.max(lo, x));
-
 export function clickPart(clicks, best) {return clamp(1000 - 150 * (clicks - best), 0, 1000);}
 export function timePart(tSec, L) {return Math.round(2000 * Math.max(0, 1 - tSec / L));}
 export function finishScore(clicks, best, tSec, L) {return 2000 + clickPart(clicks, best) + timePart(tSec, L);}
 export function nearMissScore(band, dist2 = true) {if (band === 1) return NEAR_MISS[1];
 	if (band === 2 && dist2) return NEAR_MISS[2];
 	return 0;}
-
 // outcome: { kind: 'finish'|'timeout'|'cut'|'giveup', t (ds), clicks, band }
 export function scoreOutcome(o, best, L, dist2 = true) {if (o.kind === 'finish') {const c = clickPart(o.clicks, best);
 		const tp = timePart(o.t / 10, L);
 		return { score: 2000 + c + tp, base: 2000, c, tp };}
 	if (o.kind === 'giveup') return { score: 0 };
 	return { score: nearMissScore(o.band, dist2), band: o.band };}
-
 // Damage: the lower scorer loses round(|SA - SB| * mult). Equal scores: none.
 export function damage(sa, sb, mult) {if (sa === sb) return { loser: null, amount: 0 };
 	return { loser: sa < sb ? 'a' : 'b', amount: Math.round(Math.abs(sa - sb) * mult) };}
-
 // ---- Runs ----
 // run = { ev: [[t, kind, band, title, linkTitle?], ...], end: { k, t } }
 //   kind: 'm' move by link, 'b' Back. band is the band of the page after the event.
@@ -47,14 +41,12 @@ export function clicksAt(run, t) {let n = 0;
 	for (const e of run.ev) {if (e[0] > t) break;
 		if (e[1] === 'm' || e[1] === 'b') n++;}
 	return n;}
-
 // Outcome of a run when it must stop by `deadline` (ds).
 export function outcomeOf(run, Lds, deadline = Lds) {const end = run.end || { k: 'x', t: Lds };
 	if (end.k === 'f' && end.t <= deadline) {return { kind: 'finish', t: end.t, clicks: clicksAt(run, end.t), band: 0 };}
 	if (end.k === 'g' && end.t <= deadline) {return { kind: 'giveup', t: end.t, clicks: clicksAt(run, end.t), band: bandAt(run, end.t) };}
 	const at = Math.min(deadline, Lds);
 	return { kind: at < Lds ? 'cut' : 'timeout', t: at, clicks: clicksAt(run, at), band: bandAt(run, at) };}
-
 // The closing clock, both ways: the first finisher gives the other min(remaining, 60s).
 export function deadlines(runA, runB, Lds) {const fa = runFinishT(runA);
 	const fb = runFinishT(runB);
@@ -64,7 +56,6 @@ export function deadlines(runA, runB, Lds) {const fa = runFinishT(runA);
 	if (fa != null && (fb == null || fa < fb)) db = Math.min(Lds, fa + C);
 	if (fb != null && (fa == null || fb < fa)) da = Math.min(Lds, fb + C);
 	return { da, db };}
-
 export function resolveRound(runA, runB, tier, mult, dist2 = true) {const { best, L } = TIERS[tier];
 	const Lds = L * 10;
 	const { da, db } = runB ? deadlines(runA, runB, Lds) : { da: Lds, db: Lds };
@@ -74,7 +65,6 @@ export function resolveRound(runA, runB, tier, mult, dist2 = true) {const { best
 	const sb = ob ? scoreOutcome(ob, best, L, dist2) : null;
 	const dmg = sb ? damage(sa.score, sb.score, mult) : { loser: null, amount: 0 };
 	return { tier, mult, best, L, a: { ...oa, ...sa }, b: ob ? { ...ob, ...sb } : null, dmg };}
-
 // rounds: [{ sa, sb, mult, ta, tb }] with scores and play time used (ds).
 export function computeMatch(rounds, hpStart = HP_START) {let ha = hpStart;
 	let hb = hpStart;
@@ -100,10 +90,8 @@ export function computeMatch(rounds, hpStart = HP_START) {let ha = hpStart;
 			by = 'time';} else {winner = 'draw';
 			by = 'draw';}}
 	return { rounds: out, hpA: ha, hpB: hb, timeA: ta, timeB: tb, ko, over, winner, by };}
-
 // Play time a round used, for the total-time tiebreak.
 export function timeUsed(o) {return o.t;}
-
 // ---- Seeded randomness ----
 export function mulberry32(seed) {let a = seed >>> 0;
 	return function () {a = (a + 0x6d2b79f5) >>> 0;
@@ -119,7 +107,6 @@ export function shuffled(arr, rng) {const a = arr.slice();
 	for (let i = a.length - 1; i > 0; i--) {const j = Math.floor(rng() * (i + 1));
 		[a[i], a[j]] = [a[j], a[i]];}
 	return a;}
-
 // ---- Daily route ----
 export const DAILY_EPOCH = '2026-12-19';
 export function localDateStr(d = new Date()) {const p = (n) => String(n).padStart(2, '0');
@@ -131,9 +118,14 @@ function dayIndex(dateStr) {const [y, m, d] = dateStr.split('-').map(Number);
 export function dailyNumber(dateStr) {return dayIndex(dateStr) + 1;}
 // Each cycle through the pool is its own seeded shuffle, so every route appears
 // once per cycle and the order cannot be guessed from the route list.
-export function dailyRouteId(dateStr, routeIds, seed = 'rhd-daily-v1') {const ids = routeIds.slice().sort();
+// Eras ({ from, seed, ids } in routes.json) keep past dailies fixed as routes are added.
+export function dailyRouteId(dateStr, routeIds, eras = [], seed = 'rhd-daily-v1') {let idx = dayIndex(dateStr), e;
+	for (const x of eras) if (!e || dayIndex(x.from) <= idx) e = x;
+	if (e) {routeIds = e.ids;
+		seed = e.seed;
+		idx -= dayIndex(e.from);}
+	const ids = routeIds.slice().sort();
 	const n = ids.length;
-	const idx = dayIndex(dateStr);
 	const cycle = Math.floor(idx / n);
 	const pos = ((idx % n) + n) % n;
 	const perm = shuffled(ids, mulberry32(hashStr(`${seed}:${cycle}`)));
@@ -144,7 +136,6 @@ export function updateStreak(state, dateStr) {const s = state || { last: null, s
 	const streak = gap === 1 ? s.streak + 1 : 1;
 	const days = (s.days || []).concat(dateStr).slice(-60);
 	return { last: dateStr, streak, best: Math.max(s.best || 0, streak), days };}
-
 // ---- Route picking ----
 // Pick E, M, M preferring routes this device has not seen.
 export function pickMatchRoutes(routes, seen, rng, exclude = []) {const ex = new Set(exclude);
@@ -155,7 +146,6 @@ export function pickMatchRoutes(routes, seen, rng, exclude = []) {const ex = new
 	const e = by('easy');
 	const m = by('medium');
 	return [e[0], m[0], m[1]].filter(Boolean).map((r) => r.id);}
-
 // ---- Bot ----
 // One "average" bot. Solve time is lognormal (median, sigma). Medium finishes
 // about 73% of the time, close to the plan's average-player assumption (70%).
@@ -203,7 +193,6 @@ export function makeBotRun(route, rng) {const { L } = TIERS[route.tier];
 		if (s[3]) e.push(s[3]);
 		ev.push(e);}
 	return { ev, end: { k: 'f', t: ev[ev.length - 1][0] }, bot: true, latent };}
-
 // Live view of an opponent run at play time t (ds): what the HUD may show.
 export function opponentView(run, t) {let clicks = 0;
 	let band = 3;

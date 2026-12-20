@@ -7,5 +7,5 @@ New ideas that came up during the P1 build. None of these are built. Each waits 
 - **In-app 5-question survey and PLAYTEST.md.** P1 checklist item for the Gate A kit; needs Ben's OK on the questions, so not built in this pass.
 - **Prefetch the most likely next article.** Could cut perceived load time, but doubles API requests. Revisit only if Ben's exported timings miss the 1.5s budget.
 - **Challenge-link compression** (CompressionStream). Plan parks it until links pass 4 KB; current typical links are 0.6 to 2 KB.
-- **Home Screen (standalone) mode.** Adding the site to the Home Screen hides Safari chrome, but links from Messages still open in Safari. Not configured; revisit with hosting.
+- **Home Screen (standalone) mode.** Configured on 2026-12-20 (manifest, icons, iOS meta tags). Still open: links from Messages open in Safari, not in the Home Screen app, and iOS gives the Home Screen app its own storage, so name, stats and daily streak do not carry over from Safari. Revisit after Ben has used both.
 - **Exact distance-2 sets.** The prototype uses the target's raw incoming links (approximate). Exact sets arrive with the P3 dump pipeline.

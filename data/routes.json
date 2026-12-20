@@ -1,7 +1,115 @@
 {
- "version": "r1-2026-12-20-18",
- "generatedAt": "2026-12-20T03:34:42.185Z",
- "note": "Every route here has status \"proven\" in a verifier report (reports/routes-report.md). Shortest path = proven on cleaned links on the date shown.",
+ "version": "r2-2026-12-20-44",
+ "generatedAt": "2026-12-20T08:45:44.737Z",
+ "note": "Every route here has status \"proven\" in a verifier report (reports/routes-report.md). Shortest path = proven on cleaned links on the date shown. daily: eras of the daily schedule (see DECISIONS.md B9); past days never change.",
+ "daily": [
+  {
+   "from": "2026-12-19",
+   "seed": "rhd-daily-v1",
+   "ids": [
+    "e-telescope",
+    "e-basketball",
+    "e-titanic",
+    "e-kangaroo",
+    "e-honey",
+    "e-chocolate",
+    "m-sax-fuji",
+    "m-chess-reef",
+    "m-coffee-stonehenge",
+    "m-banana-bigben",
+    "m-volcano-hamlet",
+    "m-piano-flytrap",
+    "m-tea-machu",
+    "m-skate-sistine",
+    "m-owl-rubik",
+    "m-origami-niagara",
+    "m-icecream-platypus",
+    "m-lego-everest"
+   ]
+  },
+  {
+   "from": "2027-01-06",
+   "seed": "rhd-daily-v2",
+   "ids": [
+    "e-guitar",
+    "e-cat",
+    "e-croissant",
+    "e-gorilla",
+    "e-marshmallow",
+    "e-kiwi",
+    "e-tornado",
+    "e-penguin",
+    "m-surfing-colosseum",
+    "m-kite-wall",
+    "m-flamingo-alice",
+    "m-pancake-ggb",
+    "m-cactus-apollo",
+    "m-jellyfish-mona",
+    "m-ukulele-pokemon",
+    "m-hedgehog-sphinx",
+    "m-sheep-minecraft",
+    "m-pretzel-hollywood",
+    "m-zebra-tetris",
+    "m-coconut-sherlock",
+    "m-waffle-whale",
+    "m-toaster-blackhole",
+    "m-tuba-bigbang",
+    "m-carrot-bugs",
+    "m-pineapple-spongebob",
+    "m-lightning-bttf"
+   ]
+  },
+  {
+   "from": "2027-02-01",
+   "seed": "rhd-daily-v3",
+   "ids": [
+    "e-telescope",
+    "e-basketball",
+    "e-titanic",
+    "e-kangaroo",
+    "e-honey",
+    "e-chocolate",
+    "m-sax-fuji",
+    "m-chess-reef",
+    "m-coffee-stonehenge",
+    "m-banana-bigben",
+    "m-volcano-hamlet",
+    "m-piano-flytrap",
+    "m-tea-machu",
+    "m-skate-sistine",
+    "m-owl-rubik",
+    "m-origami-niagara",
+    "m-icecream-platypus",
+    "m-lego-everest",
+    "e-guitar",
+    "e-cat",
+    "e-croissant",
+    "e-gorilla",
+    "e-marshmallow",
+    "e-kiwi",
+    "e-tornado",
+    "e-penguin",
+    "m-surfing-colosseum",
+    "m-kite-wall",
+    "m-flamingo-alice",
+    "m-pancake-ggb",
+    "m-cactus-apollo",
+    "m-jellyfish-mona",
+    "m-ukulele-pokemon",
+    "m-hedgehog-sphinx",
+    "m-sheep-minecraft",
+    "m-pretzel-hollywood",
+    "m-zebra-tetris",
+    "m-coconut-sherlock",
+    "m-waffle-whale",
+    "m-toaster-blackhole",
+    "m-tuba-bigbang",
+    "m-carrot-bugs",
+    "m-pineapple-spongebob",
+    "m-lightning-bttf"
+   ]
+  }
+ ],
  "routes": [
   {
    "id": "e-telescope",
@@ -2457,6 +2565,3713 @@
     "method": "path of 3 on cleaned links; target not among start cleaned links; raw incoming links of target intersected with start cleaned links, every hit re-checked on cleaned links",
     "rawTwoHopCandidates": 0,
     "incomingRaw": 2801
+   }
+  },
+  {
+   "id": "e-guitar",
+   "tier": "easy",
+   "theme": "music",
+   "start": "Guitar",
+   "target": "Woodstock",
+   "best": 2,
+   "path": [
+    "Guitar",
+    "Heavy metal music",
+    "Woodstock"
+   ],
+   "steps": [
+    {
+     "link": "Heavy metal music",
+     "s": {
+      "s": "…and sonic power of the electric guitar played through a guitar amp have played a key role in the development of blues and rock music, both as an accompaniment instrument (playing riffs and chords) and performing guitar solos, and in many rock subgenres, notably heavy metal music and punk rock.",
+      "a": 263,
+      "b": 280
+     }
+    },
+    {
+     "link": "Woodstock Festival",
+     "s": {
+      "s": "In August, the group – now itself dubbed Mountain – played an hour-long set at the Woodstock Festival, exposing the crowd of 300,000 people to the emerging sound of heavy metal.",
+      "a": 83,
+      "b": 101
+     }
+    }
+   ],
+   "startBlurb": "The guitar is a stringed musical instrument that is usually fretted (with some exceptions) and typically has six or twelve strings, though guitars with seven, eight and nine strings also exist.",
+   "targetBlurb": "The Woodstock Music and Art Fair, commonly referred to as Woodstock, was a music festival held from August 15 to 18, 1969, on Max Yasgur's dairy farm in Bethel, New York, 60 miles (95 km) southwest of the town of Woodstock.",
+   "targetRedirects": [
+    "Woodstock Music and Art Festival",
+    "Woodstock festival",
+    "Woodstock Movie",
+    "Woodstock Art Festival",
+    "Woodstock Music Festival",
+    "Woodstock music festival",
+    "Woodstock Music and Art Fair",
+    "Aquarian Exposition",
+    "Woodstock Music & Art Fair",
+    "An Aquarian Exposition",
+    "Woodstock (music festival)",
+    "Woodstock 1969",
+    "Woodstock Festival",
+    "Woodstock Music and Arts Fair",
+    "Woodstock (festival)",
+    "The Woodstock",
+    "Yasgur's farm",
+    "Woodstock Music Festival Site",
+    "Woodstock Rock Festival"
+   ],
+   "decoys": [
+    [
+     {
+      "t": "Fretless guitar",
+      "link": "Fretless guitar",
+      "band": 2,
+      "s": {
+       "s": "The guitar is a stringed musical instrument that is usually fretted (with some exceptions) and typically has six or twelve strings, though guitars with seven, eight and nine strings also exist.",
+       "a": 74,
+       "b": 89
+      }
+     },
+     {
+      "t": "Twelve-string guitar",
+      "link": "Twelve-string guitar",
+      "band": 2,
+      "s": {
+       "s": "The guitar is a stringed musical instrument that is usually fretted (with some exceptions) and typically has six or twelve strings, though guitars with seven, eight and nine strings also exist.",
+       "a": 116,
+       "b": 130
+      }
+     }
+    ],
+    [
+     {
+      "t": "Music genre",
+      "link": "Music genre",
+      "band": 2,
+      "s": {
+       "s": "Heavy metal (or simply metal) is a genre of rock music that developed in the late 1960s and early 1970s, largely in the United Kingdom and United States.",
+       "a": 35,
+       "b": 40
+      }
+     },
+     {
+      "t": "United Kingdom",
+      "link": "United Kingdom",
+      "band": 2,
+      "s": {
+       "s": "Heavy metal (or simply metal) is a genre of rock music that developed in the late 1960s and early 1970s, largely in the United Kingdom and United States.",
+       "a": 120,
+       "b": 134
+      }
+     }
+    ]
+   ],
+   "provenAt": "2026-12-20",
+   "proof": {
+    "method": "path of 2 on cleaned links; target not among start cleaned links (all resolved)",
+    "rawTwoHopCandidates": null,
+    "incomingRaw": 1287
+   }
+  },
+  {
+   "id": "e-cat",
+   "tier": "easy",
+   "theme": "history",
+   "start": "Cat",
+   "target": "Cleopatra",
+   "best": 2,
+   "path": [
+    "Cat",
+    "Ancient Egypt",
+    "Cleopatra"
+   ],
+   "steps": [
+    {
+     "link": "Ancient Egypt",
+     "s": {
+      "s": "It was long thought that the domestication of the cat began in ancient Egypt, where cats were venerated from around 3100 BCE.",
+      "a": 63,
+      "b": 76
+     }
+    },
+    {
+     "link": "Cleopatra VII",
+     "s": {
+      "s": "Egypt became a province of the Roman Empire in 30 BC, following the defeat of Mark Antony and Ptolemaic Queen Cleopatra VII by Octavian (later Emperor Augustus) in the Battle of Actium.",
+      "a": 110,
+      "b": 123
+     }
+    }
+   ],
+   "startBlurb": "The cat (Felis catus), also called domestic cat and house cat, is a small domesticated carnivorous mammal.",
+   "targetBlurb": "Cleopatra VII Thea Philopator (Koine Greek: Κλεοπάτρα Θεά Φιλοπάτωρ, lit. 'Cleopatra father-loving goddess'; 70/69 BC – 10 or 12 August 30 BC) was Queen of the Ptolemaic Kingdom of Egypt from 51 to 30 BC, and the last active pharaoh of the Hellenistic period.",
+   "targetRedirects": [
+    "Cleopatra VII Thea Philopator",
+    "Queen Cleopatra",
+    "Kleopatra VII",
+    "Cleopatra VII of Egypt",
+    "Cleopatra VII Of Egypt",
+    "Cleopatra VII Philopator",
+    "Cleopatra VII",
+    "Queen Cleopatra VII of Egypt",
+    "Queen Cleopatra VII",
+    "Legacy of Cleopatra",
+    "Cleopatra the Seventh",
+    "Κλεοπάτρα",
+    "Cleopatra VII, Queen of Egypt",
+    "Cleopatra Thea Philopator"
+   ],
+   "decoys": [
+    [
+     {
+      "t": "Felidae",
+      "link": "Felidae",
+      "band": 3,
+      "s": {
+       "s": "A member of the family Felidae, it is an obligate carnivore and adept at killing small prey species such as mice and rats with its retractable claws.",
+       "a": 23,
+       "b": 30
+      }
+     },
+     {
+      "t": "Rat",
+      "link": "Rat",
+      "band": 2,
+      "s": {
+       "s": "A member of the family Felidae, it is an obligate carnivore and adept at killing small prey species such as mice and rats with its retractable claws.",
+       "a": 117,
+       "b": 121
+      }
+     }
+    ],
+    [
+     {
+      "t": "Cradle of civilization",
+      "link": "Cradle of civilization",
+      "band": 2,
+      "s": {
+       "s": "Ancient Egypt was a cradle of civilization concentrated along the lower reaches of the Nile River in the eastern part of North Africa.",
+       "a": 20,
+       "b": 42
+      }
+     },
+     {
+      "t": "Northeast Africa",
+      "link": "Northeast Africa",
+      "band": 2,
+      "s": {
+       "s": "Ancient Egypt was a cradle of civilization concentrated along the lower reaches of the Nile River in the eastern part of North Africa.",
+       "a": 101,
+       "b": 117
+      }
+     }
+    ]
+   ],
+   "provenAt": "2026-12-20",
+   "proof": {
+    "method": "path of 2 on cleaned links; target not among start cleaned links (all resolved)",
+    "rawTwoHopCandidates": null,
+    "incomingRaw": 2418
+   }
+  },
+  {
+   "id": "e-croissant",
+   "tier": "easy",
+   "theme": "geography",
+   "start": "Croissant",
+   "target": "Eiffel Tower",
+   "best": 2,
+   "path": [
+    "Croissant",
+    "Paris",
+    "Eiffel Tower"
+   ],
+   "steps": [
+    {
+     "link": "Paris",
+     "s": {
+      "s": "The first recipe corresponding to the modern croissant, not only for the shape but also the texture of the dough and the taste, was published in 1906, in Paris, in Colombié's Nouvelle Encyclopédie culinaire.",
+      "a": 154,
+      "b": 159
+     }
+    },
+    {
+     "link": "Eiffel Tower",
+     "s": {
+      "s": "Paris's top cultural attractions in 2022 were the Louvre Museum (7.7 million visitors), the Eiffel Tower (5.8 million visitors), the Musée d'Orsay (3.27 million visitors) and the Centre Pompidou (3 million visitors).",
+      "a": 92,
+      "b": 104
+     }
+    }
+   ],
+   "startBlurb": "A croissant (/krəˈsɑːnt, ˈk(r)wæsɒ̃/; French: [kʁwasɑ̃] ) is a Viennoiserie in a crescent shape made from a laminated yeast dough that sits between a bread and a puff pastry.",
+   "targetBlurb": "The Eiffel Tower (/ˈaɪfəl/ EYE-fəl; French: Tour Eiffel [tuʁ ɛfɛl] ) is a lattice tower on the Champ de Mars in Paris, France.",
+   "targetRedirects": [
+    "EiffelTower",
+    "Eiffle tower",
+    "Eiffel tower",
+    "Iffel tower",
+    "Effel tower",
+    "Tour eiffel",
+    "Tour Eiffel",
+    "Eifel Tower",
+    "Eiffeltower",
+    "Eiffel Tour",
+    "The Eiffel Tower",
+    "The Efiel Tower",
+    "La Tour Eiffel",
+    "Eiffel tower paris in france",
+    "Altitude 95",
+    "Jules Verne (restaurant)",
+    "Effiel tower",
+    "Eiffel Tower, France",
+    "La dame de fer",
+    "Torre Eiffel",
+    "La tour Eiffel",
+    "The Eiffel tower",
+    "300-metre tower",
+    "Tower Eiffel",
+    "Eiphel tower",
+    "Eiffell tower",
+    "300-meter tower",
+    "Eiffe Tower",
+    "Eiffel Tower lighting",
+    "Eifell Tower",
+    "300m tower",
+    "Artists against the Eiffel Tower"
+   ],
+   "decoys": [
+    [
+     {
+      "t": "Viennoiserie",
+      "link": "Viennoiserie",
+      "band": 2,
+      "s": {
+       "s": "A croissant (/krəˈsɑːnt, ˈk(r)wæsɒ̃/; French: [kʁwasɑ̃] ) is a Viennoiserie in a crescent shape made from a laminated yeast dough that sits between a bread and a puff pastry.",
+       "a": 63,
+       "b": 75
+      }
+     },
+     {
+      "t": "Bread",
+      "link": "Bread",
+      "band": 3,
+      "s": {
+       "s": "A croissant (/krəˈsɑːnt, ˈk(r)wæsɒ̃/; French: [kʁwasɑ̃] ) is a Viennoiserie in a crescent shape made from a laminated yeast dough that sits between a bread and a puff pastry.",
+       "a": 150,
+       "b": 155
+      }
+     }
+    ],
+    [
+     {
+      "t": "Capital city",
+      "link": "Capital city",
+      "band": 2,
+      "s": {
+       "s": "Paris is the capital and largest city of France, with an estimated city population of 2.04 million in an area of 105.4 km2 (40.7 sq mi), as of January 2026, and a metropolitan population of 13.3 million (2023).",
+       "a": 13,
+       "b": 20
+      }
+     },
+     {
+      "t": "List of communes in France with over 20,000 inhabitants",
+      "link": "List of communes in France with over 20,000 inhabitants",
+      "band": 2,
+      "s": {
+       "s": "Paris is the capital and largest city of France, with an estimated city population of 2.04 million in an area of 105.4 km2 (40.7 sq mi), as of January 2026, and a metropolitan population of 13.3 million (2023).",
+       "a": 25,
+       "b": 37
+      }
+     }
+    ]
+   ],
+   "provenAt": "2026-12-20",
+   "proof": {
+    "method": "path of 2 on cleaned links; target not among start cleaned links (all resolved)",
+    "rawTwoHopCandidates": null,
+    "incomingRaw": 2192
+   }
+  },
+  {
+   "id": "e-gorilla",
+   "tier": "easy",
+   "theme": "film",
+   "start": "Gorilla",
+   "target": "Empire State Building",
+   "best": 2,
+   "path": [
+    "Gorilla",
+    "King Kong (1933 film)",
+    "Empire State Building"
+   ],
+   "steps": [
+    {
+     "link": "King Kong (1933 film)",
+     "s": {
+      "s": "This theme was used in films such as Ingagi (1930) and most notably King Kong (1933).",
+      "a": 68,
+      "b": 77
+     }
+    },
+    {
+     "link": "Empire State Building",
+     "s": {
+      "s": "He makes his way through the city with Ann in his grasp and begins climbing the Empire State Building.",
+      "a": 80,
+      "b": 101
+     }
+    }
+   ],
+   "startBlurb": "Gorillas are large, primarily herbivorous, great apes that live in the tropical forests of equatorial Africa.",
+   "targetBlurb": "The Empire State Building is a 102-story, supertall skyscraper in the Midtown South neighborhood of Manhattan, New York City, United States.",
+   "targetRedirects": [
+    "Empire State building",
+    "Empire state building",
+    "New York Skyride",
+    "NY Skyride",
+    "The Empire State Building",
+    "350 Fifth Avenue",
+    "Emperor State Building",
+    "The Emperor State Building",
+    "Empty State Building",
+    "Empire State Building Run-Up",
+    "Empire State Bldg",
+    "Elvita Adams",
+    "Empire State (building)",
+    "350 5th Avenue",
+    "350 5 Avenue",
+    "350 5th Ave",
+    "10118",
+    "@EmpireStateBldg",
+    "Empire State Realty Trust",
+    "ESRT",
+    "History of the Empire State Building",
+    "2026 Empire State Building climb",
+    "Empire State Building climb"
+   ],
+   "decoys": [
+    [
+     {
+      "t": "Western gorilla",
+      "link": "Western gorilla",
+      "band": 3,
+      "s": {
+       "s": "Gorilla gorilla Gorilla beringei",
+       "a": 0,
+       "b": 15
+      }
+     },
+     {
+      "t": "Equatorial Africa",
+      "link": "Equatorial Africa",
+      "band": 3,
+      "s": {
+       "s": "Gorillas are large, primarily herbivorous, great apes that live in the tropical forests of equatorial Africa.",
+       "a": 91,
+       "b": 108
+      }
+     }
+    ],
+    [
+     {
+      "t": "Monster movie",
+      "link": "Monster movie",
+      "band": 2,
+      "s": {
+       "s": "King Kong is a 1933 American monster film directed and produced by Merian C. Cooper and Ernest B. Schoedsack, with special effects by Willis H. O'Brien and music by Max Steiner.",
+       "a": 29,
+       "b": 41
+      }
+     },
+     {
+      "t": "Ernest B. Schoedsack",
+      "link": "Ernest B. Schoedsack",
+      "band": 2,
+      "s": {
+       "s": "King Kong is a 1933 American monster film directed and produced by Merian C. Cooper and Ernest B. Schoedsack, with special effects by Willis H. O'Brien and music by Max Steiner.",
+       "a": 88,
+       "b": 108
+      }
+     }
+    ]
+   ],
+   "provenAt": "2026-12-20",
+   "proof": {
+    "method": "path of 2 on cleaned links; target not among start cleaned links (all resolved)",
+    "rawTwoHopCandidates": null,
+    "incomingRaw": 2579
+   }
+  },
+  {
+   "id": "e-marshmallow",
+   "tier": "easy",
+   "theme": "film",
+   "start": "Marshmallow",
+   "target": "Ghostbusters",
+   "best": 2,
+   "path": [
+    "Marshmallow",
+    "Stay Puft Marshmallow Man",
+    "Ghostbusters"
+   ],
+   "steps": [
+    {
+     "link": "Stay Puft Marshmallow Man",
+     "s": {
+      "s": "Stay Puft Marshmallow Man",
+      "a": 0,
+      "b": 25
+     }
+    },
+    {
+     "link": "Ghostbusters",
+     "s": {
+      "s": "He first appears in the 1984 Ghostbusters film as a logo on a bag of marshmallows in Dana Barrett's apartment, on an advertisement on a building near the Ghostbusters' headquarters, and finally as the physical manifestation and form of the apocalyptic Sumerian deity Gozer.",
+      "a": 20,
+      "b": 46
+     }
+    }
+   ],
+   "startBlurb": "Marshmallow (UK: /ˌmɑːrʃˈmæloʊ/, US: /ˈmɑːrʃˌmɛloʊ, -mæl-/) is a confection made from sugar, water and gelatin whipped to a solid-but-soft consistency.",
+   "targetBlurb": "Ghostbusters is a 1984 American supernatural comedy film directed by Ivan Reitman and written by Dan Aykroyd and Harold Ramis.",
+   "targetRedirects": [
+    "Ghost Busters",
+    "Keymaster",
+    "Ghostbuster",
+    "Evo Shandor",
+    "Ghost busters",
+    "Peter Vankman",
+    "Ghostbusters Trivia",
+    "Who you gonna call?",
+    "Ghost buster",
+    "Ghostbusters (film)",
+    "Ghostbusters I",
+    "Ghostbusters (1984 film)",
+    "Ghostbusters 1",
+    "Manhattan Crossrip of 1984",
+    "Who you gonna call",
+    "Manhattan Crossrip",
+    "If there’s something strange in your neighborhood",
+    "GhostBusters",
+    "The Ghostbusters"
+   ],
+   "decoys": [
+    [
+     {
+      "t": "British English",
+      "link": "British English",
+      "band": 3,
+      "s": {
+       "s": "Marshmallow (UK: /ˌmɑːrʃˈmæloʊ/, US: /ˈmɑːrʃˌmɛloʊ, -mæl-/) is a confection made from sugar, water and gelatin whipped to a solid-but-soft consistency.",
+       "a": 13,
+       "b": 15
+      }
+     },
+     {
+      "t": "American English",
+      "link": "American English",
+      "band": 3,
+      "s": {
+       "s": "Marshmallow (UK: /ˌmɑːrʃˈmæloʊ/, US: /ˈmɑːrʃˌmɛloʊ, -mæl-/) is a confection made from sugar, water and gelatin whipped to a solid-but-soft consistency.",
+       "a": 33,
+       "b": 35
+      }
+     }
+    ],
+    [
+     {
+      "t": "Fiction",
+      "link": "Fiction",
+      "band": 3,
+      "s": {
+       "s": "The Stay-Puft Marshmallow Man is a fictional character from the Ghostbusters franchise, who appears as a giant, lumbering, and paranormal fluffy monster with a cute but also creepy-looking smile on his face.",
+       "a": 35,
+       "b": 44
+      }
+     },
+     {
+      "t": "Paranormal",
+      "link": "Paranormal",
+      "band": 2,
+      "s": {
+       "s": "The Stay-Puft Marshmallow Man is a fictional character from the Ghostbusters franchise, who appears as a giant, lumbering, and paranormal fluffy monster with a cute but also creepy-looking smile on his face.",
+       "a": 127,
+       "b": 137
+      }
+     }
+    ]
+   ],
+   "provenAt": "2026-12-20",
+   "proof": {
+    "method": "path of 2 on cleaned links; target not among start cleaned links (all resolved)",
+    "rawTwoHopCandidates": null,
+    "incomingRaw": 887
+   }
+  },
+  {
+   "id": "e-kiwi",
+   "tier": "easy",
+   "theme": "film",
+   "start": "Kiwi (bird)",
+   "target": "The Lord of the Rings (film series)",
+   "best": 2,
+   "path": [
+    "Kiwi (bird)",
+    "New Zealand",
+    "The Lord of the Rings (film series)"
+   ],
+   "steps": [
+    {
+     "link": "New Zealand",
+     "s": {
+      "s": "Kiwi are flightless birds endemic to New Zealand of the order Apterygiformes.",
+      "a": 37,
+      "b": 48
+     }
+    },
+    {
+     "link": "The Lord of the Rings (film series)",
+     "s": {
+      "s": "…plus government incentives, have encouraged some producers to shoot very big-budget and well known productions in New Zealand, including The Lord of the Rings and The Hobbit film trilogies, Avatar, The Chronicles of Narnia, King Kong, Wolverine, The Last Samurai, The Power of the Dog, Alien…",
+      "a": 138,
+      "b": 159
+     }
+    }
+   ],
+   "startBlurb": "Kiwi are flightless birds endemic to New Zealand of the order Apterygiformes.",
+   "targetBlurb": "The Lord of the Rings is a trilogy of epic fantasy films directed by Peter Jackson.",
+   "targetRedirects": [
+    "Lord of the Rings movie trilogy",
+    "The Lord of the Rings (movies)",
+    "The Lord of the Rings (movie)",
+    "The Lord of the Rings movie trilogy",
+    "The Lord of the Rings (film trilogy)",
+    "Lordoftherings.net",
+    "The lord of the rings film trilogy",
+    "Lord of the Rings Trilogy (film)",
+    "The Lord of the Rings (films)",
+    "Cast of The Lord of the Rings film trilogy",
+    "Lord of the rings movies",
+    "Lord of the rings film trilogy",
+    "Lord of the Rings film trilogy",
+    "LOTR film trilogy",
+    "Lord of the rings films",
+    "Lord of the Rings (film trilogy)",
+    "Lotr movies",
+    "Lord of the Rings film series",
+    "Lord of the Rings (trilogy)",
+    "Lord of Rings film trilogy",
+    "The Lord of Rings film trilogy",
+    "The Lord of the Rings film trilogy",
+    "Lord of the Rings (film series)",
+    "The Lord of the Rings film series",
+    "The Lord of the Rings: The Motion Picture Trilogy",
+    "Lord of The Rings (film franchise)",
+    "The Lord of the Rings: The Motion Picture Trilogy – Extended Edition",
+    "The Lord of the Rings: The Motion Picture Trilogy - Extended Edition",
+    "The Lord of the Rings movie series",
+    "Lord of the Rings (film franchise)",
+    "The Lord of the Rings (trilogy)",
+    "LOTR (film series)"
+   ],
+   "decoys": [
+    [
+     {
+      "t": "Apteryx littoralis",
+      "link": "Apteryx littoralis",
+      "band": 3,
+      "s": {
+       "s": "Apteryx maxima Great spotted kiwi Apteryx owenii Little spotted kiwi Apteryx rowi Okarito brown kiwi Apteryx australis Southern brown kiwi Apteryx mantelli North Island brown kiwi †Apteryx littoralis \"Kiwi of the shore\"",
+       "a": 181,
+       "b": 199
+      }
+     },
+     {
+      "t": "Flightless bird",
+      "link": "Flightless bird",
+      "band": 2,
+      "s": {
+       "s": "Kiwi are flightless birds endemic to New Zealand of the order Apterygiformes.",
+       "a": 9,
+       "b": 25
+      }
+     }
+    ],
+    [
+     {
+      "t": "Māori language",
+      "link": "Māori language",
+      "band": 2,
+      "s": {
+       "s": "New Zealand (NZ; Māori: Aotearoa, pronounced [aɔˈtɛaɾɔa] ) is an island country in the southwestern Pacific Ocean.",
+       "a": 17,
+       "b": 22
+      }
+     },
+     {
+      "t": "Aotearoa",
+      "link": "Aotearoa",
+      "band": 2,
+      "s": {
+       "s": "New Zealand (NZ; Māori: Aotearoa, pronounced [aɔˈtɛaɾɔa] ) is an island country in the southwestern Pacific Ocean.",
+       "a": 24,
+       "b": 32
+      }
+     }
+    ]
+   ],
+   "provenAt": "2026-12-20",
+   "proof": {
+    "method": "path of 2 on cleaned links; target not among start cleaned links (all resolved)",
+    "rawTwoHopCandidates": null,
+    "incomingRaw": 1577
+   }
+  },
+  {
+   "id": "e-tornado",
+   "tier": "easy",
+   "theme": "film",
+   "start": "Tornado",
+   "target": "The Wizard of Oz",
+   "best": 2,
+   "path": [
+    "Tornado",
+    "Cultural significance of tornadoes",
+    "The Wizard of Oz"
+   ],
+   "steps": [
+    {
+     "link": "Cultural significance of tornadoes",
+     "s": {
+      "s": "Cultural significance of tornadoes",
+      "a": 0,
+      "b": 34
+     }
+    },
+    {
+     "link": "The Wizard of Oz (1939 film)",
+     "s": {
+      "s": "Common in tornado-prone areas, they have been around for more than 100 years—even referenced in the famous 1939 film The Wizard of Oz.",
+      "a": 117,
+      "b": 133
+     }
+    }
+   ],
+   "startBlurb": "A tornado, also known as a twister, is a rapidly rotating column of air that extends vertically from the surface of the Earth to the base of a cumulonimbus or cumulus cloud.",
+   "targetBlurb": "The Wizard of Oz is a 1939 American musical fantasy film produced by Metro-Goldwyn-Mayer.",
+   "targetRedirects": [
+    "The Wizard of Oz (1939)",
+    "The Wizard of Oz (movie)",
+    "The Wizard Of Oz",
+    "Dingaderry",
+    "Lions and tigers and bears",
+    "The wizard of oz (1939 movie)",
+    "List of songs from The Wizard of Oz",
+    "The Wizard of Oz (1939 movie)",
+    "The Wizard of Oz Songs",
+    "Wizard of oz (1939 movie)",
+    "Wizard of Oz (movie)",
+    "The Jitterbug",
+    "Wizard of Oz (1939)",
+    "The Wizard Of Oz (1939)",
+    "The wizard of oz",
+    "Miss Gulch",
+    "Wizard of Oz (1939 film)",
+    "Lollipop Guild",
+    "Lillipop Guild",
+    "The Wizard of Oz (1939 film)",
+    "The Wizard of Oz (film)",
+    "Wizard of oz movie",
+    "Wizard of Oz (film)",
+    "Miss Almira Gulch",
+    "Almira Gulch",
+    "Danny Windsor",
+    "Toto, I've got a feeling we're not in Kansas anymore",
+    "I'm melting! I'm melting!",
+    "Toto, I've a feeling we're not in Kansas anymore.",
+    "Lions and tigers and bears, oh my!",
+    "Follow the yellow brick road",
+    "There's no place like home!",
+    "I don't think we're in Kansas anymore",
+    "TWoO",
+    "TWOO"
+   ],
+   "decoys": [
+    [
+     {
+      "t": "Earth",
+      "link": "Earth",
+      "band": 2,
+      "s": {
+       "s": "A tornado, also known as a twister, is a rapidly rotating column of air that extends vertically from the surface of the Earth to the base of a cumulonimbus or cumulus cloud.",
+       "a": 120,
+       "b": 125
+      }
+     },
+     {
+      "t": "Cumulonimbus cloud",
+      "link": "Cumulonimbus cloud",
+      "band": 2,
+      "s": {
+       "s": "A tornado, also known as a twister, is a rapidly rotating column of air that extends vertically from the surface of the Earth to the base of a cumulonimbus or cumulus cloud.",
+       "a": 143,
+       "b": 155
+      }
+     }
+    ],
+    [
+     {
+      "t": "Storm cellar",
+      "link": "Storm cellar",
+      "band": 3,
+      "s": {
+       "s": "Storm cellars are often used as a means of shelter in case of tornadoes or tropical cyclones.",
+       "a": 0,
+       "b": 13
+      }
+     },
+     {
+      "t": "Tropical cyclone",
+      "link": "Tropical cyclone",
+      "band": 2,
+      "s": {
+       "s": "Storm cellars are often used as a means of shelter in case of tornadoes or tropical cyclones.",
+       "a": 75,
+       "b": 92
+      }
+     }
+    ]
+   ],
+   "provenAt": "2026-12-20",
+   "proof": {
+    "method": "path of 2 on cleaned links; target not among start cleaned links (all resolved)",
+    "rawTwoHopCandidates": null,
+    "incomingRaw": 2231
+   }
+  },
+  {
+   "id": "e-penguin",
+   "tier": "easy",
+   "theme": "animals",
+   "start": "Penguin",
+   "target": "Tyrannosaurus",
+   "best": 2,
+   "path": [
+    "Penguin",
+    "Bird",
+    "Tyrannosaurus"
+   ],
+   "steps": [
+    {
+     "link": "Bird",
+     "s": {
+      "s": "Aves",
+      "a": 0,
+      "b": 4
+     }
+    },
+    {
+     "link": "Tyrannosaurus",
+     "s": {
+      "s": "Over 40% of key traits found in modern birds evolved during the 60 million year transition from the earliest bird-line archosaurs to the first maniraptoromorphs, i.e. the first dinosaurs closer to living birds than to Tyrannosaurus rex.",
+      "a": 218,
+      "b": 235
+     }
+    }
+   ],
+   "startBlurb": "Penguins are a group of flightless semi-aquatic sea birds which live almost exclusively in the Southern Hemisphere.",
+   "targetBlurb": "Tyrannosaurus (/tɪˌrænəˈsɔːrəs, taɪ-/) is a genus of large theropod dinosaur.",
+   "targetRedirects": [
+    "T. Rex",
+    "T Rex",
+    "T rex",
+    "T-Rex",
+    "T-rex",
+    "T.Rex",
+    "Dynamosaurus",
+    "Tyranosaurus Rex",
+    "Manospondylus",
+    "Tyrannosaurus rex",
+    "Dinotyrannus",
+    "T - Rex",
+    "Tyranosaurus",
+    "Tyranasauras rex",
+    "Tyrannasauras rex",
+    "Tyrannosauris",
+    "Albertosaurus megagracilis",
+    "Dynamosaurus Imperiosus",
+    "Tyrannosuarus",
+    "Manospondylus gigas",
+    "T rax",
+    "Tyrannosaurus Rex",
+    "T. rex",
+    "Infectious saliva in Tyrannosaurus",
+    "Infectious Saliva in Tyrannosaurus",
+    "T-REX",
+    "Tyrannosaurus imperator",
+    "Tyrannosaurus stanwinstonorum",
+    "Tyrannosaurus \"x\"",
+    "Tyrannosaurus x",
+    "Gracile Tyrannosaurus",
+    "LACM 23844",
+    "Tyranasaurus Rex",
+    "TMP97.12.229",
+    "Tyrranosaurus",
+    "Tyrant Lizard King",
+    "Tyrannasaurus Rex",
+    "Dynamosaurus imperiosus",
+    "Tyranasaurus rex",
+    "Dinotyrannus megagracilis",
+    "Tyranosaurus rex",
+    "Tyrannosaurus regina",
+    "Tyrannosaurus stanwinstonorous",
+    "Tyrannosaurus vannus",
+    "Tyrannosaurus mcraeensis",
+    "T. mcraeensis",
+    "T.rex",
+    "Tyrannosauruses"
+   ],
+   "decoys": [
+    [
+     {
+      "t": "List of penguins",
+      "link": "List of penguins",
+      "band": 2,
+      "s": {
+       "s": "For fossil taxa, see the list of penguins (fossil species)",
+       "a": 25,
+       "b": 58
+      }
+     },
+     {
+      "t": "Flightless bird",
+      "link": "Flightless bird",
+      "band": 2,
+      "s": {
+       "s": "Penguins are a group of flightless semi-aquatic sea birds which live almost exclusively in the Southern Hemisphere.",
+       "a": 24,
+       "b": 34
+      }
+     }
+    ],
+    [
+     {
+      "t": "Vertebrate",
+      "link": "Vertebrate",
+      "band": 2,
+      "s": {
+       "s": "Birds are vertebrate animals constituting the class Aves, characterised by feathers, toothless beaked jaws, the laying of hard-shelled eggs, a high metabolic rate, a four-chambered heart, and a strong yet lightweight skeleton.",
+       "a": 10,
+       "b": 20
+      }
+     },
+     {
+      "t": "Beak",
+      "link": "Beak",
+      "band": 2,
+      "s": {
+       "s": "Birds are vertebrate animals constituting the class Aves, characterised by feathers, toothless beaked jaws, the laying of hard-shelled eggs, a high metabolic rate, a four-chambered heart, and a strong yet lightweight skeleton.",
+       "a": 95,
+       "b": 101
+      }
+     }
+    ]
+   ],
+   "provenAt": "2026-12-20",
+   "proof": {
+    "method": "path of 2 on cleaned links; target not among start cleaned links (all resolved)",
+    "rawTwoHopCandidates": null,
+    "incomingRaw": 1589
+   }
+  },
+  {
+   "id": "m-surfing-colosseum",
+   "tier": "medium",
+   "theme": "history",
+   "start": "Surfing",
+   "target": "Colosseum",
+   "best": 3,
+   "path": [
+    "Surfing",
+    "Olympic Games",
+    "Rome",
+    "Colosseum"
+   ],
+   "steps": [
+    {
+     "link": "Olympic Games",
+     "s": {
+      "s": "Olympic",
+      "a": 0,
+      "b": 7
+     }
+    },
+    {
+     "link": "Rome",
+     "s": {
+      "s": "The only Olympic death linked to performance enhancing occurred at the 1960 Summer Olympics in Rome.",
+      "a": 95,
+      "b": 99
+     }
+    },
+    {
+     "link": "Colosseum",
+     "s": {
+      "s": "The Colosseum (4 million tourists) and the Vatican Museums (4.2 million tourists) are the 39th and 37th (respectively) most visited places in the world, according to a recent study.",
+      "a": 4,
+      "b": 13
+     }
+    }
+   ],
+   "startBlurb": "Surfing is a surface water sport in which an individual, a surfer, uses a board to ride on the forward section, or face, of a moving wave of water, which usually carries the surfer towards the shore.",
+   "targetBlurb": "The Colosseum (/ˌkɒləˈsiːəm/ KOL-ə-SEE-əm; Italian: Colosseo [kolosˈsɛːo]) is an elliptical amphitheatre in the centre of the city of Rome, Italy, just east of the Roman Forum.",
+   "targetRedirects": [
+    "Roman Colosseum",
+    "Colloseum",
+    "Coloseum",
+    "Flavian amphitheater",
+    "Collosseum",
+    "Flavian Amphitheatre",
+    "Flavian Ampitheater",
+    "Flavian Ampitheatre",
+    "Colosseo",
+    "Amphitheatrum Flavium",
+    "Colisseum",
+    "Coliseum (theatre)",
+    "Flavian Amphitheater",
+    "Coliseum",
+    "The Colosseum",
+    "Colliseum",
+    "Roman Coliseum",
+    "The Coliseum",
+    "Anfiteatro Flavio",
+    "Flavian amphitheatre",
+    "Colosseum in Rome",
+    "Collosium",
+    "The Roman Colosseum",
+    "Vespasian Amphitheatre",
+    "Rome Colosseum",
+    "Colosseum, Italy",
+    "Flavius amphitheatre",
+    "The Coliseum of Rome",
+    "Coliseum (Rome)",
+    "Collusem"
+   ],
+   "decoys": [
+    [
+     {
+      "t": "List of surface water sports",
+      "link": "List of surface water sports",
+      "band": 3,
+      "s": {
+       "s": "Surfing is a surface water sport in which an individual, a surfer, uses a board to ride on the forward section, or face, of a moving wave of water, which usually carries the surfer towards the shore.",
+       "a": 13,
+       "b": 32
+      }
+     },
+     {
+      "t": "Wind wave",
+      "link": "Wind wave",
+      "band": 3,
+      "s": {
+       "s": "Surfing is a surface water sport in which an individual, a surfer, uses a board to ride on the forward section, or face, of a moving wave of water, which usually carries the surfer towards the shore.",
+       "a": 133,
+       "b": 146
+      }
+     }
+    ],
+    [
+     {
+      "t": "French language",
+      "link": "French language",
+      "band": 2,
+      "s": {
+       "s": "The modern Olympic Games (French: Jeux olympiques), also known as the Olympics, are a series of international multi-sport events.",
+       "a": 26,
+       "b": 32
+      }
+     },
+     {
+      "t": "Multi-sport event",
+      "link": "Multi-sport event",
+      "band": 2,
+      "s": {
+       "s": "The modern Olympic Games (French: Jeux olympiques), also known as the Olympics, are a series of international multi-sport events.",
+       "a": 110,
+       "b": 128
+      }
+     }
+    ],
+    [
+     {
+      "t": "Capital city",
+      "link": "Capital city",
+      "band": 2,
+      "s": {
+       "s": "Rome is the capital and largest city of Italy.",
+       "a": 12,
+       "b": 19
+      }
+     },
+     {
+      "t": "Administrative centre",
+      "link": "Administrative centre",
+      "band": 3,
+      "s": {
+       "s": "It is also the administrative centre of the Lazio region and of the Metropolitan City of Rome.",
+       "a": 15,
+       "b": 36
+      }
+     }
+    ]
+   ],
+   "provenAt": "2026-12-20",
+   "proof": {
+    "method": "path of 3 on cleaned links; target not among start cleaned links; raw incoming links of target intersected with start cleaned links, every hit re-checked on cleaned links",
+    "rawTwoHopCandidates": 0,
+    "incomingRaw": 1342
+   }
+  },
+  {
+   "id": "m-kite-wall",
+   "tier": "medium",
+   "theme": "history",
+   "start": "Kite",
+   "target": "Great Wall of China",
+   "best": 3,
+   "path": [
+    "Kite",
+    "Art",
+    "Ming dynasty",
+    "Great Wall of China"
+   ],
+   "steps": [
+    {
+     "link": "Art",
+     "s": {
+      "s": "Kites may be flown for recreation, art or other practical uses.",
+      "a": 35,
+      "b": 38
+     }
+    },
+    {
+     "link": "Ming dynasty",
+     "s": {
+      "s": "So, for example, Tang dynasty paintings are monochromatic and sparse, emphasizing idealized landscapes, but Ming dynasty paintings are busy and colorful, and focus on telling stories via setting and composition.",
+      "a": 108,
+      "b": 120
+     }
+    },
+    {
+     "link": "Great Wall",
+     "s": {
+      "s": "The imperial navy was allowed to fall into disrepair while forced labor constructed the Liaodong palisade and connected and fortified the Great Wall into its modern form.",
+      "a": 138,
+      "b": 148
+     }
+    }
+   ],
+   "startBlurb": "A kite is a tethered heavier-than-air craft with wing surfaces that react against the air to create lift and drag forces.",
+   "targetBlurb": "The Great Wall of China is a series of fortifications in China.",
+   "targetRedirects": [
+    "Great Wall",
+    "Great wall",
+    "The great wall of china",
+    "Great wall of china",
+    "Wanli Changcheng",
+    "Great wall of China",
+    "Wall of China",
+    "The Wall of China",
+    "The great wall",
+    "The Great Wall",
+    "The Great Wall of China",
+    "GWOC",
+    "Wall of 10,000 Li",
+    "The wall of China",
+    "Great Wall Of China",
+    "Chang Cheng",
+    "China's Great Wall",
+    "Beacon Wall",
+    "长城",
+    "長城",
+    "万里长城",
+    "Great Wal",
+    "Greate Wall",
+    "Long Wall of China",
+    "Great Wall (China)",
+    "Chinese Great Wall",
+    "Inner Great Wall",
+    "Outer Great Wall",
+    "萬里長城",
+    "Wall of Genghis Khan",
+    "Genghis Khan Wall",
+    "Liaodong Wall",
+    "Giant Wall of China"
+   ],
+   "decoys": [
+    [
+     {
+      "t": "Tether",
+      "link": "Tether",
+      "band": 3,
+      "s": {
+       "s": "A kite is a tethered heavier-than-air craft with wing surfaces that react against the air to create lift and drag forces.",
+       "a": 12,
+       "b": 20
+      }
+     },
+     {
+      "t": "Wing",
+      "link": "Wing",
+      "band": 3,
+      "s": {
+       "s": "A kite is a tethered heavier-than-air craft with wing surfaces that react against the air to create lift and drag forces.",
+       "a": 49,
+       "b": 53
+      }
+     }
+    ],
+    [
+     {
+      "t": "Creativity",
+      "link": "Creativity",
+      "band": 2,
+      "s": {
+       "s": "Art is a diverse range of human activity centered around works, crafted as an expression of creativity or imagination, which are expected to provide an audience with a worthwhile experience—generally, an experience of emotion, thinking, or beauty.",
+       "a": 92,
+       "b": 102
+      }
+     },
+     {
+      "t": "Imagination",
+      "link": "Imagination",
+      "band": 2,
+      "s": {
+       "s": "Art is a diverse range of human activity centered around works, crafted as an expression of creativity or imagination, which are expected to provide an audience with a worthwhile experience—generally, an experience of emotion, thinking, or beauty.",
+       "a": 106,
+       "b": 117
+      }
+     }
+    ],
+    [
+     {
+      "t": "Yuan dynasty",
+      "link": "Yuan dynasty",
+      "band": 2,
+      "s": {
+       "s": "The Ming dynasty, officially the Great Ming, was an imperial dynasty of China that ruled from 1368 to 1644, following the collapse of the Mongol-led Yuan dynasty.",
+       "a": 149,
+       "b": 161
+      }
+     },
+     {
+      "t": "Li Zicheng",
+      "link": "Li Zicheng",
+      "band": 2,
+      "s": {
+       "s": "Although the primary capital of Beijing fell in 1644 to a rebellion led by Li Zicheng (who established the short-lived Shun dynasty), numerous rump regimes ruled by remnants of the Ming imperial family, collectively called the Southern Ming, survived until 1662.",
+       "a": 75,
+       "b": 85
+      }
+     }
+    ]
+   ],
+   "provenAt": "2026-12-20",
+   "proof": {
+    "method": "path of 3 on cleaned links; target not among start cleaned links; raw incoming links of target intersected with start cleaned links, every hit re-checked on cleaned links",
+    "rawTwoHopCandidates": 0,
+    "incomingRaw": 1389
+   }
+  },
+  {
+   "id": "m-flamingo-alice",
+   "tier": "medium",
+   "theme": "literature",
+   "start": "Flamingo",
+   "target": "Alice's Adventures in Wonderland",
+   "best": 3,
+   "path": [
+    "Flamingo",
+    "Epigram",
+    "Victorian literature",
+    "Alice's Adventures in Wonderland"
+   ],
+   "steps": [
+    {
+     "link": "Epigram",
+     "s": {
+      "s": "Martial, the poet, devoted an ironic epigram, alluding to flamingo tongues:",
+      "a": 37,
+      "b": 44
+     }
+    },
+    {
+     "link": "Victorian literature",
+     "s": {
+      "s": "In Victorian times, the epigram couplet was often used by the prolific American poet Emily Dickinson.",
+      "a": 3,
+      "b": 18
+     }
+    },
+    {
+     "link": "Alice's Adventures in Wonderland",
+     "s": {
+      "s": "Writers like Lewis Carroll (Alice's Adventures in Wonderland), Anna Sewell (Black Beauty), and R. M. Ballantyne (The Coral Island) wrote mainly for children, although they had an adult following.",
+      "a": 28,
+      "b": 60
+     }
+    }
+   ],
+   "startBlurb": "Flamingos or flamingoes (/fləˈmɪŋɡoʊz/) are a type of wading bird in the family Phoenicopteridae, which is the only extant family in the order Phoenicopteriformes.",
+   "targetBlurb": "Alice's Adventures in Wonderland (also known as Alice in Wonderland) is an 1865 English children's novel by Lewis Carroll.",
+   "targetRedirects": [
+    "Alice In Wonderland",
+    "Alice in the Wonderland",
+    "Alice's Adventures under Ground",
+    "ALICE'S ADVENTURES IN WONDERLAND",
+    "Alice's adventures in wonderland",
+    "Alice’s Adventures in Wonderland",
+    "Alice wonderland",
+    "Alice's Adventures In Wonderland",
+    "List of book, film and television adaptations of Alice in Wonderland",
+    "They told me you had been to her...",
+    "They told me you had been to her",
+    "Alices Adventures in Wonderland",
+    "Alice in wonderland",
+    "Alice in the country of the wonder",
+    "Alice in the country of wonder",
+    "Adventures of Alice in the country of the wonder",
+    "Adventures of Alice in the country of wonder",
+    "Alice-in-Wonderland",
+    "Alice in Wonderland",
+    "Alice's tales in Wonderland",
+    "Alice in Wonder Land",
+    "List of book, film, and television adaptations of Alice in Wonderland"
+   ],
+   "decoys": [
+    [
+     {
+      "t": "Wading bird",
+      "link": "Wading bird",
+      "band": 3,
+      "s": {
+       "s": "Flamingos or flamingoes (/fləˈmɪŋɡoʊz/) are a type of wading bird in the family Phoenicopteridae, which is the only extant family in the order Phoenicopteriformes.",
+       "a": 54,
+       "b": 65
+      }
+     },
+     {
+      "t": "Family (taxonomy)",
+      "link": "Family (taxonomy)",
+      "band": 3,
+      "s": {
+       "s": "Flamingos or flamingoes (/fləˈmɪŋɡoʊz/) are a type of wading bird in the family Phoenicopteridae, which is the only extant family in the order Phoenicopteriformes.",
+       "a": 73,
+       "b": 79
+      }
+     }
+    ],
+    [
+     {
+      "t": "Ancient Greek",
+      "link": "Ancient Greek",
+      "band": 3,
+      "s": {
+       "s": "The word derives from the Greek ἐπίγραμμα (epígramma, \"inscription\", from ἐπιγράφειν [epigráphein], \"to write on, to inscribe\").",
+       "a": 26,
+       "b": 31
+      }
+     },
+     {
+      "t": "Wit",
+      "link": "Wit",
+      "band": 3,
+      "s": {
+       "s": "The presence of wit or sarcasm tends to distinguish non-poetic epigrams from aphorisms and adages, which typically do not show those qualities.",
+       "a": 16,
+       "b": 19
+      }
+     }
+    ],
+    [
+     {
+      "t": "Victorian era",
+      "link": "Victorian era",
+      "band": 2,
+      "s": {
+       "s": "Victorian literature is English literature during the reign of Queen Victoria (1837–1901).",
+       "a": 0,
+       "b": 9
+      }
+     },
+     {
+      "t": "Queen Victoria",
+      "link": "Queen Victoria",
+      "band": 2,
+      "s": {
+       "s": "Victorian literature is English literature during the reign of Queen Victoria (1837–1901).",
+       "a": 63,
+       "b": 77
+      }
+     }
+    ]
+   ],
+   "provenAt": "2026-12-20",
+   "proof": {
+    "method": "path of 3 on cleaned links; target not among start cleaned links; raw incoming links of target intersected with start cleaned links, every hit re-checked on cleaned links",
+    "rawTwoHopCandidates": 0,
+    "incomingRaw": 2311
+   }
+  },
+  {
+   "id": "m-pancake-ggb",
+   "tier": "medium",
+   "theme": "geography",
+   "start": "Pancake",
+   "target": "Golden Gate Bridge",
+   "best": 3,
+   "path": [
+    "Pancake",
+    "Sourdough",
+    "San Francisco",
+    "Golden Gate Bridge"
+   ],
+   "steps": [
+    {
+     "link": "Sourdough",
+     "s": {
+      "s": "Sourdough was used by prospectors and pioneers to make pancakes without having to buy yeast.",
+      "a": 0,
+      "b": 9
+     }
+    },
+    {
+     "link": "San Francisco",
+     "s": {
+      "s": "French bakers brought sourdough techniques to Northern California during the California Gold Rush, and it remains a part of the culture of San Francisco today.",
+      "a": 139,
+      "b": 152
+     }
+    },
+    {
+     "link": "Golden Gate Bridge",
+     "s": {
+      "s": "It is known for its steep rolling hills, varied neighborhoods, cable cars, the Golden Gate Bridge, and Alcatraz.",
+      "a": 79,
+      "b": 97
+     }
+    }
+   ],
+   "startBlurb": "A pancake, also known as a hotcake, griddlecake, or flapjack, is a flat type of batter bread-like cake, often thin and round, prepared from a starch-based batter that may contain eggs, milk, and butter, and then cooked on a hot surface such as a griddle or frying pan.",
+   "targetBlurb": "The San Francisco Golden Gate Bridge is a suspension bridge spanning the Golden Gate, the one-mile-wide (1.6 km) strait connecting San Francisco Bay and the Pacific Ocean in California, United States.",
+   "targetRedirects": [
+    "Golden Gate bridge",
+    "Golden gate bridge",
+    "Picture of the Golden Gate Bridge",
+    "There's a Silver Moon on the Golden Gate",
+    "Golden Gate Bridge, California",
+    "Doyle Drive",
+    "Doyle Drive Replacement Project",
+    "Presidio Parkway",
+    "GG Bridge",
+    "2014 Golden Gate Bridge deer crossing",
+    "U.S. Route 101 (Golden Gate Bridge)"
+   ],
+   "decoys": [
+    [
+     {
+      "t": "Batter bread",
+      "link": "Batter bread",
+      "band": 3,
+      "s": {
+       "s": "A pancake, also known as a hotcake, griddlecake, or flapjack, is a flat type of batter bread-like cake, often thin and round, prepared from a starch-based batter that may contain eggs, milk, and butter, and then cooked on a hot surface such as a griddle or frying pan.",
+       "a": 80,
+       "b": 92
+      }
+     },
+     {
+      "t": "Cake",
+      "link": "Cake",
+      "band": 3,
+      "s": {
+       "s": "A pancake, also known as a hotcake, griddlecake, or flapjack, is a flat type of batter bread-like cake, often thin and round, prepared from a starch-based batter that may contain eggs, milk, and butter, and then cooked on a hot surface such as a griddle or frying pan.",
+       "a": 98,
+       "b": 102
+      }
+     }
+    ],
+    [
+     {
+      "t": "Leavening agent",
+      "link": "Leavening agent",
+      "band": 3,
+      "s": {
+       "s": "Sourdough is a leavening agent containing naturally occurring yeast and lactobacillus bacteria.",
+       "a": 15,
+       "b": 30
+      }
+     },
+     {
+      "t": "Yeast",
+      "link": "Yeast",
+      "band": 3,
+      "s": {
+       "s": "Sourdough is a leavening agent containing naturally occurring yeast and lactobacillus bacteria.",
+       "a": 62,
+       "b": 67
+      }
+     }
+    ],
+    [
+     {
+      "t": "List of United States cities by population",
+      "link": "List of United States cities by population",
+      "band": 2,
+      "s": {
+       "s": "San Francisco, officially the City and County of San Francisco, is the 17th-largest and second-densest major city in the United States, with a 2025 population of 826,079.",
+       "a": 71,
+       "b": 83
+      }
+     },
+     {
+      "t": "List of United States cities by population density",
+      "link": "List of United States cities by population density",
+      "band": 2,
+      "s": {
+       "s": "San Francisco, officially the City and County of San Francisco, is the 17th-largest and second-densest major city in the United States, with a 2025 population of 826,079.",
+       "a": 88,
+       "b": 102
+      }
+     }
+    ]
+   ],
+   "provenAt": "2026-12-20",
+   "proof": {
+    "method": "path of 3 on cleaned links; target not among start cleaned links; raw incoming links of target intersected with start cleaned links, every hit re-checked on cleaned links",
+    "rawTwoHopCandidates": 0,
+    "incomingRaw": 1572
+   }
+  },
+  {
+   "id": "m-cactus-apollo",
+   "tier": "medium",
+   "theme": "science",
+   "start": "Cactus",
+   "target": "Apollo 11",
+   "best": 3,
+   "path": [
+    "Cactus",
+    "Atacama Desert",
+    "NASA",
+    "Apollo 11"
+   ],
+   "steps": [
+    {
+     "link": "Atacama Desert",
+     "s": {
+      "s": "Cacti are adapted to live in very dry environments, including the Atacama Desert, one of the driest places on Earth.",
+      "a": 66,
+      "b": 80
+     }
+    },
+    {
+     "link": "NASA",
+     "s": {
+      "s": "The region may be unique on Earth in this regard and is being used by NASA to test instruments for future Mars missions.",
+      "a": 70,
+      "b": 74
+     }
+    },
+    {
+     "link": "Apollo 11",
+     "s": {
+      "s": "The agency has also influenced popular culture since the historic Apollo 11 Moon landing in 1969.",
+      "a": 66,
+      "b": 75
+     }
+    }
+   ],
+   "startBlurb": "A cactus (pl.: cacti, cactuses, or less commonly, cactus) is a member of the plant family Cactaceae (/kækˈteɪsi.iː, -ˌaɪ/), a family of the order Caryophyllales comprising about 131-140 genera with some 1,866 up to 2000+ known species.",
+   "targetBlurb": "Apollo 11 (July 16–24, 1969) was the American spaceflight that first landed humans on the Moon, and the fifth crewed mission of NASA's Apollo program.",
+   "targetRedirects": [
+    "Apollo XI",
+    "Apolo 11",
+    "Appollo 11",
+    "Appolo 11",
+    "In event of moon disaster",
+    "1969 moon landing",
+    "The Moon landing",
+    "In Event of Moon Disaster",
+    "First Moon Landing",
+    "Evoloterra",
+    "First moon landing",
+    "Apollo 11 landing site",
+    "1969 Moon landing",
+    "July 20 1969",
+    "Apollo 11 S-IVB third stage",
+    "The Moon Landing",
+    "Apollo Eleven",
+    "The Eagle has landed (Apollo 11)",
+    "1202 error",
+    "1201 error",
+    "AS-506",
+    "SA-506",
+    "1969 Moon Landing",
+    "First moonwalk",
+    "S-IVB upper stage for Apollo 11",
+    "1969 Moon mission",
+    "Jamye Flowers",
+    "First crewed Moon landing",
+    "First Moon landing",
+    "First crewed moon landing",
+    "20 July 1969",
+    "Apollo 11 landing",
+    "1st Moon Landing"
+   ],
+   "decoys": [
+    [
+     {
+      "t": "Taxonomy of the Cactaceae",
+      "link": "Taxonomy of the Cactaceae",
+      "band": 3,
+      "s": {
+       "s": "See also Taxonomy of the Cactaceae",
+       "a": 9,
+       "b": 34
+      }
+     },
+     {
+      "t": "Plant",
+      "link": "Plant",
+      "band": 2,
+      "s": {
+       "s": "A cactus (pl.: cacti, cactuses, or less commonly, cactus) is a member of the plant family Cactaceae (/kækˈteɪsi.iː, -ˌaɪ/), a family of the order Caryophyllales comprising about 131-140 genera with some 1,866 up to 2000+ known species.",
+       "a": 77,
+       "b": 82
+      }
+     }
+    ],
+    [
+     {
+      "t": "Spanish language",
+      "link": "Spanish language",
+      "band": 2,
+      "s": {
+       "s": "The Atacama Desert (Spanish: Desierto de Atacama [ataˈkama]) is a desert plateau located on the Pacific coast of South America, in the north of Chile.",
+       "a": 20,
+       "b": 27
+      }
+     },
+     {
+      "t": "Plateau",
+      "link": "Plateau",
+      "band": 2,
+      "s": {
+       "s": "The Atacama Desert (Spanish: Desierto de Atacama [ataˈkama]) is a desert plateau located on the Pacific coast of South America, in the north of Chile.",
+       "a": 73,
+       "b": 80
+      }
+     }
+    ],
+    [
+     {
+      "t": "Outer space",
+      "link": "Outer space",
+      "band": 2,
+      "s": {
+       "s": "The National Aeronautics and Space Administration (NASA /ˈnæsə/) is an independent agency of the U.S. federal government responsible for the United States' civil space program, as well as research in aeronautics and space.",
+       "a": 216,
+       "b": 221
+      }
+     },
+     {
+      "t": "Washington, D.C.",
+      "link": "Washington, D.C.",
+      "band": 2,
+      "s": {
+       "s": "Headquartered in Washington, D.C., NASA operates ten field centers across the US and is organized into three mission directorates: Human Spaceflight, Research and Technology, and Science.",
+       "a": 17,
+       "b": 33
+      }
+     }
+    ]
+   ],
+   "provenAt": "2026-12-20",
+   "proof": {
+    "method": "path of 3 on cleaned links; target not among start cleaned links; raw incoming links of target intersected with start cleaned links, every hit re-checked on cleaned links",
+    "rawTwoHopCandidates": 1,
+    "incomingRaw": 3005
+   }
+  },
+  {
+   "id": "m-jellyfish-mona",
+   "tier": "medium",
+   "theme": "art",
+   "start": "Jellyfish",
+   "target": "Mona Lisa",
+   "best": 3,
+   "path": [
+    "Jellyfish",
+    "Oxygen",
+    "Leonardo da Vinci",
+    "Mona Lisa"
+   ],
+   "steps": [
+    {
+     "link": "Oxygen",
+     "s": {
+      "s": "Jellyfish form large masses or blooms in certain environmental conditions of ocean currents, nutrients, sunshine, temperature, season, prey availability, reduced predation and oxygen concentration.",
+      "a": 176,
+      "b": 182
+     }
+    },
+    {
+     "link": "Leonardo da Vinci",
+     "s": {
+      "s": "Leonardo da Vinci observed that a portion of air is consumed during combustion and respiration.",
+      "a": 0,
+      "b": 17
+     }
+    },
+    {
+     "link": "Mona Lisa",
+     "s": {
+      "s": "The Mona Lisa is regarded as the world's most famous painting.",
+      "a": 4,
+      "b": 13
+     }
+    }
+   ],
+   "startBlurb": "Jellyfish, also known as sea jellies or simply jellies, are the medusa-phase of certain gelatinous members of the subphylum Medusozoa, which is a major part of the phylum Cnidaria.",
+   "targetBlurb": "The Mona Lisa is a half-length portrait painting by the Italian artist Leonardo da Vinci.",
+   "targetRedirects": [
+    "Monalisa",
+    "Monna Lisa",
+    "La Gionconda",
+    "La joconde",
+    "Gioconda",
+    "Mona lisa",
+    "La Joconde",
+    "La Mona Lisa",
+    "The Mona Lisa",
+    "Lisa Giacondo",
+    "Lonely madonna",
+    "Mona Lisa theft",
+    "La gioconda",
+    "Monaliza",
+    "La Gioconda (painting)",
+    "The Joconde",
+    "The Gioconda",
+    "Joconde, the",
+    "Gioconda, the",
+    "La Gioconda",
+    "Mona Liza",
+    "Mona lisa theft"
+   ],
+   "decoys": [
+    [
+     {
+      "t": "Subphylum",
+      "link": "Subphylum",
+      "band": 3,
+      "s": {
+       "s": "Jellyfish, also known as sea jellies or simply jellies, are the medusa-phase of certain gelatinous members of the subphylum Medusozoa, which is a major part of the phylum Cnidaria.",
+       "a": 114,
+       "b": 123
+      }
+     },
+     {
+      "t": "Medusozoa",
+      "link": "Medusozoa",
+      "band": 3,
+      "s": {
+       "s": "Jellyfish, also known as sea jellies or simply jellies, are the medusa-phase of certain gelatinous members of the subphylum Medusozoa, which is a major part of the phylum Cnidaria.",
+       "a": 124,
+       "b": 133
+      }
+     }
+    ],
+    [
+     {
+      "t": "Chemical element",
+      "link": "Chemical element",
+      "band": 3,
+      "s": {
+       "s": "Oxygen is a chemical element; it has the symbol O and its atomic number is 8.",
+       "a": 12,
+       "b": 28
+      }
+     },
+     {
+      "t": "Chemical symbol",
+      "link": "Chemical symbol",
+      "band": 2,
+      "s": {
+       "s": "Oxygen is a chemical element; it has the symbol O and its atomic number is 8.",
+       "a": 41,
+       "b": 47
+      }
+     }
+    ],
+    [
+     {
+      "t": "Polymath",
+      "link": "Polymath",
+      "band": 2,
+      "s": {
+       "s": "Leonardo di ser Piero da Vinci (15 April 1452 – 2 May 1519), better known as Leonardo da Vinci, was an Italian polymath of the High Renaissance who was active as a painter, draughtsman, engineer, scientist, anatomist, sculptor, and architect.",
+       "a": 111,
+       "b": 119
+      }
+     },
+     {
+      "t": "Renaissance humanism",
+      "link": "Renaissance humanism",
+      "band": 2,
+      "s": {
+       "s": "Leonardo is widely regarded as a genius who epitomised the Renaissance humanist ideal, and his collective works contributed to the development of European art to an extent rivalled only by that of his younger contemporary Michelangelo.",
+       "a": 59,
+       "b": 79
+      }
+     }
+    ]
+   ],
+   "provenAt": "2026-12-20",
+   "proof": {
+    "method": "path of 3 on cleaned links; target not among start cleaned links; raw incoming links of target intersected with start cleaned links, every hit re-checked on cleaned links",
+    "rawTwoHopCandidates": 0,
+    "incomingRaw": 1175
+   }
+  },
+  {
+   "id": "m-ukulele-pokemon",
+   "tier": "medium",
+   "theme": "games",
+   "start": "Ukulele",
+   "target": "Pokémon",
+   "best": 3,
+   "path": [
+    "Ukulele",
+    "YouTube",
+    "Nintendo",
+    "Pokémon"
+   ],
+   "steps": [
+    {
+     "link": "YouTube",
+     "s": {
+      "s": "The creation of YouTube helped revive the popularity of the ukulele.",
+      "a": 16,
+      "b": 23
+     }
+    },
+    {
+     "link": "Nintendo",
+     "s": {
+      "s": "In May 2013, Nintendo began enforcing its copyright ownership and claiming the advertising revenue from video creators who posted screenshots of its games.",
+      "a": 13,
+      "b": 21
+     }
+    },
+    {
+     "link": "Pokémon",
+     "s": {
+      "s": "It has created or published numerous major franchises, including Mario, Donkey Kong, The Legend of Zelda, Pokémon, Super Smash Bros., Animal Crossing, Splatoon, Metroid, Kirby, Star Fox, Fire Emblem, Pikmin, and Xenoblade.",
+      "a": 106,
+      "b": 113
+     }
+    }
+   ],
+   "startBlurb": "The ukulele (/ˌjuːkəˈleɪli/ YOO-kə-LAY-lee, from the Hawaiian ʻukulele [ʔukulele]), informally called a uke (/ˈjuːk/), is a member of the lute (ancestor of the guitar) family of instruments.",
+   "targetBlurb": "Pokémon is a Japanese media franchise consisting of video games, animated series and films, a trading card game, and other related media.",
+   "targetRedirects": [
+    "Pokemon",
+    "Pokeman",
+    "Pocket Monsters",
+    "PokéMon",
+    "Pokiemon",
+    "Pokemom",
+    "Pocket monsters",
+    "Pocket Mon",
+    "Pocket Mon.",
+    "Pocket mon.",
+    "Pocket mon",
+    "Pokimon",
+    "Poketto Monsutaa",
+    "Pokèmon",
+    "ポケモン",
+    "PKMN",
+    "Pokémon franchise",
+    "ポケットモンスター",
+    "POKEMON",
+    "Pokemon.com",
+    "Fubata town",
+    "Pokémon Cultural influence",
+    "PokeMon",
+    "Poke'mon",
+    "Pokeymon",
+    "Foento City",
+    "Japan Pokemon",
+    "Pocketmonsters",
+    "Pokemans",
+    "Pokémon series",
+    "Pokemen",
+    "Pokemon (series)",
+    "Pokémon (series)",
+    "Pokemon!",
+    "Pokaymans",
+    "Pokaymon",
+    "Pokaymons",
+    "Pokayman",
+    "Pokermon",
+    "POKéMON",
+    "Pok`emon",
+    "Poekmon",
+    "Pokémon in popular culture",
+    "Pkmon",
+    "Pkmn",
+    "Pokemons",
+    "Pokamon",
+    "Poke-Mon",
+    "Poketto Monsuta",
+    "Pokemon series",
+    "POKeMON",
+    "Pokeymans",
+    "Pokemon franchise",
+    "Pokemon in popular culture",
+    "Pokemon Cultural influence",
+    "Pogeymanz",
+    "Pocket Monster",
+    "Pockemon",
+    "Pokemon Fans",
+    "Pokmon",
+    "PkMn",
+    "Pokéman",
+    "Poketto Monsutā",
+    "Pocket Monsters (series)",
+    "Poketto Monsuta-",
+    "POKÉMON",
+    "Criticism of Pokémon",
+    "Pokémons",
+    "Serebii (website)",
+    "Serebii (Website)",
+    "Pokymon",
+    "List of Pokémon main series video games",
+    "Joe Merrick",
+    "R/pokemon",
+    "Pokémon Series",
+    "Pokémania",
+    "Pokemania",
+    "History of Pokémon"
+   ],
+   "decoys": [
+    [
+     {
+      "t": "Lute",
+      "link": "Lute",
+      "band": 3,
+      "s": {
+       "s": "The ukulele (/ˌjuːkəˈleɪli/ YOO-kə-LAY-lee, from the Hawaiian ʻukulele [ʔukulele]), informally called a uke (/ˈjuːk/), is a member of the lute (ancestor of the guitar) family of instruments.",
+       "a": 138,
+       "b": 142
+      }
+     },
+     {
+      "t": "Portugal",
+      "link": "Portugal",
+      "band": 3,
+      "s": {
+       "s": "The ukulele is of Portuguese origin and was popularized in Hawaii.",
+       "a": 18,
+       "b": 28
+      }
+     }
+    ],
+    [
+     {
+      "t": "Online video platform",
+      "link": "Online video platform",
+      "band": 3,
+      "s": {
+       "s": "YouTube is an American online video-sharing platform owned by Google.",
+       "a": 23,
+       "b": 52
+      }
+     },
+     {
+      "t": "Google",
+      "link": "Google",
+      "band": 2,
+      "s": {
+       "s": "YouTube is an American online video-sharing platform owned by Google.",
+       "a": 62,
+       "b": 68
+      }
+     }
+    ],
+    [
+     {
+      "t": "Multinational corporation",
+      "link": "Multinational corporation",
+      "band": 3,
+      "s": {
+       "s": "Nintendo Co., Ltd. is a Japanese multinational video game developer headquartered in Kyoto.",
+       "a": 33,
+       "b": 46
+      }
+     },
+     {
+      "t": "Video game developer",
+      "link": "Video game developer",
+      "band": 2,
+      "s": {
+       "s": "Nintendo Co., Ltd. is a Japanese multinational video game developer headquartered in Kyoto.",
+       "a": 47,
+       "b": 67
+      }
+     }
+    ]
+   ],
+   "provenAt": "2026-12-20",
+   "proof": {
+    "method": "path of 3 on cleaned links; target not among start cleaned links; raw incoming links of target intersected with start cleaned links, every hit re-checked on cleaned links",
+    "rawTwoHopCandidates": 1,
+    "incomingRaw": 1615
+   }
+  },
+  {
+   "id": "m-hedgehog-sphinx",
+   "tier": "medium",
+   "theme": "history",
+   "start": "Hedgehog",
+   "target": "Great Sphinx of Giza",
+   "best": 3,
+   "path": [
+    "Hedgehog",
+    "Animal",
+    "Ancient Egypt",
+    "Great Sphinx of Giza"
+   ],
+   "steps": [
+    {
+     "link": "Animal",
+     "s": {
+      "s": "Animalia",
+      "a": 0,
+      "b": 8
+     }
+    },
+    {
+     "link": "Ancient Egypt",
+     "s": {
+      "s": "The scarab beetle was sacred in ancient Egypt, and the cow is sacred in Hinduism.",
+      "a": 32,
+      "b": 45
+     }
+    },
+    {
+     "link": "Great Sphinx of Giza",
+     "s": {
+      "s": "Some of ancient Egypt's crowning achievements, the Giza pyramids and Great Sphinx, were constructed during the Old Kingdom.",
+      "a": 69,
+      "b": 81
+     }
+    }
+   ],
+   "startBlurb": "A hedgehog is a spiny mammal of the subfamily Erinaceinae, in the eulipotyphlan family Erinaceidae.",
+   "targetBlurb": "The Great Sphinx of Giza (Arabic: أبو الهول, romanized: ʾabū al-Hawl) is a limestone statue of a resting sphinx, a mythical creature with the head of a human and the body of a lion.",
+   "targetRedirects": [
+    "Great Sphinx",
+    "Egyptian Sphinx",
+    "Sphinx of Giza",
+    "The Sphinx of Giza",
+    "The Great Sphinx",
+    "Great Sphynx",
+    "Sphinx age",
+    "Giza sphinx",
+    "The Sphinx",
+    "Muhammad Sa'im al-Dahr",
+    "Great Sphinx of Gizeh",
+    "Giza Sphinx",
+    "Sphinx temple",
+    "Abu al-hawl",
+    "Abu al-Hawl",
+    "Great sphinx of Giza"
+   ],
+   "decoys": [
+    [
+     {
+      "t": "Mammal",
+      "link": "Mammal",
+      "band": 2,
+      "s": {
+       "s": "A hedgehog is a spiny mammal of the subfamily Erinaceinae, in the eulipotyphlan family Erinaceidae.",
+       "a": 22,
+       "b": 28
+      }
+     },
+     {
+      "t": "Eulipotyphla",
+      "link": "Eulipotyphla",
+      "band": 3,
+      "s": {
+       "s": "A hedgehog is a spiny mammal of the subfamily Erinaceinae, in the eulipotyphlan family Erinaceidae.",
+       "a": 66,
+       "b": 79
+      }
+     }
+    ],
+    [
+     {
+      "t": "Organism",
+      "link": "Organism",
+      "band": 3,
+      "s": {
+       "s": "Animals are multicellular, eukaryotic organisms belonging to the biological kingdom Animalia (/ˌænɪˈmeɪliə/).",
+       "a": 38,
+       "b": 47
+      }
+     },
+     {
+      "t": "Biology",
+      "link": "Biology",
+      "band": 2,
+      "s": {
+       "s": "Animals are multicellular, eukaryotic organisms belonging to the biological kingdom Animalia (/ˌænɪˈmeɪliə/).",
+       "a": 65,
+       "b": 75
+      }
+     }
+    ],
+    [
+     {
+      "t": "Northeast Africa",
+      "link": "Northeast Africa",
+      "band": 2,
+      "s": {
+       "s": "Ancient Egypt was a cradle of civilization concentrated along the lower reaches of the Nile River in the eastern part of North Africa.",
+       "a": 101,
+       "b": 117
+      }
+     },
+     {
+      "t": "North Africa",
+      "link": "North Africa",
+      "band": 2,
+      "s": {
+       "s": "Ancient Egypt was a cradle of civilization concentrated along the lower reaches of the Nile River in the eastern part of North Africa.",
+       "a": 121,
+       "b": 133
+      }
+     }
+    ]
+   ],
+   "provenAt": "2026-12-20",
+   "proof": {
+    "method": "path of 3 on cleaned links; target not among start cleaned links; raw incoming links of target intersected with start cleaned links, every hit re-checked on cleaned links",
+    "rawTwoHopCandidates": 0,
+    "incomingRaw": 599
+   }
+  },
+  {
+   "id": "m-sheep-minecraft",
+   "tier": "medium",
+   "theme": "games",
+   "start": "Sheep",
+   "target": "Minecraft",
+   "best": 3,
+   "path": [
+    "Sheep",
+    "New Zealand",
+    "A Minecraft Movie",
+    "Minecraft"
+   ],
+   "steps": [
+    {
+     "link": "New Zealand",
+     "s": {
+      "s": "Some nations avoid this; predators are largely not a concern in New Zealand.",
+      "a": 64,
+      "b": 75
+     }
+    },
+    {
+     "link": "A Minecraft Movie",
+     "s": {
+      "s": "…encouraged some producers to shoot very big-budget and well known productions in New Zealand, including The Lord of the Rings and The Hobbit film trilogies, Avatar, The Chronicles of Narnia, King Kong, Wolverine, The Last Samurai, The Power of the Dog, Alien Covenant, Mulan, and A Minecraft Movie.",
+      "a": 281,
+      "b": 298
+     }
+    },
+    {
+     "link": "Minecraft",
+     "s": {
+      "s": "A Minecraft Movie is a 2025 adventure comedy film based on the 2011 video game Minecraft developed and published by Mojang Studios.",
+      "a": 79,
+      "b": 88
+     }
+    }
+   ],
+   "startBlurb": "Sheep (pl.: sheep) or domestic sheep (Ovis aries) are a domesticated ruminant mammal typically kept as livestock.",
+   "targetBlurb": "Minecraft is a sandbox video game developed and published by the Swedish company Mojang Studios.",
+   "targetRedirects": [
+    "Java edition",
+    "Mine craft",
+    "Minecraft.net",
+    "MINECRAFT",
+    "Minceraft",
+    "List of Minecraft clones",
+    "List of Minecraft Clones",
+    "Minecraft Pocket Edition",
+    "Minecraft Pi Edition",
+    "Zombie pigman",
+    "Minecraft skins",
+    "Minecraft – Pocket Edition",
+    "Minecraft seeds",
+    "MineCraft",
+    "Minecraft pe",
+    "Minecraft ps4",
+    "Minecraft xbox one",
+    "Minecraft playstation 3",
+    "Minecraft playstation 4",
+    "Minecraft ps3",
+    "Minecraft 360",
+    "Minecraft xbox 360",
+    "Minecraft xbox",
+    "Minecraft xbox live arcade",
+    "Minecraft xbox live",
+    "Minecraft iphone",
+    "Minecraft ipad",
+    "Minecraft ipod",
+    "Minecraft playstation vita",
+    "Minecraft ps vita",
+    "Minecraft handheld",
+    "Minecraft pc",
+    "Minecraft (video game)",
+    "Minecraft: Xbox 360",
+    "Minecraft: Pocket Edition",
+    "Redstone (gaming)",
+    "Mine Craft",
+    "Mincraft",
+    "Minecraft - Pocket Edition",
+    "Minecraft: Windows 10 Edition",
+    "Minecraft PE",
+    "Minecraft redstone",
+    "Minecraft: Playstation 3 Edition",
+    "Minecraft: Playstation 4 Edition",
+    "Minecraft: Playstation Vita Edition",
+    "MCPE",
+    "Minecraft Educational Edition",
+    "Minecraft Switch Version",
+    "Minekraft",
+    "Minecraft: Education Edition",
+    "MC:PE",
+    "MinecraftEDU",
+    "MinecraftEdu",
+    "Minecraft Education Edition",
+    "Minecraft: Java Edition",
+    "Minecraft Java",
+    "Minecraft Java Edition",
+    "Minecraft: Bedrock Edition",
+    "Minecraft Nether",
+    "Applications of Minecraft",
+    "Minecrafter",
+    "Minecraft: New Nintendo 3DS Edition",
+    "Miencraft",
+    "Minecraft Classic",
+    "Java Edition",
+    "Redstone (Minecraft)",
+    "Minecraft China",
+    "Zombie (Minecraft)",
+    "Minecraft clone",
+    "Minecraft (game)",
+    "Endermen",
+    "Minecraf",
+    "Minecraft in education",
+    "1.19.84",
+    "Saveminecraft",
+    "＃saveminecraft",
+    "UCraft",
+    "StoneShire",
+    "Discovery (video game)",
+    "MINE CRAFT",
+    "我的世界",
+    "Wǒ de shìjiè",
+    "Controversies surrounding Minecraft",
+    "Minecraft chat reporting",
+    "Minecraft chat reporting controversy",
+    "Minecraft controversies",
+    "Minecraft chat reporting feature",
+    "Mineraft",
+    "Minecraft chat report",
+    "Minecraft chat report feature",
+    "Minecraft player chat report feature",
+    "Minecraft player chat reporting feature",
+    "Minecraft player chat report",
+    "Minecraft player chat reporting",
+    "Zombified Piglin",
+    "Piglin",
+    "Zombie Pigman",
+    "Minecraft Bedrock Edition",
+    "Minecraft Bedrock",
+    "Bedrock Edition",
+    "Development of Minecraft",
+    "Skeleton (Minecraft)",
+    "Minecraft Education",
+    "Minecraft: Education",
+    "Minecraft.com",
+    "Minecraft for Windows",
+    "Minecraft Windows 10 Edition",
+    "Minecraft: Windows Edition",
+    "Minecraft Windows Edition",
+    "Minecraft for Microsoft Windows",
+    "Minecraft Windows",
+    "Minecraft: Windows",
+    "Minecraft Windows 10",
+    "Minecraft: Windows 10",
+    "Minecraft for Windows 10",
+    "Minecraft: Java",
+    "Vivecraft",
+    "The End (Minecraft)",
+    "Zombie piglin",
+    "Zombified piglin",
+    "Minecraftian",
+    "History of Minecraft",
+    "Reception of Minecraft",
+    "Cultural impact of Minecraft",
+    "Minecraft: Gear VR Edition",
+    "Minecraft clones",
+    "Microsoft Minecraft",
+    "Minecraft RTX",
+    "Minecraft with RTX",
+    "Minecraft Bedrock RTX",
+    "Bedrock RTX",
+    "Bedrock with RTX",
+    "Minecraft Bedrock with RTX",
+    "Minecraft Bedrock Edition with RTX",
+    "Minecraft Bedrock Edition RTX",
+    "Wither (Minecraft)",
+    "Minecraft Marketplace",
+    "Resource pack",
+    "Minecrsft",
+    "The Nether (Minecraft)",
+    "MCBE",
+    "Wither skeleton",
+    "Ender Dragon (Minecraft)",
+    "Ender Dragon",
+    "Ghast (Minecraft)",
+    "Allumeria",
+    "Minecraft: Pi Edition",
+    "Enderman",
+    "Overworld (Minecraft)",
+    "Minecraft cultural impact",
+    "Minecraft's cultural impact",
+    "Minecraft and LGBTQIA+",
+    "Minecraft and LGBTQIA",
+    "Minecraft and LGBTQ",
+    "Minecraft and LGBT",
+    "Minecraft JE",
+    "Minecraft BE",
+    "The Sift",
+    "Minecraft editions"
+   ],
+   "decoys": [
+    [
+     {
+      "t": "Ruminant",
+      "link": "Ruminant",
+      "band": 3,
+      "s": {
+       "s": "Sheep (pl.: sheep) or domestic sheep (Ovis aries) are a domesticated ruminant mammal typically kept as livestock.",
+       "a": 69,
+       "b": 77
+      }
+     },
+     {
+      "t": "Livestock",
+      "link": "Livestock",
+      "band": 3,
+      "s": {
+       "s": "Sheep (pl.: sheep) or domestic sheep (Ovis aries) are a domesticated ruminant mammal typically kept as livestock.",
+       "a": 103,
+       "b": 112
+      }
+     }
+    ],
+    [
+     {
+      "t": "Māori language",
+      "link": "Māori language",
+      "band": 3,
+      "s": {
+       "s": "New Zealand (NZ; Māori: Aotearoa, pronounced [aɔˈtɛaɾɔa] ) is an island country in the southwestern Pacific Ocean.",
+       "a": 17,
+       "b": 22
+      }
+     },
+     {
+      "t": "Aotearoa",
+      "link": "Aotearoa",
+      "band": 3,
+      "s": {
+       "s": "New Zealand (NZ; Māori: Aotearoa, pronounced [aɔˈtɛaɾɔa] ) is an island country in the southwestern Pacific Ocean.",
+       "a": 24,
+       "b": 32
+      }
+     }
+    ],
+    [
+     {
+      "t": "Adventure film",
+      "link": "Adventure film",
+      "band": 3,
+      "s": {
+       "s": "A Minecraft Movie is a 2025 adventure comedy film based on the 2011 video game Minecraft developed and published by Mojang Studios.",
+       "a": 28,
+       "b": 37
+      }
+     },
+     {
+      "t": "Comedy film",
+      "link": "Comedy film",
+      "band": 3,
+      "s": {
+       "s": "A Minecraft Movie is a 2025 adventure comedy film based on the 2011 video game Minecraft developed and published by Mojang Studios.",
+       "a": 38,
+       "b": 49
+      }
+     }
+    ]
+   ],
+   "provenAt": "2026-12-20",
+   "proof": {
+    "method": "path of 3 on cleaned links; target not among start cleaned links; raw incoming links of target intersected with start cleaned links, every hit re-checked on cleaned links",
+    "rawTwoHopCandidates": 0,
+    "incomingRaw": 1411
+   }
+  },
+  {
+   "id": "m-pretzel-hollywood",
+   "tier": "medium",
+   "theme": "film",
+   "start": "Pretzel",
+   "target": "Hollywood Sign",
+   "best": 3,
+   "path": [
+    "Pretzel",
+    "Chicago",
+    "Los Angeles",
+    "Hollywood Sign"
+   ],
+   "steps": [
+    {
+     "link": "Chicago",
+     "s": {
+      "s": "Cities such as Philadelphia, Chicago, and New York became renowned for their soft pretzels.",
+      "a": 29,
+      "b": 36
+     }
+    },
+    {
+     "link": "Los Angeles",
+     "s": {
+      "s": "By the time of the official census count in 1990, it was overtaken by Los Angeles as the United States' second largest city.",
+      "a": 70,
+      "b": 81
+     }
+    },
+    {
+     "link": "Hollywood Sign",
+     "s": {
+      "s": "Important landmarks in Los Angeles include the Hollywood Sign, Walt Disney Concert Hall, Capitol Records Building, the Cathedral of Our Lady of the Angels, Angels Flight, Grauman's Chinese Theatre, Dolby Theatre, Griffith Observatory, Getty Center, Getty Villa, Stahl House, the Los Angeles Memorial…",
+      "a": 47,
+      "b": 61
+     }
+    }
+   ],
+   "startBlurb": "A pretzel (/ˈprɛtsəl/ PRET-səl.",
+   "targetBlurb": "The Hollywood Sign is an American landmark and cultural icon overlooking Hollywood, Los Angeles.",
+   "targetRedirects": [
+    "Hollywood sign",
+    "Albert Kothe",
+    "The Hollywood Sign",
+    "Sallywood",
+    "SALLYWOOD",
+    "Hollywoodland sign",
+    "HuLLYWO D",
+    "Hollywoodland Sign",
+    "Hollyweed",
+    "Hullywod",
+    "Hollywood Sign Trust"
+   ],
+   "decoys": [
+    [
+     {
+      "t": "German language",
+      "link": "German language",
+      "band": 3,
+      "s": {
+       "s": "From German: Breze or Brezel, pronounced [ˈbʁeːtsl̩] or [ˈbʁɛtsl̩]; Bavarian: Brezn) is a type of baked pastry made from dough that is commonly shaped into a knot.",
+       "a": 5,
+       "b": 11
+      }
+     },
+     {
+      "t": "Bavarian language",
+      "link": "Bavarian language",
+      "band": 3,
+      "s": {
+       "s": "From German: Breze or Brezel, pronounced [ˈbʁeːtsl̩] or [ˈbʁɛtsl̩]; Bavarian: Brezn) is a type of baked pastry made from dough that is commonly shaped into a knot.",
+       "a": 68,
+       "b": 76
+      }
+     }
+    ],
+    [
+     {
+      "t": "Illinois",
+      "link": "Illinois",
+      "band": 2,
+      "s": {
+       "s": "Chicago is the most populous city in the U.S. state of Illinois and in the Midwestern United States.",
+       "a": 55,
+       "b": 63
+      }
+     },
+     {
+      "t": "Midwestern United States",
+      "link": "Midwestern United States",
+      "band": 2,
+      "s": {
+       "s": "Chicago is the most populous city in the U.S. state of Illinois and in the Midwestern United States.",
+       "a": 75,
+       "b": 99
+      }
+     }
+    ],
+    [
+     {
+      "t": "List of municipalities in California",
+      "link": "List of municipalities in California",
+      "band": 2,
+      "s": {
+       "s": "Los Angeles (often shortened as LA or L.A.) is the most populous city in the U.S. state of California, and the commercial, financial, and cultural center of Southern California.",
+       "a": 51,
+       "b": 69
+      }
+     },
+     {
+      "t": "Financial District, Los Angeles",
+      "link": "Financial District, Los Angeles",
+      "band": 2,
+      "s": {
+       "s": "Los Angeles (often shortened as LA or L.A.) is the most populous city in the U.S. state of California, and the commercial, financial, and cultural center of Southern California.",
+       "a": 123,
+       "b": 132
+      }
+     }
+    ]
+   ],
+   "provenAt": "2026-12-20",
+   "proof": {
+    "method": "path of 3 on cleaned links; target not among start cleaned links; raw incoming links of target intersected with start cleaned links, every hit re-checked on cleaned links",
+    "rawTwoHopCandidates": 1,
+    "incomingRaw": 444
+   }
+  },
+  {
+   "id": "m-zebra-tetris",
+   "tier": "medium",
+   "theme": "games",
+   "start": "Zebra",
+   "target": "Tetris",
+   "best": 3,
+   "path": [
+    "Zebra",
+    "The Lion King",
+    "Game Boy",
+    "Tetris"
+   ],
+   "steps": [
+    {
+     "link": "The Lion King",
+     "s": {
+      "s": "Zebras have been featured as characters in animated films like Khumba, The Lion King and the Madagascar films and television series such as Zou.",
+      "a": 71,
+      "b": 84
+     }
+    },
+    {
+     "link": "Game Boy",
+     "s": {
+      "s": "Dark Technologies created the Game Boy version, while Syrox Developments handled the Master System and Game Gear version.",
+      "a": 30,
+      "b": 38
+     }
+    },
+    {
+     "link": "Tetris",
+     "s": {
+      "s": "Meanwhile, R&D1 developed Super Mario Land as the console's flagship title, but another game captured the attention of Okada and Yokoi—Tetris.",
+      "a": 135,
+      "b": 141
+     }
+    }
+   ],
+   "startBlurb": "Zebras (US: /ˈziːbrəz/, UK: /ˈzɛbrəz, ˈziː-/) (subgenus Hippotigris) are African equines with distinctive black-and-white striped coats.",
+   "targetBlurb": "Tetris (Russian: Тетрис) is a puzzle video game created by Alexey Pajitnov, a Soviet software engineer, in the mid-1980s.",
+   "targetRedirects": [
+    "Tetris (video game)",
+    "TETЯIS",
+    "Tetяis",
+    "Tetris music",
+    "L-Block",
+    "L Block",
+    "L-BIock",
+    "Тетрис",
+    "Те́трис",
+    "Tétris",
+    "Tetrimino",
+    "Tetris (series)",
+    "Tetris (franchise)",
+    "TETRIS",
+    "History of Tetris"
+   ],
+   "decoys": [
+    [
+     {
+      "t": "Equus capensis",
+      "link": "Equus capensis",
+      "band": 3,
+      "s": {
+       "s": "†E. capensis E. grevyi †E. mauritanicus †E. oldowayensis E. quagga E. zebra",
+       "a": 1,
+       "b": 12
+      }
+     },
+     {
+      "t": "Grévy's zebra",
+      "link": "Grévy's zebra",
+      "band": 3,
+      "s": {
+       "s": "†E. capensis E. grevyi †E. mauritanicus †E. oldowayensis E. quagga E. zebra",
+       "a": 13,
+       "b": 22
+      }
+     }
+    ],
+    [
+     {
+      "t": "Roger Allers",
+      "link": "Roger Allers",
+      "band": 3,
+      "s": {
+       "s": "The Lion King is a 1994 American animated musical drama film directed by Roger Allers and Rob Minkoff and written by Irene Mecchi, Jonathan Roberts, and Linda Woolverton.",
+       "a": 73,
+       "b": 85
+      }
+     },
+     {
+      "t": "Rob Minkoff",
+      "link": "Rob Minkoff",
+      "band": 3,
+      "s": {
+       "s": "The Lion King is a 1994 American animated musical drama film directed by Roger Allers and Rob Minkoff and written by Irene Mecchi, Jonathan Roberts, and Linda Woolverton.",
+       "a": 90,
+       "b": 101
+      }
+     }
+    ],
+    [
+     {
+      "t": "ROM cartridge",
+      "link": "ROM cartridge",
+      "band": 2,
+      "s": {
+       "s": "Nintendo's first handheld to use ROM cartridges, it succeeded the Game & Watch line of handheld electronic games and competed with Sega's Game Gear, Atari's Lynx, and NEC's TurboExpress in the fourth generation of video game consoles.",
+       "a": 33,
+       "b": 47
+      }
+     },
+     {
+      "t": "Game & Watch",
+      "link": "Game & Watch",
+      "band": 2,
+      "s": {
+       "s": "Nintendo's first handheld to use ROM cartridges, it succeeded the Game & Watch line of handheld electronic games and competed with Sega's Game Gear, Atari's Lynx, and NEC's TurboExpress in the fourth generation of video game consoles.",
+       "a": 66,
+       "b": 78
+      }
+     }
+    ]
+   ],
+   "provenAt": "2026-12-20",
+   "proof": {
+    "method": "path of 3 on cleaned links; target not among start cleaned links; raw incoming links of target intersected with start cleaned links, every hit re-checked on cleaned links",
+    "rawTwoHopCandidates": 0,
+    "incomingRaw": 734
+   }
+  },
+  {
+   "id": "m-coconut-sherlock",
+   "tier": "medium",
+   "theme": "literature",
+   "start": "Coconut",
+   "target": "Sherlock Holmes",
+   "best": 3,
+   "path": [
+    "Coconut",
+    "One Thousand and One Nights",
+    "Detective fiction",
+    "Sherlock Holmes"
+   ],
+   "steps": [
+    {
+     "link": "One Thousand and One Nights",
+     "s": {
+      "s": "Another early mention is the \"One Thousand and One Nights\" story of Sinbad the Sailor, who bought and sold a coconut during his fifth voyage.",
+      "a": 30,
+      "b": 57
+     }
+    },
+    {
+     "link": "Detective fiction",
+     "s": {
+      "s": "An example of the murder mystery and suspense thriller genres in the collection, with multiple plot twists and detective fiction elements was \"The Three Apples\", also known as Hikayat al-sabiyya 'l-maqtula ('The Tale of the Murdered Young Woman').",
+      "a": 111,
+      "b": 128
+     }
+    },
+    {
+     "link": "Sherlock Holmes",
+     "s": {
+      "s": "Some of the most famous heroes of detective fiction include C. Auguste Dupin, Sherlock Holmes, Kogoro Akechi, Miss Marple and Hercule Poirot.",
+      "a": 78,
+      "b": 93
+     }
+    }
+   ],
+   "startBlurb": "The coconut (Cocos nucifera) is a member of the palm family (Arecaceae) and the only living species of the genus Cocos.",
+   "targetBlurb": "Sherlock Holmes (/ˈʃɜːrlɒk ˈhoʊmz/) is a fictional detective created by British author Arthur Conan Doyle.",
+   "targetRedirects": [
+    "SherlockHolmes",
+    "Sherlock Holmes (character)",
+    "Popular culture references to Sherlock Holmes",
+    "Pop Culture References to Sherlock Holmes",
+    "Elementary, my dear Watson",
+    "Three pipe problem",
+    "Shirlock Holmes",
+    "Sherlock Homes",
+    "Shrlock holmes",
+    "Pop culture references to sherlock holmes",
+    "Sherlock holmes",
+    "Elementary, My Dear Watson",
+    "Inspector Holmes",
+    "Pop culture references to Sherlock Holmes",
+    "Sherlock-Holmes-Fallacy",
+    "Science of Deduction",
+    "Elementary, My Dear",
+    "Sherlock Holmes and Doctor Watson (duo)",
+    "Scherlock Holmes",
+    "Holmes, Sherlock",
+    "Sherlock Holmes (franchise)"
+   ],
+   "decoys": [
+    [
+     {
+      "t": "Family (taxonomy)",
+      "link": "Family (taxonomy)",
+      "band": 3,
+      "s": {
+       "s": "The coconut (Cocos nucifera) is a member of the palm family (Arecaceae) and the only living species of the genus Cocos.",
+       "a": 53,
+       "b": 59
+      }
+     },
+     {
+      "t": "Arecaceae",
+      "link": "Arecaceae",
+      "band": 3,
+      "s": {
+       "s": "The coconut (Cocos nucifera) is a member of the palm family (Arecaceae) and the only living species of the genus Cocos.",
+       "a": 61,
+       "b": 70
+      }
+     }
+    ],
+    [
+     {
+      "t": "History of the Middle East",
+      "link": "History of the Middle East",
+      "band": 2,
+      "s": {
+       "s": "One Thousand and One Nights (Arabic: أَلْفُ لَيْلَةٍ وَلَيْلَةٌ, Alf Laylah wa-Laylah), is a collection of Middle Eastern folktales compiled in the Arabic language during the Islamic Golden Age.",
+       "a": 107,
+       "b": 121
+      }
+     },
+     {
+      "t": "List of fairy tales",
+      "link": "List of fairy tales",
+      "band": 2,
+      "s": {
+       "s": "One Thousand and One Nights (Arabic: أَلْفُ لَيْلَةٍ وَلَيْلَةٌ, Alf Laylah wa-Laylah), is a collection of Middle Eastern folktales compiled in the Arabic language during the Islamic Golden Age.",
+       "a": 122,
+       "b": 131
+      }
+     }
+    ],
+    [
+     {
+      "t": "Criminal investigation",
+      "link": "Criminal investigation",
+      "band": 2,
+      "s": {
+       "s": "Detective fiction is a subtype of crime fiction and mystery fiction in which an investigator or a detective—whether professional, amateur or retired—investigates a crime, often murder.",
+       "a": 80,
+       "b": 92
+      }
+     },
+     {
+      "t": "Detective",
+      "link": "Detective",
+      "band": 2,
+      "s": {
+       "s": "Detective fiction is a subtype of crime fiction and mystery fiction in which an investigator or a detective—whether professional, amateur or retired—investigates a crime, often murder.",
+       "a": 98,
+       "b": 107
+      }
+     }
+    ]
+   ],
+   "provenAt": "2026-12-20",
+   "proof": {
+    "method": "path of 3 on cleaned links; target not among start cleaned links; raw incoming links of target intersected with start cleaned links, every hit re-checked on cleaned links",
+    "rawTwoHopCandidates": 1,
+    "incomingRaw": 2947
+   }
+  },
+  {
+   "id": "m-waffle-whale",
+   "tier": "medium",
+   "theme": "animals",
+   "start": "Waffle",
+   "target": "Blue whale",
+   "best": 3,
+   "path": [
+    "Waffle",
+    "Milk",
+    "Mammal",
+    "Blue whale"
+   ],
+   "steps": [
+    {
+     "link": "Milk",
+     "s": {
+      "s": "The stiff batter for the waffles is made from flour, butter, brown sugar, yeast, milk, and eggs.",
+      "a": 81,
+      "b": 85
+     }
+    },
+    {
+     "link": "Mammal",
+     "s": {
+      "s": "It is the primary source of nutrition for young mammals before they are able to digest solid food.",
+      "a": 48,
+      "b": 55
+     }
+    },
+    {
+     "link": "Blue whale",
+     "s": {
+      "s": "Mammals range in size from the 30–40 millimetres (1.2–1.6 in) bumblebee bat (2 grammes) to the 30 metres (98 ft) blue whale (200 tonnes) possibly the largest animal to have ever lived.",
+      "a": 113,
+      "b": 123
+     }
+    }
+   ],
+   "startBlurb": "A waffle is a dish usually made from leavened batter or dough that is cooked between two plates that are patterned to give a characteristic size, shape, and surface impression.",
+   "targetBlurb": "The blue whale (Balaenoptera musculus) is a species of baleen whale and the largest marine mammal in the rorqual family Balaenopteridae.",
+   "targetRedirects": [
+    "Balaenoptera musculus",
+    "Blue Whales",
+    "Baleanoptera musculus",
+    "Sulphur-bottom whale",
+    "Blue whales",
+    "Blue wale",
+    "Sibbald's rorqual",
+    "The great blue whale",
+    "Blue Whale conservation",
+    "Blue whale conservation",
+    "The Blue Whale",
+    "Balaenoptera musculus intermedia",
+    "Blue Whale",
+    "Balaenoptera musculus musculus",
+    "Sibbaldus musculus",
+    "Blue rorqual",
+    "Vocalizations of blue whales",
+    "Blue rorqual whale",
+    "Balaenoptera musculus indica",
+    "Arviq niaqurlungniqsaq",
+    "Balaenoptera sibbaldii",
+    "Sibbaldius sulfureus",
+    "Flowerius gigas",
+    "Sibbaldius borealis",
+    "Physalus latirostris",
+    "Pterobalaena gigas",
+    "Balaenoptera gibbar",
+    "Balaena musculus",
+    "Sulfur-bottom whale"
+   ],
+   "decoys": [
+    [
+     {
+      "t": "Leavening agent",
+      "link": "Leavening agent",
+      "band": 3,
+      "s": {
+       "s": "A waffle is a dish usually made from leavened batter or dough that is cooked between two plates that are patterned to give a characteristic size, shape, and surface impression.",
+       "a": 37,
+       "b": 45
+      }
+     },
+     {
+      "t": "Batter (cooking)",
+      "link": "Batter (cooking)",
+      "band": 3,
+      "s": {
+       "s": "A waffle is a dish usually made from leavened batter or dough that is cooked between two plates that are patterned to give a characteristic size, shape, and surface impression.",
+       "a": 46,
+       "b": 52
+      }
+     }
+    ],
+    [
+     {
+      "t": "Food",
+      "link": "Food",
+      "band": 2,
+      "s": {
+       "s": "Milk is usually a white liquid food (but can be shades of yellow, cream, pink, or brown) produced by the mammary glands of lactating mammals.",
+       "a": 31,
+       "b": 35
+      }
+     },
+     {
+      "t": "Mammary gland",
+      "link": "Mammary gland",
+      "band": 2,
+      "s": {
+       "s": "Milk is usually a white liquid food (but can be shades of yellow, cream, pink, or brown) produced by the mammary glands of lactating mammals.",
+       "a": 105,
+       "b": 119
+      }
+     }
+    ],
+    [
+     {
+      "t": "Mammary gland",
+      "link": "Mammary gland",
+      "band": 2,
+      "s": {
+       "s": "Mammals are characterized by the presence of milk-producing mammary glands for feeding their young, a broad neocortex region of the brain, fur or hair, and three middle ear bones.",
+       "a": 60,
+       "b": 74
+      }
+     },
+     {
+      "t": "Neocortex",
+      "link": "Neocortex",
+      "band": 2,
+      "s": {
+       "s": "Mammals are characterized by the presence of milk-producing mammary glands for feeding their young, a broad neocortex region of the brain, fur or hair, and three middle ear bones.",
+       "a": 108,
+       "b": 117
+      }
+     }
+    ]
+   ],
+   "provenAt": "2026-12-20",
+   "proof": {
+    "method": "path of 3 on cleaned links; target not among start cleaned links; raw incoming links of target intersected with start cleaned links, every hit re-checked on cleaned links",
+    "rawTwoHopCandidates": 0,
+    "incomingRaw": 812
+   }
+  },
+  {
+   "id": "m-toaster-blackhole",
+   "tier": "medium",
+   "theme": "science",
+   "start": "Toaster",
+   "target": "Black hole",
+   "best": 3,
+   "path": [
+    "Toaster",
+    "Fire",
+    "Gravity",
+    "Black hole"
+   ],
+   "steps": [
+    {
+     "link": "Fire",
+     "s": {
+      "s": "Before the development of the electric toaster, sliced bread was toasted by placing it in a metal frame or on a long-handled toasting fork and holding it near a fire or over a kitchen grill.",
+      "a": 161,
+      "b": 165
+     }
+    },
+    {
+     "link": "Gravity",
+     "s": {
+      "s": "If the oxidizer is oxygen from the surrounding air, the presence of a force of gravity, or of some similar force caused by acceleration, is necessary to produce convection, which removes combustion products and brings a supply of oxygen to the fire.",
+      "a": 79,
+      "b": 86
+     }
+    },
+    {
+     "link": "Black hole",
+     "s": {
+      "s": "The most extreme example of this curvature is a black hole, from which nothing—not even light—can escape once past the black hole's event horizon.",
+      "a": 48,
+      "b": 58
+     }
+    }
+   ],
+   "startBlurb": "A toaster is a small electric appliance that uses radiant heat to cook sliced bread into toast.",
+   "targetBlurb": "A black hole is an astronomical body so compact that its gravity prevents anything, including light, from escaping.",
+   "targetRedirects": [
+    "Black Hole",
+    "Black holes",
+    "Blackhole",
+    "Black Holes",
+    "The formation of a black hole",
+    "Blackholes",
+    "Parts of a black hole",
+    "BLACK HOLES",
+    "History of black holes",
+    "Creation of a black hole",
+    "Creation of a Black Hole",
+    "Gravitationally completely collapsed star",
+    "Black whole",
+    "Black hol",
+    "Central black hole",
+    "Black-hole",
+    "Black hole spin parameter",
+    "BlackHole",
+    "Black hols",
+    "Black wholes",
+    "Blck hole",
+    "Blck holes",
+    "Black hoel",
+    "Black hole shadow",
+    "Blcak hole"
+   ],
+   "decoys": [
+    [
+     {
+      "t": "Small appliance",
+      "link": "Small appliance",
+      "band": 3,
+      "s": {
+       "s": "A toaster is a small electric appliance that uses radiant heat to cook sliced bread into toast.",
+       "a": 15,
+       "b": 39
+      }
+     },
+     {
+      "t": "Sliced bread",
+      "link": "Sliced bread",
+      "band": 2,
+      "s": {
+       "s": "A toaster is a small electric appliance that uses radiant heat to cook sliced bread into toast.",
+       "a": 71,
+       "b": 83
+      }
+     }
+    ],
+    [
+     {
+      "t": "Fuel",
+      "link": "Fuel",
+      "band": 2,
+      "s": {
+       "s": "Fire is the rapid oxidation of a fuel in the exothermic chemical process of combustion, releasing heat, light, and various reaction products.",
+       "a": 33,
+       "b": 37
+      }
+     },
+     {
+      "t": "Combustion",
+      "link": "Combustion",
+      "band": 2,
+      "s": {
+       "s": "Fire is the rapid oxidation of a fuel in the exothermic chemical process of combustion, releasing heat, light, and various reaction products.",
+       "a": 76,
+       "b": 86
+      }
+     }
+    ],
+    [
+     {
+      "t": "Force",
+      "link": "Force",
+      "band": 2,
+      "s": {
+       "s": "In physics, gravity (from Latin gravitas 'weight'), also known as gravitation or a gravitational interaction, is a fundamental interaction, which may be described as the force that draws material objects towards each other.",
+       "a": 170,
+       "b": 175
+      }
+     },
+     {
+      "t": "Physical object",
+      "link": "Physical object",
+      "band": 2,
+      "s": {
+       "s": "In physics, gravity (from Latin gravitas 'weight'), also known as gravitation or a gravitational interaction, is a fundamental interaction, which may be described as the force that draws material objects towards each other.",
+       "a": 187,
+       "b": 203
+      }
+     }
+    ]
+   ],
+   "provenAt": "2026-12-20",
+   "proof": {
+    "method": "path of 3 on cleaned links; target not among start cleaned links; raw incoming links of target intersected with start cleaned links, every hit re-checked on cleaned links",
+    "rawTwoHopCandidates": 0,
+    "incomingRaw": 2362
+   }
+  },
+  {
+   "id": "m-tuba-bigbang",
+   "tier": "medium",
+   "theme": "science",
+   "start": "Tuba",
+   "target": "Big Bang",
+   "best": 3,
+   "path": [
+    "Tuba",
+    "Scientific pitch notation",
+    "NASA",
+    "Big Bang"
+   ],
+   "steps": [
+    {
+     "link": "Scientific pitch notation",
+     "s": {
+      "s": "While the range from F1 to C4 (middle C) is easily accessible on any size of tuba, contemporary solo repertoire can include the pedal range to at least B♭0 and up to at least C5.",
+      "a": 21,
+      "b": 23
+     }
+    },
+    {
+     "link": "NASA",
+     "s": {
+      "s": "…of truly inaudible frequencies, when the Chandra X-ray Observatory observed the waves of pressure fronts propagating away from a black hole, their one oscillation every 10 million years was described by NASA as corresponding to the B♭ fifty-seven octaves below middle C (B♭−53) or 3.235 fHz).",
+      "a": 204,
+      "b": 208
+     }
+    },
+    {
+     "link": "Big Bang",
+     "s": {
+      "s": "Other telescopes, such as the Cosmic Background Explorer and the Wilkinson Microwave Anisotropy Probe, gathered robust evidence supporting the Big Bang theory.",
+      "a": 143,
+      "b": 151
+     }
+    }
+   ],
+   "startBlurb": "The tuba (Latin, \"trumpet\"; UK: /ˈtjuːbə/; US: /ˈtuːbə/) is a large brass instrument in the bass-to-contrabass range.",
+   "targetBlurb": "The Big Bang is a physical theory that describes how the universe expanded from an early state of high density and temperature.",
+   "targetRedirects": [
+    "Big Bang theory",
+    "Big bang theory",
+    "The Big Bang",
+    "Big-Bang Model",
+    "Beginnings of the universe",
+    "Big-bang",
+    "The big bang",
+    "Big bangs",
+    "Primordial atom",
+    "Big Bang model",
+    "The Universe's Origin",
+    "The Big Bang Formula",
+    "Big-Bang",
+    "Primeval atom",
+    "Big Bang cosmology",
+    "Big bang theroy",
+    "Big-bang theory",
+    "Big bang",
+    "Superdense theory",
+    "Birth of the Universe",
+    "Big Bang Initial Singularity",
+    "Beginning of universe",
+    "Moment of creation",
+    "Everywhere Stretch",
+    "Universe, Origin Of",
+    "Misconceptions about the Big Bang",
+    "Big bang model"
+   ],
+   "decoys": [
+    [
+     {
+      "t": "Latin",
+      "link": "Latin",
+      "band": 2,
+      "s": {
+       "s": "The tuba (Latin, \"trumpet\"; UK: /ˈtjuːbə/; US: /ˈtuːbə/) is a large brass instrument in the bass-to-contrabass range.",
+       "a": 10,
+       "b": 15
+      }
+     },
+     {
+      "t": "British English",
+      "link": "British English",
+      "band": 3,
+      "s": {
+       "s": "The tuba (Latin, \"trumpet\"; UK: /ˈtjuːbə/; US: /ˈtuːbə/) is a large brass instrument in the bass-to-contrabass range.",
+       "a": 28,
+       "b": 30
+      }
+     }
+    ],
+    [
+     {
+      "t": "Pitch (music)",
+      "link": "Pitch (music)",
+      "band": 2,
+      "s": {
+       "s": "Scientific pitch notation (SPN), also known as American standard pitch notation (ASPN) and international pitch notation (IPN), is a method of specifying musical pitch by combining a musical note name (with accidental if needed) and a number identifying the pitch's octave.",
+       "a": 161,
+       "b": 166
+      }
+     },
+     {
+      "t": "Accidental (music)",
+      "link": "Accidental (music)",
+      "band": 3,
+      "s": {
+       "s": "Scientific pitch notation (SPN), also known as American standard pitch notation (ASPN) and international pitch notation (IPN), is a method of specifying musical pitch by combining a musical note name (with accidental if needed) and a number identifying the pitch's octave.",
+       "a": 206,
+       "b": 216
+      }
+     }
+    ],
+    [
+     {
+      "t": "List of government space agencies",
+      "link": "List of government space agencies",
+      "band": 2,
+      "s": {
+       "s": "The National Aeronautics and Space Administration (NASA /ˈnæsə/) is an independent agency of the U.S. federal government responsible for the United States' civil space program, as well as research in aeronautics and space.",
+       "a": 162,
+       "b": 175
+      }
+     },
+     {
+      "t": "Aeronautics",
+      "link": "Aeronautics",
+      "band": 3,
+      "s": {
+       "s": "The National Aeronautics and Space Administration (NASA /ˈnæsə/) is an independent agency of the U.S. federal government responsible for the United States' civil space program, as well as research in aeronautics and space.",
+       "a": 200,
+       "b": 211
+      }
+     }
+    ]
+   ],
+   "provenAt": "2026-12-20",
+   "proof": {
+    "method": "path of 3 on cleaned links; target not among start cleaned links; raw incoming links of target intersected with start cleaned links, every hit re-checked on cleaned links",
+    "rawTwoHopCandidates": 0,
+    "incomingRaw": 1377
+   }
+  },
+  {
+   "id": "m-carrot-bugs",
+   "tier": "medium",
+   "theme": "film",
+   "start": "Carrot",
+   "target": "Bugs Bunny",
+   "best": 3,
+   "path": [
+    "Carrot",
+    "Stew",
+    "Rabbit",
+    "Bugs Bunny"
+   ],
+   "steps": [
+    {
+     "link": "Stew",
+     "s": {
+      "s": "Alternatively they may be chopped and boiled, fried or steamed, and cooked in soups and stews, as well as baby and pet foods.",
+      "a": 88,
+      "b": 93
+     }
+    },
+    {
+     "link": "Rabbit as food",
+     "s": {
+      "s": "The dish may incorporate any assortment of vegetables as well as various meats, particularly tougher cuts suited for slow cooking, including beef, pork, venison, rabbit, lamb, poultry, sausages, and seafood.",
+      "a": 162,
+      "b": 168
+     }
+    },
+    {
+     "link": "Bugs Bunny",
+     "s": {
+      "s": "The rabbit as trickster is a part of American popular culture, as Br'er Rabbit (from African-American folktales and, later, Disney animation) and Bugs Bunny (the cartoon character from Warner Bros.), for example.",
+      "a": 146,
+      "b": 156
+     }
+    }
+   ],
+   "startBlurb": "The carrot (Daucus carota subsp. sativus) is a root vegetable in the umbellifer family Apiaceae.",
+   "targetBlurb": "Bugs Bunny is a cartoon character created in the late 1930s at Warner Bros. Cartoons (originally Leon Schlesinger Productions) and voiced originally by Mel Blanc.",
+   "targetRedirects": [
+    "Bugs bunny",
+    "BUgs Bunny",
+    "Bugs Rabbit",
+    "Bugs Bunny Prototype",
+    "Bugs Bunny's Prototype",
+    "Buggs Bunny",
+    "Bugs the Bunny",
+    "Clyde Bunny",
+    "Happy Rabbit (character)",
+    "Bugs's Bunny",
+    "Bugs' Bunny",
+    "Hare Jordan",
+    "What's Up, Doc? (catchphrase)",
+    "Left turn at Albuquerque",
+    "Bug bunny",
+    "The Best of Bugs Bunny",
+    "Pesky wabbit",
+    "Clyde Rabbit",
+    "Ain't I a stinker",
+    "Ain't I a stinker?",
+    "Bug Bunny",
+    "Wabbit",
+    "What's up, doc?",
+    "That's the end"
+   ],
+   "decoys": [
+    [
+     {
+      "t": "Daucus carota",
+      "link": "Daucus carota",
+      "band": 3,
+      "s": {
+       "s": "The carrot (Daucus carota subsp. sativus) is a root vegetable in the umbellifer family Apiaceae.",
+       "a": 12,
+       "b": 25
+      }
+     },
+     {
+      "t": "Root vegetable",
+      "link": "Root vegetable",
+      "band": 3,
+      "s": {
+       "s": "The carrot (Daucus carota subsp. sativus) is a root vegetable in the umbellifer family Apiaceae.",
+       "a": 47,
+       "b": 61
+      }
+     }
+    ],
+    [
+     {
+      "t": "Human food",
+      "link": "Human food",
+      "band": 3,
+      "s": {
+       "s": "A stew is a combination of solid food ingredients that have been cooked above a heat source in a liquid and served in the resultant gravy.",
+       "a": 33,
+       "b": 37
+      }
+     },
+     {
+      "t": "Ingredient",
+      "link": "Ingredient",
+      "band": 3,
+      "s": {
+       "s": "A stew is a combination of solid food ingredients that have been cooked above a heat source in a liquid and served in the resultant gravy.",
+       "a": 38,
+       "b": 49
+      }
+     }
+    ],
+    [
+     {
+      "t": "Mammal",
+      "link": "Mammal",
+      "band": 2,
+      "s": {
+       "s": "Rabbits, or bunnies, are small mammals in the family Leporidae (which also includes the hares), which is in the order Lagomorpha (which also includes pikas).",
+       "a": 31,
+       "b": 38
+      }
+     },
+     {
+      "t": "Family (taxonomy)",
+      "link": "Family (taxonomy)",
+      "band": 3,
+      "s": {
+       "s": "Rabbits, or bunnies, are small mammals in the family Leporidae (which also includes the hares), which is in the order Lagomorpha (which also includes pikas).",
+       "a": 46,
+       "b": 52
+      }
+     }
+    ]
+   ],
+   "provenAt": "2026-12-20",
+   "proof": {
+    "method": "path of 3 on cleaned links; target not among start cleaned links; raw incoming links of target intersected with start cleaned links, every hit re-checked on cleaned links",
+    "rawTwoHopCandidates": 0,
+    "incomingRaw": 1745
+   }
+  },
+  {
+   "id": "m-pineapple-spongebob",
+   "tier": "medium",
+   "theme": "tv",
+   "start": "Pineapple",
+   "target": "SpongeBob SquarePants",
+   "best": 3,
+   "path": [
+    "Pineapple",
+    "Dole plc",
+    "Anthropomorphism",
+    "SpongeBob SquarePants"
+   ],
+   "steps": [
+    {
+     "link": "Dole plc",
+     "s": {
+      "s": "The most famous investor was James Dole, who moved to Hawaii in 1899 and started a 24-hectare (60-acre) pineapple plantation in 1900 which grew into the Dole Food Company.",
+      "a": 153,
+      "b": 170
+     }
+    },
+    {
+     "link": "Anthropomorphism",
+     "s": {
+      "s": "Bobby Banana, a mascot of Dole plc, is an anthropomorphic banana who appears in Dole comics and games for children.",
+      "a": 42,
+      "b": 57
+     }
+    },
+    {
+     "link": "SpongeBob SquarePants",
+     "s": {
+      "s": "Nickelodeon's longest running animated TV series SpongeBob SquarePants (1999–present), revolves around SpongeBob, a yellow sea sponge, living in the underwater town of Bikini Bottom with his anthropomorphic marine life friends.",
+      "a": 49,
+      "b": 70
+     }
+    }
+   ],
+   "startBlurb": "The pineapple (Ananas comosus) is a tropical plant with an edible fruit; it is the most economically significant plant in the family Bromeliaceae.",
+   "targetBlurb": "SpongeBob SquarePants, also known simply as SpongeBob, is an American animated comedy television series created by marine science educator and animator Stephen Hillenburg for Nickelodeon.",
+   "targetRedirects": [
+    "Bikini Bottom",
+    "Spongebob Squarepants",
+    "Spongebob",
+    "Spongebob squarepants",
+    "SpongeBob",
+    "SpongeBob Squarepants",
+    "Sponge Bob",
+    "Goo Lagoon",
+    "Sponge bob square pants",
+    "Sponge Bob Square Pants",
+    "Boatmobile",
+    "Sand Mountain (Bikini Bottom)",
+    "Sponge Bob SquarePants",
+    "SpongeBob SquarePants TV Game",
+    "SpongeBob SquarePants: The Yellow Album",
+    "Spongebob Square Pants",
+    "Barg'n Mart",
+    "Bikini Bottom Jail",
+    "Shady Shoals Rest Home",
+    "Shady Shoals Rest Homes",
+    "Spongebob's Pineapple House",
+    "Spongebobsquarepants",
+    "SpongeBob SquarePants (series)",
+    "Sponge Bob Squarepants",
+    "Treedome",
+    "Spongebobs",
+    "SpongeBob SquarePants controversy",
+    "Bikini bottom",
+    "Spongebob squarepants controversy",
+    "Sponge-bob-square-pants",
+    "Sponge-bob square-pants",
+    "Bikini Bottomshire",
+    "SpongeBob Squarepants Controversy",
+    "Boat mobile",
+    "International following of SpongeBob SquarePants",
+    "List of SpongeBob SquarePants crew",
+    "International Following of SpongeBob SquarePants",
+    "SpongeBob SquarePants (TV series)",
+    "Jellyfish Fields",
+    "List of places in Bikini Bottom",
+    "Spongebob Sqaurepants",
+    "Spongebob squarepants series",
+    "SpongeBob SquarePants cast",
+    "Spongebob (the show)",
+    "Spongebob SquarePants",
+    "SpongeBoy SquarePants",
+    "SpongeBob.com",
+    "SpongeBob Square Pants",
+    "Shady Shoals",
+    "SPONGEBOB SQUAREPANTS",
+    "SpongeBob Universe",
+    "Music of SpongeBob SquarePants",
+    "TV Networks airing SpongeBob SquarePants",
+    "History of SpongeBob SquarePants",
+    "Criticism of Spongebob Squarepants",
+    "SpongeBob SquareShorts",
+    "SpongeBob SquarePants (TV show)",
+    "Spongbob",
+    "Spongebob Squarepants: The Yellow Album",
+    "Criticism of SpongeBob SquarePants",
+    "Spongebob SquarePants: The Yellow Album",
+    "SpongeBob Squarepants: The Yellow Album",
+    "SpongeBob squarepants",
+    "SpongeBob squarepants: The Yellow Album",
+    "Spongebob squarepants: The Yellow Album",
+    "Sponge-Bob",
+    "Pineapple under sea",
+    "Pineapple under the sea",
+    "Spongebob (cartoon)",
+    "Spongebob Squareshorts",
+    "Bikini Bottom City",
+    "New Kelp City",
+    "Bass Vegas City",
+    "Andrew Goodman (scriptwriter)",
+    "Fred Osmond",
+    "SpongeBob (TV series)",
+    "SpongBob SquarePants",
+    "SpongeBob 25",
+    "Spongeboy Ahoy!",
+    "SpongeBoob",
+    "Bob Gnopes",
+    "Bobe Gnops",
+    "SpongeBob SquareShorts: Original Fan Tributes",
+    "SPONGY BOB",
+    "THE SPONGE BOB"
+   ],
+   "decoys": [
+    [
+     {
+      "t": "Tropical vegetation",
+      "link": "Tropical vegetation",
+      "band": 3,
+      "s": {
+       "s": "The pineapple (Ananas comosus) is a tropical plant with an edible fruit; it is the most economically significant plant in the family Bromeliaceae.",
+       "a": 36,
+       "b": 50
+      }
+     },
+     {
+      "t": "Bromeliaceae",
+      "link": "Bromeliaceae",
+      "band": 3,
+      "s": {
+       "s": "The pineapple (Ananas comosus) is a tropical plant with an edible fruit; it is the most economically significant plant in the family Bromeliaceae.",
+       "a": 133,
+       "b": 145
+      }
+     }
+    ],
+    [
+     {
+      "t": "Standard Fruit Company",
+      "link": "Standard Fruit Company",
+      "band": 3,
+      "s": {
+       "s": "Dole plc (previously named Dole Food Company and Standard Fruit Company) is an Irish agricultural multinational corporation headquartered in Dublin.",
+       "a": 49,
+       "b": 71
+      }
+     },
+     {
+      "t": "Agriculture",
+      "link": "Agriculture",
+      "band": 3,
+      "s": {
+       "s": "Dole plc (previously named Dole Food Company and Standard Fruit Company) is an Irish agricultural multinational corporation headquartered in Dublin.",
+       "a": 85,
+       "b": 97
+      }
+     }
+    ],
+    [
+     {
+      "t": "Human",
+      "link": "Human",
+      "band": 3,
+      "s": {
+       "s": "Anthropomorphism is the ascribing of human personality, appearance, conduct, cognition, or other attributes to non-human entities, often including non-human animals.",
+       "a": 37,
+       "b": 42
+      }
+     },
+     {
+      "t": "Fiction",
+      "link": "Fiction",
+      "band": 3,
+      "s": {
+       "s": "In fiction and folklore, it is specifically the endowing of non-human characters with human-like behaviors, speech, facial expressions, etc.; common examples include intelligent talking animals, talking trees, anthropomorphized food, and sentient toys.",
+       "a": 3,
+       "b": 10
+      }
+     }
+    ]
+   ],
+   "provenAt": "2026-12-20",
+   "proof": {
+    "method": "path of 3 on cleaned links; target not among start cleaned links; raw incoming links of target intersected with start cleaned links, every hit re-checked on cleaned links",
+    "rawTwoHopCandidates": 0,
+    "incomingRaw": 1948
+   }
+  },
+  {
+   "id": "m-lightning-bttf",
+   "tier": "medium",
+   "theme": "film",
+   "start": "Lightning",
+   "target": "Back to the Future",
+   "best": 3,
+   "path": [
+    "Lightning",
+    "Empire State Building",
+    "National Film Registry",
+    "Back to the Future"
+   ],
+   "steps": [
+    {
+     "link": "Empire State Building",
+     "s": {
+      "s": "For instance, lightning strikes the Empire State Building in New York City on average 23 times per year.",
+      "a": 36,
+      "b": 57
+     }
+    },
+    {
+     "link": "National Film Registry",
+     "s": {
+      "s": "The building has also been featured in other works, such as \"Daleks in Manhattan\", a 2007 episode of the TV series Doctor Who; and Empire, an eight-hour black-and-white silent film by Andy Warhol, which was later added to the Library of Congress's National Film Registry.",
+      "a": 248,
+      "b": 270
+     }
+    },
+    {
+     "link": "Back to the Future",
+     "s": {
+      "s": "Robert Zemeckis: Back to the Future, Who Framed Roger Rabbit, Forrest Gump",
+      "a": 17,
+      "b": 35
+     }
+    }
+   ],
+   "startBlurb": "Lightning is a natural phenomenon consisting of electrostatic discharges occurring through the atmosphere between two electrically charged regions.",
+   "targetBlurb": "Back to the Future is a 1985 American science fiction film directed by Robert Zemeckis and written by Zemeckis and Bob Gale.",
+   "targetRedirects": [
+    "Back To The Future",
+    "Back to the future",
+    "BTTF",
+    "Back to the Future (film)",
+    "Back to the future part I",
+    "Back to The Future",
+    "Back to the Future Part I",
+    "Back to future",
+    "88 Miles per Hour",
+    "88 Miles Per Hour",
+    "BttF",
+    "Enchantment Under the Sea",
+    "Back to the Future (movie)",
+    "Back to the Future I",
+    "Back to the Future 1",
+    "Back to the Future Part 1",
+    "Marvin Berry and The Starlighters",
+    "Marvin Berry and the Starlighters",
+    "Bttf",
+    "B2TF",
+    "Space Man From Pluto",
+    "BACK TO THE FUTure",
+    "Back to the Future (1985 film)",
+    "Roads? Where we're going, we don't need roads!"
+   ],
+   "decoys": [
+    [
+     {
+      "t": "Electrostatic discharge",
+      "link": "Electrostatic discharge",
+      "band": 3,
+      "s": {
+       "s": "Lightning is a natural phenomenon consisting of electrostatic discharges occurring through the atmosphere between two electrically charged regions.",
+       "a": 48,
+       "b": 72
+      }
+     },
+     {
+      "t": "Atmosphere",
+      "link": "Atmosphere",
+      "band": 3,
+      "s": {
+       "s": "Lightning is a natural phenomenon consisting of electrostatic discharges occurring through the atmosphere between two electrically charged regions.",
+       "a": 95,
+       "b": 105
+      }
+     }
+    ],
+    [
+     {
+      "t": "Midtown South",
+      "link": "Midtown South",
+      "band": 3,
+      "s": {
+       "s": "The Empire State Building is a 102-story, supertall skyscraper in the Midtown South neighborhood of Manhattan, New York City, United States.",
+       "a": 70,
+       "b": 83
+      }
+     },
+     {
+      "t": "Manhattan",
+      "link": "Manhattan",
+      "band": 2,
+      "s": {
+       "s": "The Empire State Building is a 102-story, supertall skyscraper in the Midtown South neighborhood of Manhattan, New York City, United States.",
+       "a": 100,
+       "b": 109
+      }
+     }
+    ],
+    [
+     {
+      "t": "National Film Preservation Board",
+      "link": "National Film Preservation Board",
+      "band": 2,
+      "s": {
+       "s": "The National Film Registry (NFR) is the United States National Film Preservation Board's (NFPB) collection of films selected for preservation, each for its cultural, historical and aesthetic contributions since the NFPB's inception in 1988.",
+       "a": 54,
+       "b": 86
+      }
+     },
+     {
+      "t": "Film",
+      "link": "Film",
+      "band": 2,
+      "s": {
+       "s": "The National Film Registry (NFR) is the United States National Film Preservation Board's (NFPB) collection of films selected for preservation, each for its cultural, historical and aesthetic contributions since the NFPB's inception in 1988.",
+       "a": 110,
+       "b": 115
+      }
+     }
+    ]
+   ],
+   "provenAt": "2026-12-20",
+   "proof": {
+    "method": "path of 3 on cleaned links; target not among start cleaned links; raw incoming links of target intersected with start cleaned links, every hit re-checked on cleaned links",
+    "rawTwoHopCandidates": 0,
+    "incomingRaw": 1202
    }
   }
  ]

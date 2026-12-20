@@ -4,6 +4,7 @@
 import { launch, newPage } from './cdp.mjs';
 import { startServer } from './serve.mjs';
 import { writeFileSync, mkdirSync } from 'node:fs';
+mkdirSync('/tmp/rhd', { recursive: true }); // screenshot scratch dir (gone after a VM restart)
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const report = { ranAt: new Date().toISOString(), checks: [] };
@@ -110,6 +111,9 @@ try {
   await page.waitFor("document.querySelector('.menu')");
   await tapText('.menu button', '/Daily #/');
   await page.waitFor("document.querySelector('.intro-route')");
+  // The app picks today's daily through the eras in routes.json (DECISIONS B9).
+  const dsel = await page.eval(`(async () => { const d = await (await fetch('data/routes.json')).json(); const m = JSON.parse(localStorage.getItem('rhd.match')); const E = window.__rhd.E; const today = E.localDateStr(); return { got: m.rt[0], want: E.dailyRouteId(today, d.routes.map(r => r.id), d.daily), eras: (d.daily || []).length, today }; })()`);
+  check('daily: today\'s route comes from the daily eras', dsel.eras >= 1 && dsel.got === dsel.want, dsel);
   await tapText('.screen .btn', '/Start round/');
   await page.waitFor("document.querySelector('#reader h1')", 20000);
   await page.tap('.hud-bot .more');

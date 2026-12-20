@@ -198,9 +198,9 @@ try {
     await page.waitFor(introReady, 10000);
     await sleep(300);
     await shot('16-daily-intro');
-    await page.eval(`(() => {
-      const E = window.__rhd.E; const today = E.localDateStr();
-      const r = window.__rhd.routes; const id = E.dailyRouteId(today, r.map(x => x.id)); const route = r.find(x => x.id === id);
+    await page.eval(`(async () => {
+      const E = window.__rhd.E; const today = E.localDateStr(); const eras = (await (await fetch('data/routes.json')).json()).daily || [];
+      const r = window.__rhd.routes; const id = E.dailyRouteId(today, r.map(x => x.id), eras); const route = r.find(x => x.id === id);
       const run = E.makeBotRun(route, E.mulberry32(5)); delete run.bot; delete run.latent;
       const res = E.resolveRound(run, null, route.tier, 1, true);
       localStorage.setItem('rhd.daily', JSON.stringify({ streak: { streak: 3, last: today }, results: { [today]: { number: E.dailyNumber(today), outcome: res.a, run, streak: 3, route: id } } }));

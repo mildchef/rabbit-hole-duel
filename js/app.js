@@ -18,7 +18,7 @@ const store = {get(k, d) {try {const v = JSON.parse(LS.getItem('rhd.' + k));
 return v == null ? d : v;} catch (e) {return d;}}, set(k, v) {try {LS.setItem('rhd.' + k, JSON.stringify(v));} catch (e) {stats.error({ msg: 'storage full: ' + k, src: 'store' });}},};
 let ROUTES = [];
 let RMAP = new Map();
-let RV = '';
+let RV = '', DAILY = [];
 let GHOSTS = {};
 const baseUrl = () => location.origin + location.pathname;
 const myName = () => store.get('name', '') || 'You';
@@ -133,11 +133,11 @@ function practicePicker() {const li = (r) => h('li', null, h('button', { 'aria-l
 const any = () => {const pool = ROUTES.filter((r) => !store.get('seen', {})[r.id]);
 const r = (pool.length ? pool : ROUTES)[Math.floor(Math.random() * (pool.length || ROUTES.length))];
 startMatch(newMatch('practice', { rt: [r.id], opp: { kind: 'none', label: 'practice' } }));};
-mount(h('div', { class: 'screen practice' }, h('h2', null, 'Practice'), h('p', 'small', 'Every route has a known shortest path. Duels pick routes you have not played yet, so practice uses them up.'), btn('primary', 'Random new route', any), h('ul', 'picker', ROUTES.map(li)), btn('quiet', 'Home', home)));}
+mount(h('div', { class: 'screen practice' }, h('h2', null, 'Practice'), h('p', 'small', 'Every route has a known shortest path. Duels pick routes you have not played yet, so practice uses them up.'), btn('primary', 'Random new route', any), h('ul', 'picker', ROUTES.slice().sort((a, b) => a.tier.localeCompare(b.tier)).map(li)), btn('quiet', 'Home', home)));}
 function startDaily() {const today = E.localDateStr();
 const daily = store.get('daily', { streak: null, results: {} });
 if (daily.results[today]) return dailyDone(daily.results[today]);
-const id = E.dailyRouteId(today, ROUTES.map((r) => r.id));
+const id = E.dailyRouteId(today, ROUTES.map((r) => r.id), DAILY);
 startMatch(newMatch('daily', { rt: [id], daily: { date: today, number: E.dailyNumber(today) }, opp: { kind: 'none', label: 'daily' } }));}
 function intro(m, i) {const route = RMAP.get(m.rt[i]);
 if (!route) return errorScreen('This match uses a route this version of the game does not have. Reload the page to update, then open the link again.', 'This round can’t load');
@@ -365,6 +365,7 @@ if (!res.ok) throw new Error('routes HTTP ' + res.status);
 const data = await res.json();
 ROUTES = data.routes;
 RV = data.version;
+DAILY = data.daily || [];
 RMAP = new Map(ROUTES.map((r) => [r.id, r]));} catch (e) {stats.error({ msg: 'routes failed: ' + e.message, src: 'boot' });
 return errorScreen('The list of routes did not load. Check your connection and try again.', 'The game did not load');}
 if (FLAGS.ghosts) {try {const g = await (await fetch('data/ghosts.json', { cache: 'no-cache' })).json();

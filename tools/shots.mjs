@@ -5,6 +5,7 @@
 import { launch, newPage, relayStats } from './cdp.mjs';
 import { startServer } from './serve.mjs';
 import { writeFileSync, mkdirSync } from 'node:fs';
+mkdirSync('/tmp/rhd', { recursive: true }); // screenshot scratch dir (gone after a VM restart)
 
 const args = process.argv.slice(2);
 const opt = (k, d) => {

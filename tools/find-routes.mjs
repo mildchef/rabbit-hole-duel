@@ -1,7 +1,8 @@
 // Route candidate finder on RAW links (approximate, Node only). It proposes
 // path options; only verify.html (cleaned links) can prove a route.
 // Usage: node tools/find-routes.mjs pairs.json out.json
-// pairs.json: [{ id, tier, theme, start, target }]
+// pairs.json: [{ id, tier, theme, start, target, alsoMedium? }]
+// alsoMedium: for an Easy pair with no raw overlap, search Medium paths instead.
 import { readFileSync, writeFileSync } from 'node:fs';
 import { createWiki, API_USER_AGENT } from '../js/wiki.js';
 
@@ -37,11 +38,16 @@ for (const p of pairs) {
     const lead = new Set(await leadLinks(p.start));
     const T = await out(p.target);
     const tLead = new Set(await leadLinks(p.target));
-    if (p.tier === 'easy') {
-      const rank = (a) => (lead.has(a) ? 2 : 0) + (T.has(a) ? 1 : 0);
-      const ranked = overlap.sort((a, b) => rank(b) - rank(a));
-      res.paths = ranked.slice(0, 8).map((a) => [a]);
+    // Easy evidence (one middle page) is free; it is kept for every pair, so a
+    // Medium pair that turns out to be 2 apart can be re-specified as Easy.
+    const rank = (a) => (lead.has(a) ? 2 : 0) + (T.has(a) ? 1 : 0);
+    const easyPaths = overlap.slice().sort((a, b) => rank(b) - rank(a)).slice(0, 8).map((a) => [a]);
+    if (p.tier !== 'easy') res.easyPaths = easyPaths;
+    if (p.tier === 'easy' && (overlap.length || !p.alsoMedium)) {
+      res.paths = easyPaths;
     } else if (overlap.length <= 60) {
+      // An Easy pair with no raw overlap is at least 3 apart: search Medium paths for it.
+      if (p.tier === 'easy') res.noEasyOverlap = true;
       // Which start links (A) link to pages that link to the target (B)?
       // prop=links with pltitles checks 50 A x 50 B per request.
       let Bs = [...B].filter((b) => T.has(b) && b !== p.start);

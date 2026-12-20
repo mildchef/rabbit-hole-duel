@@ -4,7 +4,6 @@ export const STATS_SCHEMA = 'rhd-stats/1';
 const MAX_RUNS = 300;
 const MAX_TIMINGS = 300;
 const MAX_ERRORS = 60;
-
 export function createStats(storage, { build = 'dev', now = () => Date.now() } = {}) {const KEY = 'rhd.stats';
 	const load = () => {try {return JSON.parse(storage.getItem(KEY)) || null;} catch (e) {return null;}};
 	let s = load() || { runs: [], counts: {}, timings: [], errors: [], rl429: 0 };
@@ -22,12 +21,10 @@ export function createStats(storage, { build = 'dev', now = () => Date.now() } =
 			const clean = s.timings.filter((t) => t.cleanMs != null).map((t) => t.cleanMs);
 			return {schema: STATS_SCHEMA, exportedAt: new Date(now()).toISOString(), build,...extra, runs: s.runs, counts: s.counts, perf: { articleReadyMedianMs: median(ready), cleanupMedianMs: median(clean), samples: ready.length }, timings: s.timings, errors: s.errors, rateLimited429: s.rl429,};},};
 	return api;}
-
 export function median(xs) {if (!xs.length) return null;
 	const a = xs.slice().sort((x, y) => x - y);
 	const m = Math.floor(a.length / 2);
 	return a.length % 2 ? a[m] : Math.round((a[m - 1] + a[m]) / 2);}
-
 // Schema check used by the tests and before showing an export.
 export function validateExport(o) {const errs = [];
 	const need = (cond, msg) => cond || errs.push(msg);
@@ -49,7 +46,6 @@ export function validateExport(o) {const errs = [];
 	for (const t of o.timings || []) need(typeof t.title === 'string', 'timing.title');
 	for (const e of o.errors || []) need(typeof e.msg === 'string', 'error.msg');
 	return errs;}
-
 export function installErrorCapture(stats, target = typeof window !== 'undefined' ? window : null) {if (!target) return;
 	target.addEventListener('error', (ev) => {stats.error({ msg: String(ev.message || 'error'), src: String(ev.filename || '').split('/').pop(), line: ev.lineno || 0 });});
 	target.addEventListener('unhandledrejection', (ev) => {const r = ev.reason;

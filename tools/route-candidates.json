@@ -1,5 +1,5 @@
 {
- "note": "Candidates from tools/find-routes.mjs (raw links). Only verify.html proves routes.",
+ "note": "Candidates from tools/find-routes.mjs (raw links), checked by verify.html (cleaned links). Run 1: the first 38. Run 2 (2026-12-20): the rest, plus e-guitar, m-surfing-colosseum, m-kite-wall and m-dolphin-rushmore re-proven.",
  "routes": [
   {
    "id": "e-telescope",
@@ -1648,6 +1648,1251 @@
     [
      "Mantis",
      "Ultrasound"
+    ]
+   ]
+  },
+  {
+   "id": "e-gorilla",
+   "tier": "easy",
+   "theme": "film",
+   "start": "Gorilla",
+   "target": "Empire State Building",
+   "paths": [
+    [
+     "King Kong (1933 film)"
+    ],
+    [
+     "American Museum of Natural History"
+    ]
+   ]
+  },
+  {
+   "id": "e-cat",
+   "tier": "easy",
+   "theme": "history",
+   "start": "Cat",
+   "target": "Cleopatra",
+   "paths": [
+    [
+     "Ancient Egypt"
+    ],
+    [
+     "Roman Empire"
+    ],
+    [
+     "Cyprus"
+    ],
+    [
+     "Carthage"
+    ],
+    [
+     "Reptile"
+    ]
+   ]
+  },
+  {
+   "id": "e-croissant",
+   "tier": "easy",
+   "theme": "geography",
+   "start": "Croissant",
+   "target": "Eiffel Tower",
+   "paths": [
+    [
+     "Paris"
+    ],
+    [
+     "France"
+    ],
+    [
+     "Madeleine (cake)"
+    ]
+   ]
+  },
+  {
+   "id": "e-marshmallow",
+   "tier": "easy",
+   "theme": "film",
+   "start": "Marshmallow",
+   "target": "Ghostbusters",
+   "paths": [
+    [
+     "Stay Puft Marshmallow Man"
+    ]
+   ]
+  },
+  {
+   "id": "e-cheese",
+   "tier": "easy",
+   "theme": "film",
+   "start": "Cheese",
+   "target": "Wallace & Gromit",
+   "paths": [
+    [
+     "The Moon is made of green cheese"
+    ],
+    [
+     "BBC"
+    ]
+   ]
+  },
+  {
+   "id": "e-bamboo",
+   "tier": "easy",
+   "theme": "film",
+   "start": "Bamboo",
+   "target": "Kung Fu Panda",
+   "paths": [
+    [
+     "Red panda"
+    ]
+   ]
+  },
+  {
+   "id": "e-sushi",
+   "tier": "easy",
+   "theme": "geography",
+   "start": "Sushi",
+   "target": "Tokyo Tower",
+   "paths": [
+    [
+     "Kantō region"
+    ]
+   ]
+  },
+  {
+   "id": "e-kiwi",
+   "tier": "easy",
+   "theme": "film",
+   "start": "Kiwi (bird)",
+   "target": "The Lord of the Rings (film series)",
+   "paths": [
+    [
+     "New Zealand"
+    ],
+    [
+     "National symbols of New Zealand"
+    ],
+    [
+     "Mount Tongariro"
+    ]
+   ]
+  },
+  {
+   "id": "e-fossil",
+   "tier": "easy",
+   "theme": "science",
+   "start": "Fossil",
+   "target": "Jurassic Park",
+   "paths": [
+    [
+     "Dinosaur"
+    ],
+    [
+     "Paleontology"
+    ],
+    [
+     "Amber"
+    ],
+    [
+     "Cultural depictions of dinosaurs"
+    ]
+   ]
+  },
+  {
+   "id": "e-tornado",
+   "tier": "easy",
+   "theme": "film",
+   "start": "Tornado",
+   "target": "The Wizard of Oz",
+   "paths": [
+    [
+     "Cultural significance of tornadoes"
+    ],
+    [
+     "Kansas"
+    ],
+    [
+     "Storm"
+    ],
+    [
+     "Tornado myths"
+    ]
+   ]
+  },
+  {
+   "id": "e-penguin",
+   "tier": "easy",
+   "theme": "animals",
+   "start": "Penguin",
+   "target": "Tyrannosaurus",
+   "paths": [
+    [
+     "Dinosaur"
+    ],
+    [
+     "Bird"
+    ],
+    [
+     "Theropoda"
+    ],
+    [
+     "Feathered dinosaur"
+    ],
+    [
+     "Evolution"
+    ]
+   ]
+  },
+  {
+   "id": "m-flamingo-alice",
+   "tier": "medium",
+   "theme": "literature",
+   "start": "Flamingo",
+   "target": "Alice's Adventures in Wonderland",
+   "paths": [
+    [
+     "Bird",
+     "Oxford University Press"
+    ],
+    [
+     "Epigram",
+     "Victorian literature"
+    ],
+    [
+     "India",
+     "Macmillan Publishers"
+    ],
+    [
+     "Miocene",
+     "Macmillan Publishers"
+    ],
+    [
+     "Oligocene",
+     "Oxford University Press"
+    ],
+    [
+     "Set (deity)",
+     "Fantasy"
+    ],
+    [
+     "List of fictional birds",
+     "Lewis Carroll"
+    ],
+    [
+     "Ancient Egyptian deities",
+     "Anthropomorphism"
+    ],
+    [
+     "Animal",
+     "Oxford University Press"
+    ],
+    [
+     "Camel",
+     "Oxford University Press"
+    ]
+   ]
+  },
+  {
+   "id": "m-yoyo-taj",
+   "tier": "medium",
+   "theme": "geography",
+   "start": "Yo-yo",
+   "target": "Taj Mahal",
+   "paths": [
+    [
+     "Mughal painting",
+     "Indo-Islamic architecture"
+    ],
+    [
+     "Mughal painting",
+     "Mughal Empire"
+    ],
+    [
+     "Syria",
+     "Marble"
+    ],
+    [
+     "Stainless steel",
+     "Turquoise"
+    ],
+    [
+     "Ruby",
+     "Turquoise"
+    ],
+    [
+     "Terracotta",
+     "Rajasthan"
+    ],
+    [
+     "Octopussy",
+     "Rajasthan"
+    ],
+    [
+     "History of juggling",
+     "Babur"
+    ],
+    [
+     "TikTok",
+     "Rajasthan"
+    ]
+   ]
+  },
+  {
+   "id": "m-pancake-ggb",
+   "tier": "medium",
+   "theme": "geography",
+   "start": "Pancake",
+   "target": "Golden Gate Bridge",
+   "paths": [
+    [
+     "Sourdough",
+     "San Francisco"
+    ],
+    [
+     "Cheddar",
+     "California"
+    ],
+    [
+     "Italy",
+     "List of longest suspension bridge spans"
+    ],
+    [
+     "Kansas",
+     "California"
+    ],
+    [
+     "Olive oil",
+     "California"
+    ],
+    [
+     "Russia",
+     "California"
+    ],
+    [
+     "Rhode Island",
+     "California"
+    ],
+    [
+     "Russian language",
+     "San Francisco"
+    ],
+    [
+     "Tapioca",
+     "California"
+    ],
+    [
+     "Teff",
+     "California"
+    ]
+   ]
+  },
+  {
+   "id": "m-avocado-hubble",
+   "tier": "medium",
+   "theme": "science",
+   "start": "Avocado",
+   "target": "Hubble Space Telescope",
+   "paths": [
+    [
+     "University of California",
+     "NASA"
+    ],
+    [
+     "Deforestation",
+     "NASA"
+    ],
+    [
+     "Americas",
+     "NASA"
+    ],
+    [
+     "Inca Empire",
+     "Astronomy"
+    ],
+    [
+     "Mutation",
+     "Ultraviolet"
+    ],
+    [
+     "Riboflavin",
+     "Ultraviolet"
+    ],
+    [
+     "Sugar",
+     "Astronomy"
+    ],
+    [
+     "Sugar",
+     "NASA"
+    ],
+    [
+     "Taxonomy (biology)",
+     "Astrobiology"
+    ],
+    [
+     "National Academies of Sciences, Engineering, and Medicine",
+     "NASA"
+    ]
+   ]
+  },
+  {
+   "id": "m-cactus-apollo",
+   "tier": "medium",
+   "theme": "science",
+   "start": "Cactus",
+   "target": "Apollo 11",
+   "paths": [
+    [
+     "Atacama Desert",
+     "NASA"
+    ],
+    [
+     "Carbon dioxide",
+     "Apollo Lunar Module"
+    ],
+    [
+     "Africa",
+     "Moon"
+    ],
+    [
+     "Carbon dioxide",
+     "NASA"
+    ],
+    [
+     "Drought",
+     "Human"
+    ],
+    [
+     "Drought",
+     "Soviet Union"
+    ],
+    [
+     "Africa",
+     "Cold War"
+    ],
+    [
+     "Precambrian",
+     "Moon"
+    ],
+    [
+     "Sri Lanka",
+     "Soviet Union"
+    ],
+    [
+     "Old World",
+     "Cold War"
+    ]
+   ]
+  },
+  {
+   "id": "m-bagpipes-pacman",
+   "tier": "medium",
+   "theme": "games",
+   "start": "Bagpipes",
+   "target": "Pac-Man",
+   "paths": [
+    [
+     "Synthesizer",
+     "Video game music"
+    ],
+    [
+     "Czech Republic",
+     "Microsoft"
+    ],
+    [
+     "Slovakia",
+     "Microsoft"
+    ],
+    [
+     "Metropolitan Museum of Art",
+     "Museum of Modern Art"
+    ],
+    [
+     "Paul McCartney",
+     "Taxman"
+    ]
+   ]
+  },
+  {
+   "id": "m-jellyfish-mona",
+   "tier": "medium",
+   "theme": "art",
+   "start": "Jellyfish",
+   "target": "Mona Lisa",
+   "paths": [
+    [
+     "Aristotle",
+     "Renaissance"
+    ],
+    [
+     "Oxygen",
+     "Leonardo da Vinci"
+    ],
+    [
+     "Taxonomy (biology)",
+     "Masterpiece"
+    ],
+    [
+     "Taxonomy (biology)",
+     "Renaissance"
+    ],
+    [
+     "Desalination",
+     "Leonardo da Vinci"
+    ],
+    [
+     "Bioluminescence",
+     "Infrared"
+    ],
+    [
+     "Aristotle",
+     "Raphael"
+    ],
+    [
+     "Lens",
+     "Infrared"
+    ],
+    [
+     "Optics",
+     "Infrared"
+    ],
+    [
+     "Photosynthesis",
+     "Infrared"
+    ]
+   ]
+  },
+  {
+   "id": "m-ukulele-pokemon",
+   "tier": "medium",
+   "theme": "games",
+   "start": "Ukulele",
+   "target": "Pokémon",
+   "paths": [
+    [
+     "YouTube",
+     "Nintendo"
+    ],
+    [
+     "Hawaii",
+     "Kawaii"
+    ],
+    [
+     "Japan",
+     "List of highest-grossing media franchises"
+    ],
+    [
+     "Japan",
+     "Media franchise"
+    ],
+    [
+     "Feature film",
+     "Anime"
+    ],
+    [
+     "Short film",
+     "Anime"
+    ]
+   ]
+  },
+  {
+   "id": "m-hedgehog-sphinx",
+   "tier": "medium",
+   "theme": "history",
+   "start": "Hedgehog",
+   "target": "Great Sphinx of Giza",
+   "paths": [
+    [
+     "Animal",
+     "Ancient Egypt"
+    ],
+    [
+     "Morocco",
+     "Ancient Egypt"
+    ],
+    [
+     "Devonian",
+     "Wood"
+    ],
+    [
+     "Jurassic",
+     "Wood"
+    ],
+    [
+     "Hybrid (biology)",
+     "Sphinx"
+    ],
+    [
+     "African giant shrew",
+     "Giza"
+    ],
+    [
+     "Hawaii",
+     "Mount Rushmore"
+    ],
+    [
+     "Hawaii",
+     "Statue of Liberty"
+    ],
+    [
+     "Italy",
+     "David (Michelangelo)"
+    ],
+    [
+     "Italy",
+     "Pietà (Michelangelo)"
+    ]
+   ]
+  },
+  {
+   "id": "m-sheep-minecraft",
+   "tier": "medium",
+   "theme": "games",
+   "start": "Sheep",
+   "target": "Minecraft",
+   "paths": [
+    [
+     "New Zealand",
+     "A Minecraft Movie"
+    ],
+    [
+     "Internet Archive",
+     "Microsoft"
+    ],
+    [
+     "CSIRO",
+     "Microsoft"
+    ],
+    [
+     "Depth perception",
+     "New Nintendo 3DS"
+    ],
+    [
+     "4-H",
+     "Microsoft"
+    ],
+    [
+     "Google Books",
+     "Microsoft"
+    ],
+    [
+     "Merck & Co.",
+     "Microsoft"
+    ],
+    [
+     "Peripheral vision",
+     "New Nintendo 3DS"
+    ],
+    [
+     "Fable",
+     "Skeleton (undead)"
+    ],
+    [
+     "Maze",
+     "Pac-Man"
+    ]
+   ]
+  },
+  {
+   "id": "m-trumpet-canyon",
+   "tier": "medium",
+   "theme": "geography",
+   "start": "Trumpet",
+   "target": "Grand Canyon",
+   "paths": [
+    [
+     "Bagpipes",
+     "Arizona"
+    ],
+    [
+     "Carillon",
+     "National Park Service"
+    ],
+    [
+     "Bell",
+     "Glendale, Arizona"
+    ],
+    [
+     "Bell",
+     "National Park Service"
+    ],
+    [
+     "Renold Schilke",
+     "Arizona"
+    ],
+    [
+     "Peru",
+     "Conquistador"
+    ],
+    [
+     "Art Farmer",
+     "Phoenix, Arizona"
+    ],
+    [
+     "Brass band",
+     "Phoenix, Arizona"
+    ],
+    [
+     "Contrabass trumpet",
+     "Phoenix, Arizona"
+    ]
+   ]
+  },
+  {
+   "id": "m-pretzel-hollywood",
+   "tier": "medium",
+   "theme": "film",
+   "start": "Pretzel",
+   "target": "Hollywood Sign",
+   "paths": [
+    [
+     "Philadelphia",
+     "Los Angeles"
+    ],
+    [
+     "Chicago",
+     "Los Angeles"
+    ],
+    [
+     "Hot dog stand",
+     "Hollywood, Los Angeles"
+    ],
+    [
+     "France",
+     "Cinema of the United States"
+    ],
+    [
+     "United States",
+     "Hollywood, Los Angeles"
+    ],
+    [
+     "United States",
+     "Hollywood Hills"
+    ],
+    [
+     "Guild",
+     "Cinema of the United States"
+    ],
+    [
+     "Munich",
+     "Los Angeles"
+    ],
+    [
+     "Altoona, Pennsylvania",
+     "Los Angeles"
+    ],
+    [
+     "Shopping mall",
+     "Los Angeles"
+    ]
+   ]
+  },
+  {
+   "id": "m-zebra-tetris",
+   "tier": "medium",
+   "theme": "games",
+   "start": "Zebra",
+   "target": "Tetris",
+   "paths": [
+    [
+     "Jigsaw puzzle",
+     "Puzzle video game"
+    ],
+    [
+     "The Lion King",
+     "Game Boy"
+    ],
+    [
+     "The Lion King",
+     "Puzzle video game"
+    ],
+    [
+     "Jigsaw puzzle",
+     "Mathematical puzzle"
+    ]
+   ]
+  },
+  {
+   "id": "m-coconut-sherlock",
+   "tier": "medium",
+   "theme": "literature",
+   "start": "Coconut",
+   "target": "Sherlock Holmes",
+   "paths": [
+    [
+     "One Thousand and One Nights",
+     "Detective fiction"
+    ],
+    [
+     "Andaman Islands",
+     "Arthur Conan Doyle"
+    ],
+    [
+     "Carboniferous",
+     "Edinburgh"
+    ],
+    [
+     "Ghost",
+     "Arthur Conan Doyle"
+    ],
+    [
+     "HarperCollins",
+     "Arthur Conan Doyle"
+    ],
+    [
+     "Columbian exchange",
+     "Edinburgh"
+    ],
+    [
+     "One Thousand and One Nights",
+     "Arthur Conan Doyle"
+    ],
+    [
+     "Naval stores",
+     "Private investigator"
+    ],
+    [
+     "Vegetable oil",
+     "Private investigator"
+    ],
+    [
+     "Trinidad and Tobago",
+     "Forensic science"
+    ]
+   ]
+  },
+  {
+   "id": "m-snail-bolt",
+   "tier": "medium",
+   "theme": "sports",
+   "start": "Snail",
+   "target": "Usain Bolt",
+   "paths": [
+    [
+     "Conch",
+     "Jamaica"
+    ],
+    [
+     "Aliger gigas",
+     "Jamaica"
+    ]
+   ]
+  },
+  {
+   "id": "m-harmonica-panda",
+   "tier": "medium",
+   "theme": "animals",
+   "start": "Harmonica",
+   "target": "Giant panda",
+   "paths": [
+    [
+     "1820s",
+     "China"
+    ],
+    [
+     "Musical instrument classification",
+     "Bamboo"
+    ],
+    [
+     "Musical instrument classification",
+     "China"
+    ],
+    [
+     "Aerophone",
+     "China"
+    ],
+    [
+     "Free reed aerophone",
+     "Bamboo"
+    ],
+    [
+     "Free reed aerophone",
+     "China"
+    ],
+    [
+     "Yu (wind instrument)",
+     "Bamboo"
+    ],
+    [
+     "Yu (wind instrument)",
+     "China"
+    ],
+    [
+     "Tremolo harmonica",
+     "China"
+    ],
+    [
+     "Brazil",
+     "China"
+    ]
+   ]
+  },
+  {
+   "id": "m-waffle-whale",
+   "tier": "medium",
+   "theme": "animals",
+   "start": "Waffle",
+   "target": "Blue whale",
+   "paths": [
+    [
+     "Milk",
+     "Mammal"
+    ],
+    [
+     "Norway",
+     "Sperm whale"
+    ],
+    [
+     "Finland",
+     "Mammal"
+    ],
+    [
+     "Hawaii",
+     "Whaling"
+    ],
+    [
+     "Philippines",
+     "Mammal"
+    ],
+    [
+     "United States",
+     "Mammal"
+    ],
+    [
+     "Charcoal",
+     "Animal"
+    ],
+    [
+     "Europe",
+     "Norwegian Sea"
+    ],
+    [
+     "Norway",
+     "Norwegian Sea"
+    ]
+   ]
+  },
+  {
+   "id": "m-bicycle-et",
+   "tier": "medium",
+   "theme": "film",
+   "start": "Bicycle",
+   "target": "E.T. the Extra-Terrestrial",
+   "paths": [
+    [
+     "Tandem bicycle",
+     "Columbia Pictures"
+    ],
+    [
+     "Kodak",
+     "Carol Littleton"
+    ],
+    [
+     "Kodak",
+     "Steven Spielberg"
+    ],
+    [
+     "Hoverboard",
+     "Amblin Entertainment"
+    ],
+    [
+     "Oxford",
+     "Steven Spielberg"
+    ],
+    [
+     "Retronym",
+     "Star Wars (film)"
+    ],
+    [
+     "Skateboarding",
+     "Back to the Future"
+    ],
+    [
+     "Private spaceflight",
+     "Science fiction film"
+    ],
+    [
+     "Wright brothers",
+     "Universal Pictures"
+    ],
+    [
+     "Hoverboard",
+     "Back to the Future"
+    ]
+   ]
+  },
+  {
+   "id": "m-popcorn-kili",
+   "tier": "medium",
+   "theme": "geography",
+   "start": "Popcorn",
+   "target": "Mount Kilimanjaro",
+   "paths": [
+    [
+     "Mămăligă",
+     "Tanzania"
+    ],
+    [
+     "Ugali",
+     "Tanzania"
+    ],
+    [
+     "Maize production in Tanzania",
+     "Tanzania"
+    ],
+    [
+     "Illinois",
+     "Glacier"
+    ],
+    [
+     "North America",
+     "Glacier"
+    ],
+    [
+     "Nebraska",
+     "Glacier"
+    ],
+    [
+     "Aluminium",
+     "Porphyry (geology)"
+    ],
+    [
+     "Common Era",
+     "Ice core"
+    ],
+    [
+     "North America",
+     "Denali"
+    ],
+    [
+     "Valparaiso, Indiana",
+     "Glacier"
+    ]
+   ]
+  },
+  {
+   "id": "m-crab-leonardo",
+   "tier": "medium",
+   "theme": "art",
+   "start": "Crab",
+   "target": "Leonardo da Vinci",
+   "paths": [
+    [
+     "Internet meme",
+     "Western canon"
+    ],
+    [
+     "Greek mythology",
+     "Florence"
+    ],
+    [
+     "Greek mythology",
+     "Michelangelo"
+    ],
+    [
+     "Astrology",
+     "Renaissance"
+    ],
+    [
+     "Albrecht Dürer",
+     "Anatomy"
+    ],
+    [
+     "Albrecht Dürer",
+     "Michelangelo"
+    ],
+    [
+     "Meme",
+     "Renaissance humanism"
+    ],
+    [
+     "Venice",
+     "Florence"
+    ],
+    [
+     "Venice",
+     "High Renaissance"
+    ],
+    [
+     "Western Europe",
+     "Art of Europe"
+    ]
+   ]
+  },
+  {
+   "id": "m-toaster-blackhole",
+   "tier": "medium",
+   "theme": "science",
+   "start": "Toaster",
+   "target": "Black hole",
+   "paths": [
+    [
+     "Thomas Edison",
+     "Albert Einstein"
+    ],
+    [
+     "Fire",
+     "Gravity"
+    ],
+    [
+     "Fire",
+     "Light"
+    ],
+    [
+     "Milk",
+     "Milky Way"
+    ],
+    [
+     "Nickel",
+     "Supernova"
+    ],
+    [
+     "Sugar",
+     "Milky Way"
+    ],
+    [
+     "Water",
+     "Gravity"
+    ],
+    [
+     "Water",
+     "Milky Way"
+    ],
+    [
+     "Washing machine",
+     "Gravity"
+    ],
+    [
+     "Thermal radiation",
+     "Albert Einstein"
+    ]
+   ]
+  },
+  {
+   "id": "m-tuba-bigbang",
+   "tier": "medium",
+   "theme": "science",
+   "start": "Tuba",
+   "target": "Big Bang",
+   "paths": [
+    [
+     "Cambridge University Press",
+     "Stephen Hawking"
+    ],
+    [
+     "Scientific pitch notation",
+     "NASA"
+    ],
+    [
+     "Czech Republic",
+     "Johannes Kepler"
+    ],
+    [
+     "Czech Republic",
+     "Nicolaus Copernicus"
+    ],
+    [
+     "Silver",
+     "Helium"
+    ],
+    [
+     "Adolphe Sax",
+     "Belgium"
+    ],
+    [
+     "String instrument",
+     "Energy"
+    ],
+    [
+     "New Orleans",
+     "NASA"
+    ],
+    [
+     "Military band",
+     "Belgium"
+    ],
+    [
+     "Prussia",
+     "Belgium"
+    ]
+   ]
+  },
+  {
+   "id": "m-carrot-bugs",
+   "tier": "medium",
+   "theme": "film",
+   "start": "Carrot",
+   "target": "Bugs Bunny",
+   "paths": [
+    [
+     "Stew",
+     "Rabbit"
+    ],
+    [
+     "Night vision",
+     "Rabbit"
+    ],
+    [
+     "Chromosome",
+     "Rabbit"
+    ]
+   ]
+  },
+  {
+   "id": "m-pineapple-spongebob",
+   "tier": "medium",
+   "theme": "tv",
+   "start": "Pineapple",
+   "target": "SpongeBob SquarePants",
+   "paths": [
+    [
+     "Dole plc",
+     "Anthropomorphism"
+    ],
+    [
+     "United Kingdom",
+     "David Bowie"
+    ],
+    [
+     "Symphyla",
+     "Copepod"
+    ],
+    [
+     "Pregnancy",
+     "Asexuality"
+    ]
+   ]
+  },
+  {
+   "id": "m-lightning-bttf",
+   "tier": "medium",
+   "theme": "film",
+   "start": "Lightning",
+   "target": "Back to the Future",
+   "paths": [
+    [
+     "Empire State Building",
+     "National Film Registry"
+    ],
+    [
+     "Empire State Building",
+     "Fay Wray"
+    ],
+    [
+     "Guinness World Records",
+     "NBC"
+    ],
+    [
+     "National Geographic",
+     "NBC"
+    ],
+    [
+     "Shazam (DC Comics)",
+     "NBC"
+    ],
+    [
+     "Mars",
+     "Ray Bradbury"
     ]
    ]
   }

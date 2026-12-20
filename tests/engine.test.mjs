@@ -184,6 +184,37 @@ test('daily: deterministic, every route once per cycle, numbered from the epoch'
   assert.equal(E.localDateStr(new Date(2027, 0, 2, 23, 59)), '2027-01-02');
 });
 
+// Daily #1 to #18 as shipped with the first 18 routes (computed before routes were added).
+const FIRST_DAILIES = ['m-lego-everest', 'm-sax-fuji', 'e-basketball', 'm-banana-bigben', 'm-origami-niagara', 'e-chocolate', 'e-titanic', 'm-icecream-platypus', 'e-kangaroo', 'm-volcano-hamlet', 'm-owl-rubik', 'e-telescope', 'm-coffee-stonehenge', 'm-chess-reef', 'm-tea-machu', 'm-piano-flytrap', 'e-honey', 'm-skate-sistine'];
+test('daily eras: adding routes changes no daily of the first 18-route cycle', () => {
+  const data = JSON.parse(readFileSync(new URL('../data/routes.json', import.meta.url)));
+  const ids = data.routes.map((r) => r.id);
+  const day = (i) => new Date(Date.UTC(2026, 11, 19 + i)).toISOString().slice(0, 10);
+  assert.equal(data.daily[0].from, E.DAILY_EPOCH);
+  assert.equal(data.daily[0].seed, 'rhd-daily-v1');
+  // The legacy schedule (no eras, the 18 original ids) is the fixture above.
+  FIRST_DAILIES.forEach((id, i) => assert.equal(E.dailyRouteId(day(i), data.daily[0].ids), id));
+  FIRST_DAILIES.forEach((id, i) => assert.equal(E.dailyRouteId(day(i), ids, data.daily), id, day(i)));
+  // Before the epoch, the first era still applies, as it did before.
+  assert.equal(E.dailyRouteId('2026-12-01', ids, data.daily), E.dailyRouteId('2026-12-01', data.daily[0].ids));
+  // Every era id is a route; the first cycle of every era shows each of its routes once.
+  for (const e of data.daily) for (const id of e.ids) assert.ok(ids.includes(id), id);
+  let start = 0;
+  for (let k = 0; k < data.daily.length; k++) {
+    const e = data.daily[k];
+    const first = Math.round((Date.parse(e.from) - Date.parse(E.DAILY_EPOCH)) / 86400000);
+    if (k > 0) assert.equal(first, start, 'eras are back to back');
+    const got = new Set();
+    for (let i = 0; i < e.ids.length; i++) got.add(E.dailyRouteId(day(first + i), ids, data.daily));
+    assert.equal(got.size, e.ids.length, e.from);
+    start = first + e.ids.length;
+  }
+  // The first 18 + new-route days never repeat a route.
+  const seen = new Set();
+  for (let i = 0; i < ids.length; i++) seen.add(E.dailyRouteId(day(i), ids, data.daily));
+  assert.equal(seen.size, ids.length);
+});
+
 test('daily streak: consecutive days add, a gap resets, same day is unchanged', () => {
   let s = E.updateStreak(null, '2026-12-21');
   assert.equal(s.streak, 1);

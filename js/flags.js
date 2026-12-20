@@ -7,7 +7,6 @@ export const DEFAULT_FLAGS = {daily: true, // daily route, emoji share, streak (
 	collapse: true, // sections start collapsed
 	debug: false, // debug panel and timing overlay
 };
-
 export function parseFlags(search, defaults = DEFAULT_FLAGS) {const flags = { ...defaults };
 	const overrides = {};
 	const raw = new URLSearchParams(search || '').get('ff');
@@ -17,6 +16,5 @@ export function parseFlags(search, defaults = DEFAULT_FLAGS) {const flags = { ..
 			flags[k] = on;
 			overrides[k] = on;}}
 	return { flags, overrides };}
-
 export const { flags: FLAGS, overrides: FLAG_OVERRIDES } =
 	typeof location !== 'undefined' ? parseFlags(location.search) : { flags: { ...DEFAULT_FLAGS }, overrides: {} };
